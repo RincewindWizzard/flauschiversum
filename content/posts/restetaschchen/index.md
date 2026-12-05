@@ -21,8 +21,9 @@ Mit Textilkleber habe ich die Reste zu einem rechteckigen Stück zusammengefügt
 
 ![Textilkleber](DSCF3770.JPG)
 
-Zunächst war mir nur klar, dass ich etwas nähen möchte, Lucy hatte mich mit dem vergangenen Post aus der letzten Woche mit ihrem Etui inspiriert. Jedoch hatte ich für ein Etui nicht genug verschiedene Spitzen und dann fiel mir mein altes Westenlederstück ins Auge.
-Also überlegte ich ob daraus ein Etui oder eine Buchhülle machbar wären, dann kramte ich in meiner Kiste mit den Spitzen und Bordüren und fand direkt ein paar Teile die passten. Dann blitzte mich aus meinem Ledersortiment noch ein quietschiges Grün an und die Idee einer Tasche manifestierte sich.
+Zunächst war mir nur klar, dass ich etwas nähen möchte, so etwas wie ein Etui. Jedoch hatte ich für ein Etui nicht genug verschiedene Spitzen und dann fiel mir mein altes oben erwähntes Westenlederstück ins Auge.
+Also überlegte ich, ob daraus ein Etui oder eine Buchhülle machbar wären, dann kramte ich in meiner Kiste mit den Spitzen und Bordüren und fand direkt ein paar Teile die passten. Dann blitzte mich aus meinem Ledersortiment noch ein quietschiges Grün an und die Idee einer Tasche manifestierte sich.
+
 Ich habe mir also zwei je 5 cm breite Stücke von meinem lilafarbenen Leder abgeschnitten und diese dann als Seitenteile mit dem Textilkleber eingefügt. Dies soll zunächst nur der Fixierung dienen.
 
 ![Seitenteile einkleben](DSCF3772.JPG)
@@ -33,13 +34,15 @@ Ich habe mir also zwei je 5 cm breite Stücke von meinem lilafarbenen Leder abge
 ![Seitenteile einkleben 6](DSCF3773.JPG)
 ![Seitenteile Innenansicht](DSCF3775.JPG)
 
-Da ich das Leder nicht belasten möchte und eventuell noch eine kleine Innentasche haben wollte, habe ich mich an ein Innenfutter gemacht. Dazu habe ich den Bomull-Stoff von IKEA doppelt gelegt. Ein ausreichend großes Stück, das noch ca. 5 cm breiter ist als die Tasche habe ich an den Rändern gerade zusammengenäht (Bild 1) und dann die Ecken abgenäht (Bild 2). So entsteht ein passendes Innenfutter, welches die gleiche Form wie die Tasche hat. Die Ecken kann man abschneiden oder man entscheidet sich wie ich, dafür sie am Boden mit einer kurzen Naht zu fixieren.
+Da ich das Leder nicht belasten möchte und eventuell noch eine kleine Innentasche haben wollte, habe ich mich an ein Innenfutter gemacht. Dazu habe ich den Bomull-Stoff von IKEA doppelt gelegt. Ein ausreichend großes Stück, das noch ca. 5 cm breiter ist als die Tasche habe ich an den Rändern gerade zusammengenäht und dann die Ecken abgenäht. So entsteht ein passendes Innenfutter, welches die gleiche Form wie die Tasche hat. Die Ecken kann man abschneiden oder man entscheidet sich wie ich, dafür sie am Boden mit einer kurzen Naht zu fixieren.
 
 ![Innenfutter](DSCF3779.JPG)
 ![Innenfutter 2](DSCF3780.JPG)
 ![Innenfutter 3](DSCF3781.JPG)
 
-Das Innefutter habe ich dann in der Tasche platziert und sie am Boden mit Nadeln festgesteckt. So konnte ich die richtige Länge abschneiden und die Kante umnähen (Bild 1). Da im Inneren der Tasche die Nähte nicht sichtbar sein sollen, krempelt man die Innentasche nicht um, sondern legt sie so in die Tasche, dass die Nähte auf die Lederinnenseite zeigen. Ich habe zudem noch eine kleine Tasche eingenäht, es empfielt sich vorm fixieren der beiden Taschenteile eine kleine Tasche am Innenfutter anzubringen. Die kleine Innentasche legt man sich am besten zunächst zurecht und fixiert sie mit zwei Nadeln um zunächst den Boden festzunähen (Bild 3). Danach näht man die Ränder in einer geraden Naht fest (Bild 6).
+Das Innefutter habe ich dann in der Tasche platziert und sie am Boden mit Nadeln festgesteckt. So konnte ich die richtige Länge abschneiden und die Kante umnähen. 
+
+Da im Inneren der Tasche die Nähte nicht sichtbar sein sollen, krempelt man die Innentasche nicht um, sondern legt sie so in die Tasche, dass die Nähte auf die Lederinnenseite zeigen. Ich habe zudem noch eine kleine Tasche eingenäht, es empfielt sich vorm Fixieren der beiden Taschenteile eine kleine Tasche am Innenfutter anzubringen. Die kleine Innentasche legt man sich am besten zunächst zurecht und fixiert sie mit zwei Nadeln um den Boden festzunähen. Danach näht man die Ränder in einer geraden Naht fest.
 
 ![Innenfutter Kante](DSCF3788.JPG)
 ![Innenfutter kleine Tasche](DSCF3789.JPG)
@@ -48,8 +51,8 @@ Das Innefutter habe ich dann in der Tasche platziert und sie am Boden mit Nadeln
 ![Innenfutter kleine Tasche 4](DSCF3792.JPG)
 ![Innenfutter kleine Tasche 5](DSCF3794.JPG)
 
-Bevor ich das Innenfutter nun mit der Tasche vernähe, wende ich mit der Fertigstellung der Tasche zu, ich möchte noch eine Lasche haben, die man über die Öffnung rüberlegt.
-Dazu habe ich mich ein wenig am Leder augetobt, sowohl mit Lochzange als auch mit dem Brennkolben und dem Annnähen von Blümchen habe ich meine Lasche designed. Damit die dicke Lederlasche sich nicht unförmig über die Öffnung legt, habe ich hier ein Stück breite Borte mit einem Stoff auf der Rückseite an der Tasche angenäht. 
+Bevor ich das Innenfutter nun mit der Tasche vernähe, wende ich mich der Fertigstellung der Tasche zu. Ich möchte noch eine Lasche haben, die man über die Öffnung rüberlegt.
+Dazu habe ich mich ein wenig am Leder augetobt, sowohl mit Lochzange als auch mit dem Brennkolben und dem Annähen von Blümchen habe ich meine Lasche designed. Damit die dicke Lederlasche sich nicht unförmig über die Öffnung legt, habe ich hier ein Stück breite Borte mit einem Stoff auf der Rückseite an der Tasche angenäht. 
 
 ![Borte](DSCF3793.JPG)
 ![Werkzeug](DSCF3785.JPG)
@@ -66,8 +69,8 @@ Zum Festnähen der Lasche habe ich mir gedacht, schlagen wir mal alle Fliegen mi
 ![Lasche vorne](DSCF3798.JPG)
 ![Lasche hinten](DSCF3799.JPG)
 
-Nun habe ich auch den Rest der Innentasche festgenäht und die Schlaufen für den Trageriehmen angebracht. Wie das Schicksal so spielt, versagt an den wichtigen Stellen der Unterfaden bzw. er ist einfach zu ende und daher ist auch die Naht, die ich an den Rändern über die Klebestellen gesetzt habe etwas krisselig. 
-Zuletzte habe ich an der kleinen Innentasche einen Verschluss angebracht.
+Nun habe ich auch den Rest der Innentasche festgenäht und die Schlaufen für den Trageriemen angebracht. Wie das Schicksal so spielt, versagt an den wichtigen Stellen der Unterfaden bzw. er ist einfach zu ende und daher ist auch die Naht, die ich an den Rändern über die Klebestellen gesetzt habe etwas krisselig. 
+Zuletzt habe ich an der kleinen Innentasche einen Verschluss angebracht.
 
 ![Riehmenschlaufe](DSCF3801.JPG)
 ![Riehmen](DSCF3802.JPG)
@@ -85,4 +88,4 @@ Nachdem die Tasche dann noch durch den Shubia-TÜV gegangen ist, war sie dann au
 ![Tasche Detail1](DSCF3821.JPG)
 ![Tasche Detail2](DSCF3822.JPG)
 
-Diese kleine Tasche ist perfekt um Schlüssel, Handy, Portemonnaie, und evtl. ein kleines Knäuel Wolle für die Handarbeit zwischendurch zu beherbergen. Mehr braucht man ja auch nicht.
+Diese kleine Tasche ist perfekt um Schlüssel, Handy, Portemonnaie und evtl. ein kleines Knäuel Wolle für die Handarbeit zwischendurch zu beherbergen. Mehr braucht man ja auch nicht.
