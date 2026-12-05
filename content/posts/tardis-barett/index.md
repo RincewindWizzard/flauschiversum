@@ -1,7 +1,7 @@
 ---
 title: "TARDIS-Barett"
 permalink: /2026/12/tardis-barett/
-tags: [Hüte, Wolle, Mützen und Stirnbänder, Sticken]
+tags: [Hüte, Mützen und Stirnbänder, Sticken]
 author: Ermeline
 date: 2026-12-05
 image: "PXL_20261205_184836252.jpg"
