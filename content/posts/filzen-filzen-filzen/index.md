@@ -41,7 +41,7 @@ Einige Tage des Filz-Kreativismus liegen hinter mir. Meine Hände sind schrumpli
 ![Reisekissen zweite Seite ungefilzt](DSCF3063.jpg)
 ![Reisekissen zweite Seite](DSCF3070.jpg)
 
-hier mein Kissen, mal wieder ein [Schleimmonster](/2015/02/kuschelmonster/).
+- hier mein Kissen, mal wieder ein [Schleimmonster](/2015/02/kuschelmonster/).
 
 ![Blume](DSCF3064.jpg)
 ![Blumen 1](DSCF3065.jpg)
