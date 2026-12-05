@@ -8,7 +8,9 @@ image: "DSCF2140.JPG"
 excerpt: "Im Zuge einer experimentellen Erprobung habe ich mich mit der Spinnwebtechnik auseinandergesetzt."
 ---
 
-Im Zuge einer experimentellen Erprobung habe ich mich mit der Spinnwebtechnik auseinandergesetzt. Bei dieser Technik werden nur dünne kurze Fasern aus dem Kammzug kreuz und quer gelegt, sodass ein löchriges Gewebe entsteht, ich habe mich bei diesem Schal offensichtlich vom Namen der Technik inspirieren lassen und einen hauchdünnen Spinnenwebenschal gefilzt, der als Basis nur aus dem auseinandergezupften Kammzug besteht. Ein von mir gesponnenes Garn aus Alpakawolle nutzte ich für die Spinnenweben.
+Im Zuge einer experimentellen Erprobung habe ich mich mit der Spinnwebtechnik auseinandergesetzt. Bei dieser Technik werden nur dünne kurze Fasern aus dem Kammzug kreuz und quer gelegt, sodass ein löchriges Gewebe entsteht. 
+
+Ich habe mich bei diesem Schal offensichtlich vom Namen der Technik inspirieren lassen und einen hauchdünnen Spinnenwebenschal gefilzt, der als Basis nur aus dem auseinandergezupften Kammzug besteht. Ein von mir gesponnenes Garn aus Alpakawolle nutzte ich für die Spinnenweben.
 
 Hier ein paar Fotos vom Entstehungsprozess
 
@@ -20,8 +22,8 @@ Hier ein paar Fotos vom Entstehungsprozess
 ![Gesamtansicht](DSCF2122.JPG)
 ![Walken](DSCF2130.JPG)
 
-
-Dann schauen wir uns das Schätzchen mal im Detail an wie es aussieht, wenn es fertig ist.
+Dann schauen wir uns das Schätzchen mal an wie es aussieht, wenn es fertig ist.
+Als absvhließenden Gestaltungsakt habe ich, um eine weitere Detailebene und etwas Tiefe einzubringen, noch mit weißem Garn Spinnenweben nachgenäht mit der Nähmaschine.
 
 ![Spinnenweben](DSCF2133.JPG)
 ![Spinnenweben Fetzen 1](DSCF2132.JPG)
@@ -35,5 +37,5 @@ Dann schauen wir uns das Schätzchen mal im Detail an wie es aussieht, wenn es f
 ![Schal 5](DSCF2141.JPG)
 ![Schal 6](DSCF2142.JPG)
 
-
+Wir gefällt euch der Hauch von Nichts? Mir hat das Experiment Spaß gemacht. 
 
