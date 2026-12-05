@@ -14,7 +14,7 @@ excerpt: "Was ist eine Challenge? Warum macht man sowas? Wie sind die Regeln?"
 Eine Challenge ist in unserem Falle eine Herausforderung an die Fähigkeiten der Teilnehmer. Unter gleichen Voraussetzungen stellt hierbei Jede ihre eigenen Kunstwerke her. Es geht keinesfalls darum eine Gewinnerin zu benennen, vielmehr darum die Vielfalt kreativen Wirkens zu offenbaren.
 
 ## Warum macht man sowas? 
-Bei uns war es oftmals so, dass wir durch die Werke des anderen sehr beeindruckt waren und dennoch Jede eine eigene unterschiedliche Interpretation gewählt hätte. Wir wollten unsere unterschiedlichen Herangehensweise dokumentieren. ;) 
+Bei uns war es oftmals so, dass wir durch die Werke des anderen sehr beeindruckt waren und dennoch Jede eine eigene unterschiedliche Interpretation gewählt hätte. Wir wollten unsere unterschiedlichen Herangehensweisen dokumentieren. ;) 
 
 ## Wie sind die Regeln?
 - Jede hat die gleichen 5 Materialien,
