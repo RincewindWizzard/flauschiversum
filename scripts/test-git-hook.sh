@@ -73,7 +73,9 @@ cat > "$home/bin/cargo" <<'SH'
 #!/bin/sh
 echo "STUB-CARGO pwd=$PWD target=$CARGO_TARGET_DIR args=$*"
 [ -f FAIL ] && { echo "Fehler: Build kaputt"; exit 1; }
+echo B >> "$HOME/lock.log"
 sleep "${STUB_SLEEP:-0}"
+echo E >> "$HOME/lock.log"
 exit 0
 SH
 chmod +x "$home/bin/cargo"
@@ -104,11 +106,14 @@ check "deploy-commit weist unbekannte Commits ab" bash -c "[ $rc != 0 ] && ! gre
 (cd "$base/work" && echo x > FAIL && git add FAIL && git commit -q -m kaputt2 && git push -q origin master)
 out="$(run_dc "$(git -C "$base/work" rev-parse master)")"; rc=$?
 check "deploy-commit gibt den Fehler des Builds weiter" bash -c "[ $rc != 0 ] && grep -q 'Build kaputt' <<<'$out'"
-# Sperre: zwei gleichzeitige Läufe laufen nacheinander
-(STUB_SLEEP=1 run_dc "$good" > "$base/l1" &) ; sleep 0.3
-start=$SECONDS; run_dc "$good" > "$base/l2"; elapsed=$((SECONDS - start))
-check "deploy-commit: ein gleichzeitiger zweiter Lauf wartet auf den ersten" test "$elapsed" -ge 1
-sleep 1
+# Sperre: zwei gleichzeitige Läufe laufen nacheinander. Geprüft wird die Reihenfolge der Build-Schritte (B = Beginn, E = Ende)
+# statt einer Wartezeit in ganzen Sekunden: Der zweite Lauf startet erst, wenn der erste im Build steckt, und darf ihn nicht überlappen.
+rm -f "$home/lock.log"
+(STUB_SLEEP=1 run_dc "$good" > "$base/l1" &)
+for _ in $(seq 1 100); do [ -s "$home/lock.log" ] && break; sleep 0.05; done
+run_dc "$good" > "$base/l2"
+sleep 1.2
+check "deploy-commit: ein gleichzeitiger zweiter Lauf wartet auf den ersten" test "$(tr -d '\n' < "$home/lock.log")" = "BEBE"
 check "deploy-commit: beide Läufe sind durchgelaufen" bash -c "grep -q STUB-CARGO '$base/l1' && grep -q STUB-CARGO '$base/l2'"
 
 echo
