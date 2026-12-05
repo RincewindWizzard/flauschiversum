@@ -8,7 +8,7 @@ image: "DSCF3571.JPG"
 excerpt: "Als Geschenk für eine goldene Hochzeit habe ich eine sogenannte Popupbox gebastelt."
 ---
 
-Als Geschenk für eine goldene Hochzeit habe ich eine sogenannte Popupbox gebastelt. Da man dem Hochzeitspaar Geld für einen Rügenurlaub schenken wollte, wollte ich etwas Nettes, worin man das Geld gut unterbringen konnte, ein Umschlag war mir zu simpel. In diesem Sinne - schönen Urlaub. Allein bin ich jedoch nicht auf die Idee einer Popupbox gekommen, ich nahm [diese Anleitung](https://www.youtube.com/watch?v=KVcz91FunKw) als Hilfe.
+Als Geschenk für eine goldene Hochzeit habe ich eine sogenannte Popupbox gebastelt. Da man dem Hochzeitspaar Geld für einen Rügenurlaub schenken wollte, wollte ich etwas Nettes, worin man das Geld gut unterbringen konnte. Ein Umschlag war mir zu simpel. In diesem Sinne - schönen Urlaub. Allein bin ich jedoch nicht auf die Idee einer Popupbox gekommen, ich nahm [diese Anleitung](https://www.youtube.com/watch?v=KVcz91FunKw) als Hilfe.
 
 ![Box geschlossen](DSCF3545.JPG)
 ![Box Seite 1](DSCF3546.JPG)
@@ -38,4 +38,4 @@ Hier noch ein paar Details.
 ![Detail 3](DSCF3568.JPG)
 ![Eckenherzchen](DSCF3569.JPG)
 
-nach viel Detailarbeit ist sie nun fertig und hat für Staunen und Freude gesorgt. 
+Nach viel Detailarbeit ist sie nun fertig und hat für Staunen und Freude gesorgt. 
