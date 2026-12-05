@@ -36,4 +36,12 @@ Tja und wenn man das Fass befüllt, sieht es so aus.
 
 Und warum meine Umzugshelfer einen fluchtähnlichen Reflex beim Anblick des Fasses zeigen, dass müssen sie selbst erzählen wenn sie mögen... ;)
 
-Update 10 Jahre später: das Fass gibt es immernoch und es hat sich inzwischen als Bar oder Katzenschlafplatz oder Nachttisch gut geschlagen. Inzwischen passt es nicht mehr ganz zu meinem Stil, daher sucht das Fass einen neuen Wirkungskreis. schreibt mich gerne an. 
+Update 10 Jahre später: das Fass gibt es immernoch und es hat sich inzwischen als Bar oder Katzenschlafplatz oder Nachttisch gut geschlagen. Inzwischen passt es nicht mehr ganz zu meinem Stil, daher sucht das Fass einen neuen Wirkungskreis. schreibt mich gerne an.
+
+## Anhänge
+
+![Fass geschlossen](Screenshot_20261118-220820.jpg)
+![Fass oben](Screenshot_20261118-220826.jpg)
+![Fass Griff](Screenshot_20261118-220830.jpg)
+![Fass offen](Screenshot_20261118-220835.jpg)
+![Regalboden](Screenshot_20261118-220839.jpg)
