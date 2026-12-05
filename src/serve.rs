@@ -95,7 +95,7 @@ pub fn run(root: &Path, out: &Path, port: u16, rebuild: impl Fn() -> Result<bool
                 let _ = tx.send(());
             }
     })?;
-    for dir in ["content", "assets"] {
+    for dir in ["content", "assets", "style"] {
         watcher
             .watch(&root.join(dir), RecursiveMode::Recursive)
             .with_context(|| format!("{dir}/ kann nicht beobachtet werden"))?;

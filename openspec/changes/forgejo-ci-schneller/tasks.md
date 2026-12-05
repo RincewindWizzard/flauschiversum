@@ -3,7 +3,7 @@
 ## 1. Erkennen, ob ein Push Code betrifft
 
 - [ ] 1.1 `scripts/ci-code-changed.sh <vorher> <nachher>`: holt den Vorgänger ohne Blobs, vergleicht Dateinamen mit der Positivliste für Inhalt und gibt `true` oder `false` aus; bei Fehler, Nullen als Vorgänger oder unbekanntem Commit `true`
-- [ ] 1.2 `scripts/test-ci-changed.sh`: Fälle mit einem lokalen Testrepository: nur `content/posts/`, Beitrag und `src/`, `content/style/`, `content/static/`, unbekannter Pfad, nur Markdown im Wurzelverzeichnis, Umbenennung aus dem Inhalt heraus, mehrere Commits, Vorgänger unbekannt, Nullen; mehrfach ausführen und Ergebnis jedes Mal gleich
+- [ ] 1.2 `scripts/test-ci-changed.sh`: Fälle mit einem lokalen Testrepository: nur `content/posts/`, Beitrag und `src/`, `style/`, `content/static/`, unbekannter Pfad, nur Markdown im Wurzelverzeichnis, Umbenennung aus dem Inhalt heraus, mehrere Commits, Vorgänger unbekannt, Nullen; mehrfach ausführen und Ergebnis jedes Mal gleich
 - [ ] 1.3 `scripts/test-ci-changed.sh` in den Job `test` aufnehmen
 
 ## 2. Workflow `.forgejo/workflows/production.yml`
@@ -30,7 +30,7 @@
 - [ ] 5.2 Zweiter Lauf mit einer Codeänderung: Abhängigkeiten werden nicht neu kompiliert; Dauer gegen die Baseline (Test-Kompilierung 15 min 24 s) vergleichen
 - [ ] 5.3 Push mit nur einem neuen Beitrag: `test` übersprungen, kein Kompilieren, keine Toolchain-Installation, Deployment und Smoke-Test grün; Dauer notieren
 - [ ] 5.4 Push mit einem Inhaltsfehler (unbekanntes Schlagwort): Deployment bricht vor der Übertragung ab
-- [ ] 5.5 Push mit Änderung an `content/style/`: Tests laufen
+- [ ] 5.5 Push mit Änderung an `style/`: Tests laufen
 
 ## Workflow follow-up
 

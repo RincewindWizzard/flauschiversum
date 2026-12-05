@@ -8,7 +8,7 @@
 - `rust-cache` meldet „Cache Provider: github“ und „No cache found“; sein Speicherschritt wird nach einem Fehlschlag übersprungen, wenn `CACHE_ON_FAILURE` fehlt.
 - Das Testprofil (`[profile.dev]` mit `opt-level = 1`, Abhängigkeiten mit `opt-level = 3`, mit Debug-Informationen) kompiliert ohne Cache 15 Minuten 24 Sekunden. Der Job `deploy` kompiliert zusätzlich das Release-Programm.
 - Das Programm bindet nur `src/`, `templates/` (Askama) und `assets/badge.png` (`include_bytes!`) ein; es gibt kein `build.rs`. Blog-Inhalt unter `content/` liest es erst zur Laufzeit.
-- Einige Tests lesen echte Dateien aus `content/style/` (CSS-Regeln, Farbvariablen nur in `theme.css`, Kontrast) und `content/static/` (Favicons); die übrigen Inhalts-Tests arbeiten mit temporären Verzeichnissen. Der Test gegen den echten Inhalt (`full_site_keeps_all_live_urls`) ist `#[ignore]` und läuft im CI nicht.
+- Einige Tests lesen echte Dateien aus dem Stil-Verzeichnis (CSS-Regeln, Farbvariablen nur in `theme.css`, Kontrast; heute `content/style/`, künftig `style/`, siehe Change `style-aus-content-herausloesen`) und aus `content/static/` (Favicons); die übrigen Inhalts-Tests arbeiten mit temporären Verzeichnissen. Der Test gegen den echten Inhalt (`full_site_keeps_all_live_urls`) ist `#[ignore]` und läuft im CI nicht.
 - Inhaltsfehler (unbekanntes Schlagwort, ungültige Weiterleitung) bricht der Build beim Deployen (`check`-Teil von `generate`).
 - Der Server-Hook `scripts/server/deploy-commit` hat schon einen dauerhaften `target`-Cache und ist nicht Teil dieser Änderung.
 
@@ -27,7 +27,7 @@
 
 **Eigener Job `changes` mit einem getesteten Skript.** `scripts/ci-code-changed.sh <vorher> <nachher>` gibt `true` oder `false` aus. Es holt den Vorgänger mit `git fetch --filter=blob:none` (nur Commits und Verzeichnisbäume, keine Fotos) und vergleicht die Dateinamen mit einer Positivliste für Inhalt: `content/posts/`, `content/pages/`, `content/start.md`, `content/tags.yaml`, `content/redirects.yaml`, `openspec/`, `*.md` im Wurzelverzeichnis. Alles andere gilt als Code, auch unbekannte Pfade. Bei jedem Fehler, bei manuellem Start und bei einem Vorgänger aus lauter Nullen (erster Push) lautet das Ergebnis `true`. Alternative: `paths`/`paths-ignore` des Workflows – blendet nur ganze Workflows aus; hier soll der Deploy trotzdem laufen. Alternative: Forgejo-API für den Vergleich – braucht Token und Netz zum eigenen Server; `git` genügt.
 
-**Positivliste für Inhalt statt Negativliste für Code.** `content/style/` und `content/static/` liegen unter `content/`, werden aber von Tests gelesen; neue Ordner sollen im Zweifel Tests auslösen. Preis: Neue Inhaltspfade müssen in die Liste aufgenommen werden.
+**Positivliste für Inhalt statt Negativliste für Code.** `content/static/` liegt unter `content/`, wird aber von Tests gelesen (der Stil liegt nach dem Change `style-aus-content-herausloesen` ohnehin außerhalb von `content/` und gilt damit als Code); neue Ordner sollen im Zweifel Tests auslösen. Preis: Neue Inhaltspfade müssen in die Liste aufgenommen werden.
 
 **Gating mit `needs` und `if`.** `test` läuft nur bei `changes.code == 'true'`; `deploy` hängt an beiden und läuft bei `!failure() && !cancelled()`, also auch wenn `test` übersprungen wurde. Ein fehlschlagender `test` blockiert `deploy` wie bisher.
 

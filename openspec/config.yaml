@@ -14,7 +14,7 @@ context: |
   - Inhalte als Markdown mit Frontmatter: content/posts/<verzeichnis>/ (Posts inkl.
     Medien, URL über `permalink`), content/pages/ (Einzelseiten)
   - Templates mit Askama (templates/, beim Kompilieren geprüft), Styles als
-    Standard-CSS (content/style/, gebündelt mit lightningcss)
+    Standard-CSS (style/, gebündelt mit lightningcss)
   - Bilder: drei Größen (200/700/1000), Badge-Wasserzeichen, Rechte-Metadaten,
     inkrementeller Cache in .cache/, parallel mit rayon
   - Themen und Suche: feste Liste content/tags.yaml (keine Kategorien, Themen = Schlagworte);
@@ -25,7 +25,7 @@ context: |
     `claude/**` mit `--staging <Branch>` und `--base-url` und veröffentlicht auf GitHub Pages
     (https://staging.flauschiversum.de/); Produktiv-Deployment ist ein eigener Change
   - Farben: Schema „Flauschi-Nebel“ in Hell und Dunkel, Variablen nur in
-    content/style/theme.css, Umschalter in der Topbar, Sterne/Nebel in starfield.css
+    style/theme.css, Umschalter in der Topbar, Sterne/Nebel in starfield.css
   - Frontend: Karussell (CSS scroll-snap) und Vollbild (PhotoSwipe 5) in assets/
   - Tests: cargo test (Unit, Integration, Snapshots mit insta), Browser-Tests mit
     Playwright in tests/browser/

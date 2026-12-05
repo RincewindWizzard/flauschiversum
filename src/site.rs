@@ -51,7 +51,7 @@ fn short_hash(data: &[u8]) -> String {
     blake3::hash(data).to_hex()[..10].to_string()
 }
 
-/// Bündelt `content/style/main.css` (inkl. `@import`) und minimiert das Ergebnis.
+/// Bündelt `style/main.css` (inkl. `@import`) und minimiert das Ergebnis.
 pub fn bundle_css(style_dir: &Path) -> Result<String> {
     use lightningcss::bundler::{Bundler, FileProvider};
     use lightningcss::stylesheet::{MinifyOptions, ParserOptions, PrinterOptions};
@@ -436,8 +436,8 @@ pub mod tests {
         for e in walkdir::WalkDir::new(repo.join("assets")).into_iter().filter_map(Result::ok).filter(|e| e.file_type().is_file()) {
             write(root, &format!("assets/{}", e.path().strip_prefix(repo.join("assets")).unwrap().display()), fs::read(e.path()).unwrap());
         }
-        for e in fs::read_dir(repo.join("content/style")).unwrap().filter_map(Result::ok) {
-            write(root, &format!("content/style/{}", e.file_name().to_string_lossy()), fs::read(e.path()).unwrap());
+        for e in fs::read_dir(repo.join("style")).unwrap().filter_map(Result::ok) {
+            write(root, &format!("style/{}", e.file_name().to_string_lossy()), fs::read(e.path()).unwrap());
         }
         write(root, "content/static/favicon.ico", b"ico");
         for mascot in ["flauschi_normal.svg", "flauschi_surprised.svg"] {
@@ -896,7 +896,7 @@ pub mod tests {
     fn colors_are_defined_only_in_theme_css() {
         let repo = Path::new(env!("CARGO_MANIFEST_DIR"));
         let mut checked = 0;
-        for entry in fs::read_dir(repo.join("content/style")).unwrap().filter_map(Result::ok) {
+        for entry in fs::read_dir(repo.join("style")).unwrap().filter_map(Result::ok) {
             let name = entry.file_name().to_string_lossy().into_owned();
             if name == "theme.css" || !name.ends_with(".css") {
                 continue;
@@ -924,7 +924,7 @@ pub mod tests {
             checked += 1;
         }
         assert!(checked >= 10, "Stylesheets gefunden: {checked}");
-        let theme = fs::read_to_string(repo.join("content/style/theme.css")).unwrap();
+        let theme = fs::read_to_string(repo.join("style/theme.css")).unwrap();
         assert!(theme.contains("prefers-color-scheme: dark") && theme.contains("[data-theme=\"dark\"]") && theme.contains("[data-theme=\"light\"]"));
         for token in ["--bgcolor", "--card-bg", "--acolor", "--muted", "--link", "--accent", "--accent-ink", "--accent-soft", "--border-strong", "--footer-bg"] {
             assert_eq!(theme.matches(&format!("{token}:")).count(), 3, "{token} in Hell, System-Dunkel und Dunkel gesetzt");

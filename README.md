@@ -122,12 +122,12 @@ aus dem Titel. Dateien unter `content/static/` werden unverändert veröffentlic
 ### Farben: Hell, Dunkel und das Universum
 
 Das Farbschema heißt „Flauschi-Nebel“ (Violett und Indigo wie das Maskottchen, Gold und Cyan als Sternenlicht) und
-gibt es hell und dunkel. Alle Farben stehen als Variablen nur in `content/style/theme.css` (ein Test sucht feste
+gibt es hell und dunkel. Alle Farben stehen als Variablen nur in `style/theme.css` (ein Test sucht feste
 Farben in den anderen Stylesheets). Der Modus folgt der Systemeinstellung (`prefers-color-scheme`); der Knopf in der
 Topbar schaltet zwischen Automatisch, Hell und Dunkel um und merkt sich die Wahl im Browser (`localStorage`). Ein
 kleines Skript im `<head>` setzt sie vor dem ersten Zeichnen, damit nichts aufblitzt. Die Sterne (`stars-small.svg`,
 `stars-large.svg` unter `content/static/images/`, als Maske in Farbe eingefärbt) und der Nebel liegen in
-`content/style/starfield.css` hinter dem Inhalt; die Fläche hinter dem Text ist einfarbig, die Dekoration bewegt
+`style/starfield.css` hinter dem Inhalt; die Fläche hinter dem Text ist einfarbig, die Dekoration bewegt
 sich nicht und entfällt bei erhöhtem Kontrast. Kontraste und Farbfehlsichtigkeit (Protanopie, Deuteranopie,
 Tritanopie) prüft `tests/browser/theme.mjs`.
 
@@ -140,7 +140,7 @@ Tritanopie) prüft `tests/browser/theme.mjs`.
 | `content/tags.yaml` | erlaubte Themen (Schlagworte) |
 | `content/redirects.yaml` | Weiterleitungen alter Adressen |
 | `content/static/` | unverändert ausgelieferte Dateien (Schriften, Favicon in drei Formaten, Bilder der Einzelseiten) |
-| `content/style/` | Gestaltung als normales CSS (`main.css` mit `@import`), wird zu `/style.css` gebündelt |
+| `style/` | Gestaltung als normales CSS (`main.css` mit `@import`), wird zu `/style.css` gebündelt; liegt wie `templates/` außerhalb von `content/` |
 | `templates/` | HTML-Templates ([Askama](https://askama.readthedocs.io/)), werden beim Kompilieren geprüft |
 | `assets/` | vom Generator ausgelieferte Skripte (Karussell, Vollbild mit PhotoSwipe, Suchseite, Topbar und Archiv) und die Badge-Vorlage |
 | `src/` | Rust-Code des Generators |

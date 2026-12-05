@@ -523,7 +523,7 @@ pub fn load(root: &Path, now: &Zoned, diag: &Diagnostics) -> Site {
         scheduled,
         pages,
         static_files,
-        style_dir: content.join("style"),
+        style_dir: root.join("style"),
         tags: vocab.tags,
     }
 }

@@ -8,7 +8,7 @@ Der Forgejo-Workflow `.forgejo/workflows/production.yml` SHALL `cargo test` und 
 - **THEN** laufen weder `cargo test` noch der Hook-Test, und die Seite wird gebaut, geprüft und deployed
 
 #### Scenario: Änderung am Stil oder am Programm
-- **WHEN** ein Push `content/style/`, `content/static/`, `src/`, `templates/`, `scripts/` oder `Cargo.lock` ändert
+- **WHEN** ein Push `style/`, `content/static/`, `src/`, `templates/`, `scripts/` oder `Cargo.lock` ändert
 - **THEN** laufen die Tests wie bisher, und bei einem Fehler wird nichts deployed
 
 #### Scenario: Fehler im Inhalt
@@ -20,7 +20,7 @@ Der Forgejo-Workflow `.forgejo/workflows/production.yml` SHALL `cargo test` und 
 - **THEN** laufen die Tests
 
 ### Requirement: Was als Inhalt gilt
-Als Blog-Inhalt oder Dokumentation SHALL ausschließlich gelten: `content/posts/`, `content/pages/`, `content/start.md`, `content/tags.yaml`, `content/redirects.yaml`, `openspec/` und Markdown-Dateien im Wurzelverzeichnis. Jede andere Datei SHALL als Code gelten, weil Tests sie lesen (`content/style/`, `content/static/`) oder sie ins Programm eingeht.
+Als Blog-Inhalt oder Dokumentation SHALL ausschließlich gelten: `content/posts/`, `content/pages/`, `content/start.md`, `content/tags.yaml`, `content/redirects.yaml`, `openspec/` und Markdown-Dateien im Wurzelverzeichnis. Jede andere Datei SHALL als Code gelten, weil Tests sie lesen (`style/`, `content/static/`) oder sie ins Programm eingeht.
 
 #### Scenario: Unbekannter Pfad
 - **WHEN** ein Push eine Datei ändert, die in keiner dieser Gruppen steht
