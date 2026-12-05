@@ -22,14 +22,15 @@ Du brauchst:
 - Falzbein oder stumpfen Brieföffner
 - Karton für die Schablone
 
+Zunächst habe ich einen Bogen Din A4 Papier gefaltet und mich dann an den Maßen orientiert um meine Schablone zu machen. An jedem Rand habe ich noch mindestens einen Millimeter Zugabe gemacht und mir den Umriss des Briefes auf die Pappe gemalt. Meine Maße sind ca. 15,4cm * 10,8cm. 1,5cm sind mein Kleberand mit abgeschrägten Kanten. Sowie die Schließlasche von ca. 3cm. 
 
-Zunächst habe ich einen Bogen Din A4 Papier gefaltet und mich dann an den Maßen orientiert um meine Schablone zu machen. An jedem Rand habe ich noch mindestens einen Millimeter Zugabe gemacht und mir den Umriss des Briefes auf die Pappe gemalt. Meine Maße sind ca 15,4cm * 10,8cm. 1,5cm sind mein Kleberand mit abgeschrägten Kanten. Sowie die Schließlasche von ca. 3cm. Der Einfachheit halber kannst du auch einen schlichten Briefumschlag auseinander nehmen und dich an diesen Maßen orientieren. Man kann natürlich auch die länglichen Umschläge basteln, um die Maße zu ermitteln muss man dann den Papierbogen dritteln und demnach die Schablone basteln.
+Der Einfachheit halber kannst du auch einen schlichten Briefumschlag auseinander nehmen und dich an diesen Maßen orientieren. Man kann natürlich auch die länglichen Umschläge basteln. Um die Maße zu ermitteln muss man dann den Papierbogen dritteln und demnach die Schablone basteln.
 
 ![Schablone](DSCF4041.JPG)
 
 Die Seiten mit den brauchbaren Bildern habe ich aus den Zeitschriften getrennt und mit der Schablone den Umriss für den Umschlag übertragen. Diesen Rohling muss man dann nur noch ausschneiden.
 
-Um den Rohling nun sorgfältig falten zu können, werden die Knickkanten vorher gefalzt, dies ermöglicht später ein schnelleres Falten. Dazu nimmt man das Lineal, legt es an der zu falzenden Geraden an und zieht mit dem Falzbein einmal entlang, ich benutze hier einen alten Brieföffner.
+Um den Rohling nun sorgfältig falten zu können, werden die Knickkanten vorher gefalzt. Dies ermöglicht später ein schnelleres Falten. Dazu nimmt man das Lineal, legt es an der zu falzenden Geraden an und zieht mit dem Falzbein einmal entlang, ich benutze hier einen alten Brieföffner.
 
 ![Rohling falzen](DSCF4042.JPG)
 ![Rohling gefalzt](DSCF4043.JPG)
