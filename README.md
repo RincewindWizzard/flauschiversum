@@ -145,8 +145,9 @@ Tritanopie) prüft `tests/browser/theme.mjs`.
 | `assets/` | vom Generator ausgelieferte Skripte (Karussell, Vollbild mit PhotoSwipe, Suchseite, Topbar und Archiv) und die Badge-Vorlage |
 | `src/` | Rust-Code des Generators |
 | `tests/` | Referenz der Live-URLs und Browser-Tests |
-| `scripts/` | Git-Hook fürs Deployment, Server-Skripte (`scripts/server/`: `deploy-commit`, sudoers, Konfiguration) und ihr Test, Smoke-Test, Größenprüfung von `dist/` |
-| `.github/workflows/` | Staging- und Produktions-Pipeline |
+| `scripts/` | Git-Hook fürs Deployment, Erkennung von Inhalts-Pushs im CI (`ci-code-changed.sh`), Server-Skripte (`scripts/server/`: `deploy-commit`, sudoers, Konfiguration) und ihr Test, Smoke-Test, Größenprüfung von `dist/` |
+| `.github/workflows/` | Staging- und Produktions-Pipeline (GitHub) |
+| `.forgejo/workflows/` | Produktions-Pipeline für Forgejo (Tests nur bei Code, Programm im Cache) |
 | `openspec/` | Anforderungen und Änderungen ([OpenSpec](https://github.com/Fission-AI/OpenSpec)) |
 
 Änderungen an `templates/` werden erst nach erneutem Kompilieren sichtbar; für die Arbeit daran
@@ -262,6 +263,35 @@ Ziel, z. B. wenn der Build auf dem Webserver läuft), `--base-url`, `--cache`, `
 3. `DEPLOY_KNOWN_HOSTS`: `ssh-keyscan -p <Port> <Host>` ausführen, den **Fingerabdruck mit dem vom Hoster genannten vergleichen**
    (`ssh-keygen -lf <Datei>`) und die Zeile(n) als Secret eintragen. Der Lauf prüft den Server strikt dagegen.
 4. Empfohlen: Branch-Schutz für `master` (nur über Pull Requests), weil jeder Push dorthin live geht.
+
+### Automatisch: Forgejo Actions
+
+`.forgejo/workflows/production.yml` ist die Forgejo-Variante des Produktions-Workflows (Label `docker`, Aktionen von
+`github.com`). Er ist auf Geschwindigkeit ausgelegt:
+
+- **Nur Inhalt geändert:** Der Job `changes` ruft `scripts/ci-code-changed.sh` mit dem Stand vor und nach dem Push auf. Betrifft
+  der Push nur `content/posts/`, `content/pages/`, `content/start.md`, `content/tags.yaml`, `content/redirects.yaml`, `openspec/`
+  oder Markdown-Dateien im Wurzelverzeichnis, läuft der Job `test` (`cargo test`, Hook-Test) **nicht**; die Seite wird trotzdem
+  gebaut, geprüft (Inhaltsfehler brechen das Deployment ab) und deployed. **Alles andere gilt als Code**, auch unbekannte Pfade,
+  `style/`, `content/static/` und `scripts/`, denn Tests lesen diese Dateien. Ein neuer Inhaltspfad gehört in `is_content` in
+  `scripts/ci-code-changed.sh` (und in `scripts/test-ci-changed.sh`). Lässt sich die Änderung nicht bestimmen (manueller Start,
+  erster Push, Vorgänger nicht abrufbar), laufen die Tests; der Grund steht im Log des Schritts „Betrifft der Push Code?“.
+- **Programm aus dem Cache:** Der Job `deploy` speichert `target/release/flauschiversum` unter einem Schlüssel aus `src/`,
+  `templates/`, `assets/`, `Cargo.toml` und `Cargo.lock`. Bei einem Treffer wird weder Rust installiert noch kompiliert; das
+  Deployment startet das gespeicherte Programm. Inhalt (`content/`) und Stylesheet (`style/`) liest das Programm erst beim Lauf,
+  sie gehören nicht zum Schlüssel. Fehlt der Eintrag, wird gebaut und gespeichert.
+- **Cargo-Cache auch nach Fehlschlägen:** `CACHE_ON_FAILURE` sorgt dafür, dass die Abhängigkeiten nach einem fehlgeschlagenen
+  Lauf nicht verloren gehen. Geschrieben wird nur auf `main`.
+- **Rust-Version:** `RUST_VERSION` im Workflow. Sie ändert sich nur, wenn man sie anhebt; so verfallen die Cache-Schlüssel nicht
+  bei jedem Rust-Release. Zum Anheben die Zahl ändern.
+- Debug-Informationen und inkrementelles Kompilieren sind im CI aus (`CARGO_PROFILE_DEV_DEBUG`, `CARGO_INCREMENTAL`).
+
+**Cache des Runners:** Der Cache liegt auf dem Runner selbst (Standard `$HOME/.cache/actcache`, Einstellung `cache.dir` in der
+Konfiguration des Runners), nicht in Forgejo. Die Dokumentation nennt keine Lebensdauer und keine Größenbegrenzung; es gibt
+keine Garantie, dass ein Eintrag bleibt. Jede Änderung am Code legt einen neuen Eintrag an, alte räumt nichts ab: Bei Platzmangel
+Archive im Cache-Ordner nach Alter löschen. Ob der Cache funktioniert, zeigt das Log: „Cache restored“ bzw. „Cache saved“ statt
+„No cache found“ beim zweiten Lauf. Funktioniert er nicht, bleibt als Ausweg ein dauerhaftes Verzeichnis auf dem Runner-Rechner,
+das in die Job-Container eingehängt wird (`container.valid_volumes` im Runner, `container.volumes` im Workflow).
 
 ### Automatisch: Git-Hook (ohne GitHub Actions)
 

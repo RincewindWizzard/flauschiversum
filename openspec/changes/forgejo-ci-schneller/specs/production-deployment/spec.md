@@ -46,12 +46,12 @@ Der Forgejo-Workflow SHALL das gebaute Release-Programm zwischen Läufen zwische
 - **THEN** wird das Programm gebaut und das Deployment läuft trotzdem
 
 ### Requirement: Caches überstehen Fehlschläge und Toolchain-Wechsel
-Der Forgejo-Workflow SHALL den Cargo-Cache auch dann speichern, wenn ein Schritt des Jobs fehlschlägt, damit lange Kompilierarbeit nicht verloren geht. Die Rust-Toolchain SHALL in `rust-toolchain.toml` festgelegt sein, sodass ein neues Rust-Release die Cache-Schlüssel nicht verwirft. Beide Jobs SHALL sich einen Cargo-Cache teilen, und nur Läufe auf `main` SHALL ihn schreiben.
+Der Forgejo-Workflow SHALL den Cargo-Cache auch dann speichern, wenn ein Schritt des Jobs fehlschlägt, damit lange Kompilierarbeit nicht verloren geht. Die Rust-Version SHALL im Workflow an einer Stelle festgelegt sein, sodass ein neues Rust-Release die Cache-Schlüssel nicht verwirft. Nur Läufe auf `main` SHALL den Cargo-Cache schreiben.
 
 #### Scenario: Fehlschlagender Test
 - **WHEN** ein Test fehlschlägt, nachdem die Abhängigkeiten kompiliert wurden
 - **THEN** ist der Cargo-Cache gespeichert, und der nächste Lauf kompiliert die Abhängigkeiten nicht erneut
 
 #### Scenario: Neues Rust-Release
-- **WHEN** eine neue stabile Rust-Version erscheint, `rust-toolchain.toml` aber unverändert bleibt
+- **WHEN** eine neue stabile Rust-Version erscheint, die festgelegte Version im Workflow aber unverändert bleibt
 - **THEN** nutzt der nächste Lauf weiter die festgelegte Version und den vorhandenen Cache
