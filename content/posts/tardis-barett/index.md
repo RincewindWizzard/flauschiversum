@@ -25,16 +25,15 @@ Mit dem anthrazitfarbenen Garn habe ich mich dann im Bayeux-Stich versucht, aber
 ![BayeuxStich nah](PXL_20261204_223251188.jpg)
 Jetzt geht es daran die Flächen zu fixieren. Dazu wird erst ein waagerechter Faden über alle zuvor gestickten Fäden gelegt und dieser mit kleinen Stichen dann zwischen den Fäden der ersten Schicht fixiert und das rundum. Insgesamt musste ich 5 Fixierunden sticken. Die Flächen sind nicht perfekt gefüllt aber mir war das genug. 
 
+![Detail Bayeux-Stich und Kettstich](PXL_20261205_202950820.jpg)
+![Detail Schrift](PXL_20261205_203003973.jpg)
 Danach habe ich wieder im Kettstich die POLICE BOX appliziert und mit einfachem Stepp-Stich habe ich dann noch den kleinen Schriftzug "Public Call" zwischen den beiden Worten gestickt. 
+
+![Rückseite](PXL_20261205_202924110.jpg)
+Mit dem Bayeux-Stich kann man sehr effizient Flächen füllen ohne Garn zu verschwenden, weil man die Fäden dicht nebeneinander setzt und nicht auf der Rückseite wieder nach unten führt sondern auf der Vorderseite wieder heraussticht um direkt daneben einen Stich zu setzen. 
 
 ![Fertige Mütze](PXL_20261205_184836252.jpg)
 ![fertige Stickerei Schriftzug](PXL_20261205_184902855.jpg)
 Die Abstände hätte man genauer machen können. Aber dafür, dass ich überhaupt nicht gerne sticke, bin ich mit meinem neuen tragbaren DrWho-Merch sehr zufrieden.  
 
 Ein weiteres UfO wurde beendet. Dieses wie auch letztes Jahr versuche ich dem UfO-Wahn in meiner Handarbeitsecke mit einem UfO-Handarbeits-Advents-Kalender entgegenzuwirken. Letztes Jahr war ich äußerst erfolgreich. Mal schauen welche kleinen oder großen Projekte ich dieses Jahr noch beseitigen kann.
-
-## Anhänge
-
-![Rückseite](PXL_20261205_202924110.jpg)
-![Detail Bayeux-Stich und Kettstich](PXL_20261205_202950820.jpg)
-![Detail Schrift](PXL_20261205_203003973.jpg)
