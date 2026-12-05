@@ -31,4 +31,10 @@ Danach habe ich wieder im Kettstich die POLICE BOX appliziert und mit einfachem 
 ![fertige Stickerei Schriftzug](PXL_20261205_184902855.jpg)
 Die Abstände hätte man genauer machen können. Aber dafür, dass ich überhaupt nicht gerne sticke, bin ich mit meinem neuen tragbaren DrWho-Merch sehr zufrieden.  
 
-Ein weiteres UfO wurde beendet. Dieses wie auch letztes Jahr versuche ich dem UfO-Wahn in meiner Handarbeitsecke mit einem UfO-Handarbeits-Advents-Kalender entgegenzuwirken. Letztes Jahr war ich äußerst erfolgreich. Mal schauen welche kleinen oder großen Projekte ich dieses Jahr noch beseitigen kann. 
+Ein weiteres UfO wurde beendet. Dieses wie auch letztes Jahr versuche ich dem UfO-Wahn in meiner Handarbeitsecke mit einem UfO-Handarbeits-Advents-Kalender entgegenzuwirken. Letztes Jahr war ich äußerst erfolgreich. Mal schauen welche kleinen oder großen Projekte ich dieses Jahr noch beseitigen kann.
+
+## Anhänge
+
+![Rückseite](PXL_20261205_202924110.jpg)
+![Detail Bayeux-Stich und Kettstich](PXL_20261205_202950820.jpg)
+![Detail Schrift](PXL_20261205_203003973.jpg)
