@@ -4,12 +4,13 @@ permalink: /2026/12/tardis-barett/
 tags: [Hüte, Wolle, Mützen und Stirnbänder, Sticken]
 author: Ermeline
 date: 2026-12-05
+image: "PXL_20261205_184836252.jpg"
 excerpt: "Ich habe schon länger diese Idee gehabt mir ein süßes TARDIS-Barett zu besticken."
 ---
 Ich habe schon länger diese Idee gehabt mir ein süßes TARDIS-Barett zu besticken.
 
 ![Das Material](PXL_20261202_201800521.jpg)
-Mit dem Blauen Barett war der Grundstück schon gelegt, aber Sticken ist nicht mein Favorit bei den Handarbeiten. ich wollte aber schon lange den BayeuxStich ausprobieren und hier bot sich die perfekte Gelegenheit. Mit Resten von Sockenstopfgarn habe ich beschlossen dieses Projekt anzugehen. 
+Mit dem Blauen Barett war der Grundstein schon gelegt, aber Sticken ist nicht mein Favorit bei den Handarbeiten. ich wollte aber schon lange den BayeuxStich ausprobieren und hier bot sich die perfekte Gelegenheit. Mit Resten von Sockenstopfgarn habe ich beschlossen dieses Projekt anzugehen. 
 
 ![Umrandung](PXL_20261202_223159976.jpg)
 Mit Kreide habe ich zunächst die Kreise markiert wo die Umrandung des Schriftzugs von der TARDIS appliziert werden sollte. Mit dem schwarzen Sockengarn habe ich dann im Chain-Stitch (Kettstich) erstmal die Kreise gestickt die die Outline darstellen. 
