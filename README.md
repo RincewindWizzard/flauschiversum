@@ -227,6 +227,19 @@ dann einzeln an seinen Platz verschoben: erst Bilder, Stylesheet, Skripte und Su
 veraltete Dateien gelöscht, zuletzt wird das Manifest geschrieben. Bricht etwas ab, bleibt die alte Seite lauffähig, und der
 nächste Lauf holt den Rest nach. Auf dem Server laufen dabei nur `tar`, `sh`, `mv`, `mkdir`, `chmod`, `rm` und `rmdir`.
 
+**Dateizeiten und Caching:** Die Dateizeit ist nicht beliebig, denn der Webserver macht daraus `Last-Modified` und `ETag`.
+Die HTML-Seite eines Beitrags trägt das Datum aus dem Frontmatter (ohne Uhrzeit: Mitternacht in `Europe/Berlin`), die drei
+Größen eines Bildes die Aufnahmezeit aus dem EXIF des Originals (`DateTimeOriginal`, sonst `DateTimeDigitized`, sonst
+`DateTime`; mit dem Zeitversatz des Fotos, sonst in `Europe/Berlin`) und, wenn es keine gibt, das Datum des Beitrags. Alle
+anderen Dateien (Startseite, Listen, Themenseiten, Feeds, `style.css`, Skripte) tragen die Zeit ihrer letzten inhaltlichen
+Änderung, denn der Build schreibt eine Datei nur neu, wenn sich ihr Inhalt ändert. `deploy` übernimmt diese Zeiten auf den
+Server (früher stand dort immer 1970). Dateien, die schon dort liegen und sich nicht ändern, behalten ihre alte Zeit, bis sie
+sich ändern oder einmal `deploy --full` läuft. Beachte: Der `ETag` von nginx besteht aus Dateigröße und Zeit; ändert man den
+Text eines Beitrags so, dass die Dateigröße gleich bleibt, ändert sich weder `ETag` noch (wegen des Datums aus dem
+Frontmatter) `Last-Modified`, und Browser bekommen auf eine bedingte Anfrage ein `304`. Empfohlen für die nginx-Konfiguration
+(liegt nicht im Repository): `Cache-Control: no-cache` für HTML, damit Browser eine Seite bei jedem Aufruf prüfen und nicht
+nach der Heuristik aus `Last-Modified` lange ohne Anfrage zeigen.
+
 **Sicherheit:** `deploy` bricht ab, wenn `dist/` ein Staging-Build ist, eine andere Basis-URL hat oder das Manifest fehlt
 (`--staging` ist bei `deploy` nicht erlaubt). Auf dem Server werden **nur Dateien gelöscht, die ein früheres Deployment selbst
 abgelegt hat**; fremde Dateien in `/httpdocs/` (Bestätigungsdateien, `.well-known`, Reste der alten Seite) bleiben. Das

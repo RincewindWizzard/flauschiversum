@@ -14,6 +14,7 @@ flate2 = "1.1.10"
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "gif"] }
 jiff = { version = "0.2.38", features = ["tzdb-bundle-always"] }
 jpeg-encoder = "0.7.1"
+kamadak-exif = "0.6.1"
 lightningcss = "1.0.0-alpha.72"
 notify = "8.2.0"
 pagefind = { version = "1.5.2", default-features = false }
@@ -33,7 +34,6 @@ webp = "0.3.1"
 
 [dev-dependencies]
 insta = "1.49.0"
-kamadak-exif = "0.6.1"
 tempfile = "3.27.0"
 
 # Bildverarbeitung ist ohne Optimierung sehr langsam – auch im Dev-Profil optimieren

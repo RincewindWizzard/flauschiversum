@@ -154,7 +154,8 @@ fn build_once(paths: &PathArgs, livereload: bool) -> Result<bool> {
     let posts = generated.site.posts.len();
     let scheduled = generated.site.scheduled;
     progress::step(&format!("Schreibe Dateien nach {} …", paths.resolve(&paths.out).display()));
-    let ws = output::write(&paths.resolve(&paths.out), generated.outputs.into_map())?;
+    let (files, times) = generated.outputs.into_parts();
+    let ws = output::write_with_times(&paths.resolve(&paths.out), files, &times)?;
     print_diagnostics(&diag);
     use std::sync::atomic::Ordering::Relaxed;
     println!(

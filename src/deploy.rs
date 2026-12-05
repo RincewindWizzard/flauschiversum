@@ -289,11 +289,13 @@ fn upload_tar(target: &Target, dist: &Path, tmp: &str, plan: &Plan) -> Result<()
         for rel in plan.assets.iter().chain(&plan.pages).map(String::as_str).chain(std::iter::once(MANIFEST)) {
             let path = dist.join(rel);
             let mut file = std::fs::File::open(&path).with_context(|| path.display().to_string())?;
-            let len = file.metadata()?.len();
+            let meta = file.metadata()?;
+            let len = meta.len();
             let mut header = tar::Header::new_gnu();
             header.set_size(len);
             header.set_mode(0o644);
-            header.set_mtime(0);
+            // Die Dateizeit aus dem Build gilt auf dem Server weiter (Last-Modified und ETag der Seite)
+            header.set_mtime(meta.modified().ok().and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok()).map_or(0, |d| d.as_secs()));
             header.set_cksum();
             tar.append_data(&mut header, rel, &mut file).with_context(|| format!("{rel} packen"))?;
             if rel != MANIFEST {
@@ -317,7 +319,8 @@ fn upload_sftp(target: &Target, dist: &Path, tmp: &str, plan: &Plan) -> Result<(
         }
         let mut progress = Progress::new(plan.upload_count(), plan.bytes);
         for f in &files {
-            writeln!(w, "put \"{}\" \"{base}/{f}\"", dist.join(f).display())?;
+            // `-p` übernimmt die Dateizeit
+            writeln!(w, "put -p \"{}\" \"{base}/{f}\"", dist.join(f).display())?;
             writeln!(w, "chmod 644 \"{base}/{f}\"")?;
             if *f != MANIFEST {
                 // sftp liest die Befehle der Reihe nach; das Schreiben blockiert, solange es noch zu tun hat
@@ -532,7 +535,7 @@ mod tests {
         let sftp = dir.join("fake-sftp");
         fs::write(
             &sftp,
-            "#!/bin/sh\nwhile IFS= read -r line; do case \"$line\" in\n pwd) echo ok;;\n -mkdir*) mkdir -p \"$(printf '%s' \"$line\" | sed 's/^-mkdir \"\\(.*\\)\"$/\\1/')\";;\n put*) a=$(printf '%s' \"$line\" | sed 's/^put \"\\(.*\\)\" \"\\(.*\\)\"$/\\1/'); b=$(printf '%s' \"$line\" | sed 's/^put \"\\(.*\\)\" \"\\(.*\\)\"$/\\2/'); cp \"$a\" \"$b\" || exit 1;;\n chmod*) m=$(printf '%s' \"$line\" | cut -d' ' -f2); f=$(printf '%s' \"$line\" | sed 's/^chmod [0-9]* \"\\(.*\\)\"$/\\1/'); chmod \"$m\" \"$f\";;\n *) echo \"?: $line\" >&2; exit 1;; esac; done\n",
+            "#!/bin/sh\nwhile IFS= read -r line; do case \"$line\" in\n pwd) echo ok;;\n -mkdir*) mkdir -p \"$(printf '%s' \"$line\" | sed 's/^-mkdir \"\\(.*\\)\"$/\\1/')\";;\n put*) a=$(printf '%s' \"$line\" | sed 's/^put -p \"\\(.*\\)\" \"\\(.*\\)\"$/\\1/'); b=$(printf '%s' \"$line\" | sed 's/^put -p \"\\(.*\\)\" \"\\(.*\\)\"$/\\2/'); cp -p \"$a\" \"$b\" || exit 1;;\n chmod*) m=$(printf '%s' \"$line\" | cut -d' ' -f2); f=$(printf '%s' \"$line\" | sed 's/^chmod [0-9]* \"\\(.*\\)\"$/\\1/'); chmod \"$m\" \"$f\";;\n *) echo \"?: $line\" >&2; exit 1;; esac; done\n",
         )
         .unwrap();
         for f in [&ssh, &sftp] {
@@ -816,5 +819,26 @@ mod tests {
         assert!(t.host.is_none());
         assert!(Target::parse("host:/", "ssh", "sftp").is_err());
         assert!(Target::parse("host:/a b/", "ssh", "sftp").is_err());
+    }
+
+    fn mtime_secs(path: &Path) -> u64 {
+        fs::metadata(path).unwrap().modified().unwrap().duration_since(std::time::UNIX_EPOCH).unwrap().as_secs()
+    }
+
+    #[test]
+    fn file_times_are_transferred_by_tar_and_sftp() {
+        for method in [Method::Tar, Method::Sftp] {
+            let e = env();
+            let t = std::time::UNIX_EPOCH + std::time::Duration::from_secs(1_796_425_200);
+            for rel in ["index.html", "2020/10/kurbis/index.html", "2020/10/kurbis/200x/kürbis thumb.jpg"] {
+                fs::OpenOptions::new().write(true).open(e.dist.join(rel)).unwrap().set_modified(t).unwrap();
+            }
+            run(&e.opts(method, false)).unwrap();
+            for rel in ["index.html", "2020/10/kurbis/index.html", "2020/10/kurbis/200x/kürbis thumb.jpg"] {
+                assert_eq!(mtime_secs(&e.remote.join(rel)), 1_796_425_200, "{method:?} {rel}");
+            }
+            // Dateien ohne festgelegte Zeit tragen die Zeit aus dem Build, nicht 1970
+            assert!(mtime_secs(&e.remote.join("style.css")) > 1_700_000_000, "{method:?}");
+        }
     }
 }

@@ -87,6 +87,47 @@ fn gif_size(data: &[u8]) -> Option<Size> {
     })
 }
 
+/// Aufnahmezeit aus dem EXIF eines Bildes: `DateTimeOriginal`, sonst `DateTimeDigitized`, sonst `DateTime`, mit dem
+/// Zeitversatz des Bildes (`OffsetTime…`) oder, wenn der fehlt, in der Zeitzone des Blogs. `None` ohne lesbare Zeit.
+pub fn exif_time(data: &[u8]) -> Option<std::time::SystemTime> {
+    use exif::{In, Tag, Value};
+    let exif = exif::Reader::new().read_from_container(&mut std::io::Cursor::new(data)).ok()?;
+    let text = |tag: Tag| -> Option<String> {
+        match &exif.get_field(tag, In::PRIMARY)?.value {
+            Value::Ascii(parts) => parts.first().map(|p| String::from_utf8_lossy(p).trim_matches(|c: char| c == '\0' || c.is_whitespace()).to_string()),
+            _ => None,
+        }
+    };
+    let (taken, offset) = [
+        (Tag::DateTimeOriginal, Tag::OffsetTimeOriginal),
+        (Tag::DateTimeDigitized, Tag::OffsetTimeDigitized),
+        (Tag::DateTime, Tag::OffsetTime),
+    ]
+    .into_iter()
+    .find_map(|(t, o)| Some((text(t).filter(|s| !s.is_empty() && !s.starts_with("0000"))?, text(o))))?;
+    let civil = jiff::civil::DateTime::strptime("%Y:%m:%d %H:%M:%S", &taken).ok()?;
+    let zone = match offset.as_deref().and_then(parse_offset) {
+        Some(secs) => jiff::tz::TimeZone::fixed(jiff::tz::Offset::from_seconds(secs).ok()?),
+        None => jiff::tz::TimeZone::get(crate::config::TIME_ZONE).ok()?,
+    };
+    Some(std::time::SystemTime::from(civil.to_zoned(zone).ok()?.timestamp()))
+}
+
+/// `+01:00` oder `-0530` als Sekunden.
+fn parse_offset(s: &str) -> Option<i32> {
+    let (sign, rest) = match s.as_bytes().first()? {
+        b'+' => (1, &s[1..]),
+        b'-' => (-1, &s[1..]),
+        _ => return None,
+    };
+    let digits: String = rest.chars().filter(char::is_ascii_digit).collect();
+    if digits.len() != 4 {
+        return None;
+    }
+    let (h, m): (i32, i32) = (digits[..2].parse().ok()?, digits[2..].parse().ok()?);
+    (h <= 14 && m < 60).then_some(sign * (h * 3600 + m * 60))
+}
+
 /// Erzeugt alle Medien-Ausgaben der veröffentlichten Posts.
 pub fn build(
     site: &Site,
@@ -113,7 +154,8 @@ pub fn build(
         .par_iter()
         .map(|(post, media)| {
             let source = format!("{}/{}", post.source.trim_end_matches("index.md").trim_end_matches('/'), media.file_name);
-            let r = build_one(&post.url, &media.file_name, &media.path, media.kind, &badge, &badge_hash, &dir, outputs, stats);
+            let post_time = Some(std::time::SystemTime::from(post.date.timestamp()));
+            let r = build_one(&post.url, &media.file_name, &media.path, media.kind, post_time, &badge, &badge_hash, &dir, outputs, stats);
             let done = finished.fetch_add(1, Ordering::Relaxed) + 1;
             crate::progress::count("Bilder und Medien", done, total, || {
                 format!("· {} neu berechnet, {} aus dem Cache", stats.processed.load(Ordering::Relaxed), stats.cached.load(Ordering::Relaxed))
@@ -141,6 +183,7 @@ fn build_one(
     file_name: &str,
     path: &Path,
     kind: MediaKind,
+    post_time: Option<std::time::SystemTime>,
     badge: &Badge,
     badge_hash: &blake3::Hash,
     cache: &Path,
@@ -149,7 +192,11 @@ fn build_one(
 ) -> Result<(MediaInfo, bool)> {
     let data = fs::read(path)?;
     if kind != MediaKind::Image {
-        outputs.insert(urls::original_path(post_url, file_name), Content::File(path.to_path_buf()));
+        let original_url = urls::original_path(post_url, file_name);
+        outputs.insert(original_url.clone(), Content::File(path.to_path_buf()));
+        if let Some(t) = post_time {
+            outputs.set_time(&original_url, t);
+        }
         let original = if kind == MediaKind::Animation { gif_size(&data) } else { None };
         let info = MediaInfo { kind, full: None, preview: None, thumb: None, original, preview_len: 0 };
         return Ok((info, false));
@@ -189,8 +236,14 @@ fn build_one(
     }
     let [full, preview, thumb] = cached.map(|m| m.expect("Variante vorhanden"));
 
+    // Aufnahmezeit aus dem EXIF des Originals, sonst das Datum des Beitrags
+    let taken = exif_time(&data).or(post_time);
     for (file, width) in files.iter().zip(widths) {
-        outputs.insert(urls::variant_path(post_url, width, file_name), Content::File(file.clone()));
+        let variant_url = urls::variant_path(post_url, width, file_name);
+        outputs.insert(variant_url.clone(), Content::File(file.clone()));
+        if let Some(t) = taken {
+            outputs.set_time(&variant_url, t);
+        }
     }
     let info = MediaInfo {
         kind,
@@ -203,9 +256,89 @@ fn build_one(
     Ok((info, full.oversized))
 }
 
+/// JPEG mit EXIF-Zeiten (nur für Tests): `DateTimeOriginal` und, wenn gegeben, `OffsetTimeOriginal`.
+#[cfg(test)]
+pub fn jpeg_with_exif_times(width: u16, height: u16, taken: Option<&str>, offset: Option<&str>) -> Vec<u8> {
+    let mut pixels = Vec::new();
+    for y in 0..height as u32 {
+        for x in 0..width as u32 {
+            pixels.extend_from_slice(&[(x % 256) as u8, (y % 256) as u8, 90]);
+        }
+    }
+    let mut out = Vec::new();
+    let mut enc = jpeg_encoder::Encoder::new(&mut out, 90);
+    if taken.is_some() || offset.is_some() {
+        enc.add_exif_metadata(&exif_tiff_times(taken, offset)).unwrap();
+    }
+    enc.encode(&pixels, width, height, jpeg_encoder::ColorType::Rgb).unwrap();
+    out
+}
+
+/// TIFF (little endian) mit Exif-IFD, das `DateTimeOriginal` und/oder `OffsetTimeOriginal` enthält.
+#[cfg(test)]
+fn exif_tiff_times(taken: Option<&str>, offset: Option<&str>) -> Vec<u8> {
+    let texts: Vec<(u16, Vec<u8>)> = [(0x9003u16, taken), (0x9011u16, offset)]
+        .into_iter()
+        .filter_map(|(tag, t)| t.map(|t| (tag, [t.as_bytes(), b"\0"].concat())))
+        .collect();
+    let exif_ifd_at = 8 + 2 + 12 + 4;
+    let mut data_at = exif_ifd_at + 2 + 12 * texts.len() + 4;
+    let mut out = b"II\x2A\x00\x08\x00\x00\x00".to_vec();
+    out.extend_from_slice(&1u16.to_le_bytes());
+    out.extend_from_slice(&0x8769u16.to_le_bytes()); // Zeiger auf das Exif-IFD
+    out.extend_from_slice(&4u16.to_le_bytes());
+    out.extend_from_slice(&1u32.to_le_bytes());
+    out.extend_from_slice(&(exif_ifd_at as u32).to_le_bytes());
+    out.extend_from_slice(&0u32.to_le_bytes());
+    out.extend_from_slice(&(texts.len() as u16).to_le_bytes());
+    for (tag, text) in &texts {
+        out.extend_from_slice(&tag.to_le_bytes());
+        out.extend_from_slice(&2u16.to_le_bytes()); // ASCII
+        out.extend_from_slice(&(text.len() as u32).to_le_bytes());
+        out.extend_from_slice(&(data_at as u32).to_le_bytes());
+        data_at += text.len();
+    }
+    out.extend_from_slice(&0u32.to_le_bytes());
+    for (_, text) in &texts {
+        out.extend_from_slice(text);
+    }
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    fn secs(t: Option<std::time::SystemTime>) -> Option<u64> {
+        t.map(|t| t.duration_since(std::time::SystemTime::UNIX_EPOCH).unwrap().as_secs())
+    }
+
+    #[test]
+    fn exif_time_uses_the_photo_offset_or_the_blog_zone() {
+        // ohne Zeitversatz: Zeitzone des Blogs (Winter: +01:00, Sommer: +02:00)
+        assert_eq!(secs(exif_time(&jpeg_with_exif_times(8, 8, Some("2026:12:05 18:48:36"), None))), Some(1_796_492_916));
+        assert_eq!(secs(exif_time(&jpeg_with_exif_times(8, 8, Some("2026:07:01 12:00:00"), None))), Some(1_782_900_000));
+        // mit Zeitversatz des Bildes
+        assert_eq!(secs(exif_time(&jpeg_with_exif_times(8, 8, Some("2026:12:05 18:48:36"), Some("+02:00")))), Some(1_796_489_316));
+        assert_eq!(secs(exif_time(&jpeg_with_exif_times(8, 8, Some("2026:12:05 18:48:36"), Some("-05:30")))), Some(1_796_516_316));
+    }
+
+    #[test]
+    fn exif_time_is_none_without_a_readable_date() {
+        assert_eq!(exif_time(&jpeg_with_exif_times(8, 8, None, None)), None);
+        assert_eq!(exif_time(&jpeg_with_exif_times(8, 8, Some("0000:00:00 00:00:00"), None)), None);
+        assert_eq!(exif_time(&jpeg_with_exif_times(8, 8, Some("kein Datum"), None)), None);
+        assert_eq!(exif_time(b"kein Bild"), None);
+    }
+
+    #[test]
+    fn offsets_are_parsed_strictly() {
+        assert_eq!(parse_offset("+01:00"), Some(3600));
+        assert_eq!(parse_offset("-0530"), Some(-19_800));
+        assert_eq!(parse_offset("01:00"), None);
+        assert_eq!(parse_offset("+25:00"), None);
+        assert_eq!(parse_offset("+01:75"), None);
+    }
 
     #[test]
     fn cache_key_depends_on_all_inputs() {

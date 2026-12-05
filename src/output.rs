@@ -3,6 +3,7 @@
 use std::collections::BTreeMap;
 use std::path::PathBuf;
 use std::sync::Mutex;
+use std::time::SystemTime;
 
 /// Inhalt einer Ausgabedatei.
 #[derive(Debug, Clone)]
@@ -16,6 +17,8 @@ pub enum Content {
 #[derive(Default)]
 pub struct Outputs {
     files: Mutex<BTreeMap<String, Content>>,
+    /// Gewünschte Dateizeiten einzelner Ausgaben (Beiträge, Bilder); alle anderen behalten die Zeit ihrer letzten Änderung.
+    times: Mutex<BTreeMap<String, SystemTime>>,
 }
 
 impl Outputs {
@@ -26,6 +29,15 @@ impl Outputs {
             path.push_str("index.html");
         }
         self.files.lock().unwrap().insert(path, content);
+    }
+
+    /// Legt die Dateizeit einer Ausgabe fest. Ein Pfad, der auf `/` endet, steht für `index.html`.
+    pub fn set_time(&self, url_path: &str, time: SystemTime) {
+        let mut path = url_path.to_string();
+        if path.ends_with('/') {
+            path.push_str("index.html");
+        }
+        self.times.lock().unwrap().insert(path, time);
     }
 
     pub fn contains(&self, url_path: &str) -> bool {
@@ -60,8 +72,14 @@ impl Outputs {
         }
     }
 
+    #[cfg_attr(not(test), allow(dead_code))]
     pub fn into_map(self) -> BTreeMap<String, Content> {
         self.files.into_inner().unwrap()
+    }
+
+    /// Ausgaben und die festgelegten Dateizeiten.
+    pub fn into_parts(self) -> (BTreeMap<String, Content>, BTreeMap<String, SystemTime>) {
+        (self.files.into_inner().unwrap(), self.times.into_inner().unwrap())
     }
 
     pub fn len(&self) -> usize {
@@ -113,8 +131,34 @@ fn write_atomic(dest: &std::path::Path, content: &Content) -> anyhow::Result<()>
     Ok(())
 }
 
+/// Setzt die Änderungszeit von `dest`, wenn sie (auf die Sekunde genau) abweicht.
+fn set_time(dest: &std::path::Path, time: SystemTime) -> anyhow::Result<()> {
+    use anyhow::Context;
+    let secs = |t: SystemTime| t.duration_since(SystemTime::UNIX_EPOCH).map(|d| d.as_secs()).ok();
+    let current = std::fs::metadata(dest).and_then(|m| m.modified()).ok();
+    if current.and_then(secs) == secs(time) && secs(time).is_some() {
+        return Ok(());
+    }
+    // Auf ganze Sekunden runden: Das tar-Format der Übertragung kennt nichts Feineres
+    let Some(whole) = secs(time) else { return Ok(()) };
+    let time = SystemTime::UNIX_EPOCH + std::time::Duration::from_secs(whole);
+    let file = std::fs::OpenOptions::new().write(true).open(dest).with_context(|| format!("{} öffnen", dest.display()))?;
+    file.set_modified(time).with_context(|| format!("Dateizeit von {} setzen", dest.display()))
+}
+
 /// Schreibt alle Ausgaben nach `out`: nur Geändertes, Verwaistes wird gelöscht.
+#[cfg_attr(not(test), allow(dead_code))]
 pub fn write(out: &std::path::Path, files: BTreeMap<String, Content>) -> anyhow::Result<WriteStats> {
+    write_with_times(out, files, &BTreeMap::new())
+}
+
+/// Wie [`write`], setzt aber für die Pfade in `times` die Dateizeit. Das geschieht auch bei unveränderten Dateien, damit
+/// bereits geschriebene Dateien die Zeit nachträglich bekommen; alle anderen behalten die Zeit ihrer letzten Änderung.
+pub fn write_with_times(
+    out: &std::path::Path,
+    files: BTreeMap<String, Content>,
+    times: &BTreeMap<String, SystemTime>,
+) -> anyhow::Result<WriteStats> {
     use rayon::prelude::*;
     use std::sync::atomic::{AtomicUsize, Ordering};
     let manifest_path = out.join(MANIFEST);
@@ -153,6 +197,9 @@ pub fn write(out: &std::path::Path, files: BTreeMap<String, Content>) -> anyhow:
                     if on_disk.is_some() { &changed } else { &new }.fetch_add(1, Ordering::Relaxed);
                 }
             }
+            if let Some(time) = times.get(path) {
+                set_time(&dest, *time)?;
+            }
             Ok((path.clone(), entry))
         })
         .collect::<anyhow::Result<_>>()?;
@@ -184,4 +231,63 @@ pub fn write(out: &std::path::Path, files: BTreeMap<String, Content>) -> anyhow:
         unchanged: unchanged.into_inner(),
         deleted,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::time::Duration;
+
+    fn secs(path: &std::path::Path) -> u64 {
+        std::fs::metadata(path).unwrap().modified().unwrap().duration_since(SystemTime::UNIX_EPOCH).unwrap().as_secs()
+    }
+    fn at(secs: u64) -> SystemTime {
+        SystemTime::UNIX_EPOCH + Duration::from_secs(secs)
+    }
+    fn files(pairs: &[(&str, &str)]) -> BTreeMap<String, Content> {
+        pairs.iter().map(|(p, c)| (p.to_string(), Content::Bytes(c.as_bytes().to_vec()))).collect()
+    }
+
+    #[test]
+    fn times_are_set_for_new_and_for_unchanged_files() {
+        let out = tempfile::tempdir().unwrap();
+        let times = BTreeMap::from([("/a/index.html".to_string(), at(1_796_492_916))]);
+        let stats = write_with_times(out.path(), files(&[("/a/index.html", "A"), ("/b.css", "B")]), &times).unwrap();
+        assert_eq!((stats.new, stats.unchanged), (2, 0));
+        assert_eq!(secs(&out.path().join("a/index.html")), 1_796_492_916);
+        assert!(secs(&out.path().join("b.css")) > 1_700_000_000, "Datei ohne festgelegte Zeit trägt die Schreibzeit");
+
+        // Dieselben Inhalte, aber eine andere gewünschte Zeit: nichts wird neu geschrieben, die Zeit wird nachgezogen
+        let times = BTreeMap::from([("/a/index.html".to_string(), at(1_600_000_000))]);
+        let stats = write_with_times(out.path(), files(&[("/a/index.html", "A"), ("/b.css", "B")]), &times).unwrap();
+        assert_eq!((stats.new, stats.changed, stats.unchanged), (0, 0, 2));
+        assert_eq!(secs(&out.path().join("a/index.html")), 1_600_000_000);
+    }
+
+    #[test]
+    fn untouched_files_keep_their_time_and_changed_files_get_a_new_one() {
+        let out = tempfile::tempdir().unwrap();
+        write(out.path(), files(&[("/index.html", "alt"), ("/style.css", "css")])).unwrap();
+        // Zeit der Startseite künstlich in die Vergangenheit legen
+        let old = out.path().join("index.html");
+        std::fs::OpenOptions::new().write(true).open(&old).unwrap().set_modified(at(1_000_000_000)).unwrap();
+        let css = out.path().join("style.css");
+        std::fs::OpenOptions::new().write(true).open(&css).unwrap().set_modified(at(1_000_000_000)).unwrap();
+
+        // style.css bleibt, index.html ändert sich
+        let stats = write(out.path(), files(&[("/index.html", "neu"), ("/style.css", "css")])).unwrap();
+        assert_eq!((stats.changed, stats.unchanged), (1, 1));
+        assert_eq!(secs(&css), 1_000_000_000, "unveränderte Datei behält ihre Zeit");
+        assert!(secs(&old) > 1_700_000_000, "geänderte Datei bekommt die Zeit der Änderung, nicht 1970");
+    }
+
+    #[test]
+    fn a_path_ending_in_slash_stands_for_index_html() {
+        let outputs = Outputs::default();
+        outputs.insert("/a/", Content::Bytes(b"x".to_vec()));
+        outputs.set_time("/a/", at(5));
+        let (files, times) = outputs.into_parts();
+        assert!(files.contains_key("/a/index.html"));
+        assert_eq!(times.get("/a/index.html"), Some(&at(5)));
+    }
 }

@@ -212,6 +212,8 @@ pub fn generate(opts: &BuildOptions, diag: &Diagnostics, stats: &Stats) -> Resul
                 &common,
             );
             outputs.insert(post.url.clone(), Content::Bytes(html.into_bytes()));
+            // Dateizeit der Beitragsseite: das Datum aus dem Frontmatter
+            outputs.set_time(&post.url, std::time::SystemTime::from(post.date.timestamp()));
 
             let feed_entry = (i < crate::config::FEED_ENTRIES).then(|| {
                 let abs = markdown::render_post(&post.markdown, &PostContext { url: &post.url, media, base: Some(&common.base) });
@@ -472,7 +474,8 @@ pub mod tests {
         let diag = Diagnostics::default();
         let stats = Stats::default();
         let g = generate(&test_options(root), &diag, &stats).unwrap();
-        let ws = output::write(&root.join("dist"), g.outputs.into_map()).unwrap();
+        let (files, times) = g.outputs.into_parts();
+        let ws = output::write_with_times(&root.join("dist"), files, &times).unwrap();
         (diag, stats, ws)
     }
 
@@ -1177,5 +1180,64 @@ pub mod tests {
                 .any(|ext| d.message.to_lowercase().contains(ext));
             assert!(!is_media, "Medium fehlt: {}: {}", d.file, d.message);
         }
+    }
+
+    fn mtime(path: &Path) -> u64 {
+        fs::metadata(path).unwrap().modified().unwrap().duration_since(std::time::UNIX_EPOCH).unwrap().as_secs()
+    }
+
+    /// Beitragsseite: Datum aus dem Frontmatter; Bild: EXIF-Aufnahmezeit, sonst Datum des Beitrags; alles andere: Zeit der Änderung.
+    #[test]
+    fn file_times_follow_post_date_and_exif() {
+        let root = tempfile::tempdir().unwrap();
+        fixture_site(root.path());
+        write(
+            root.path(),
+            "content/posts/tardis/index.md",
+            "---\ntitle: \"TARDIS\"\ntags: [Hüte]\ndate: 2026-09-05\nimage: \"mit-exif.jpg\"\n---\n\n![A](mit-exif.jpg)\n![B](ohne-exif.jpg)\n",
+        );
+        write(root.path(), "content/posts/tardis/mit-exif.jpg", crate::media::jpeg_with_exif_times(300, 200, Some("2026:09:05 18:48:36"), None));
+        write(root.path(), "content/posts/tardis/ohne-exif.jpg", jpeg(300, 200, 40));
+        let (diag, _, _) = build(root.path());
+        assert!(!diag.has_errors());
+        let dist = root.path().join("dist");
+
+        // Beitragsseite: 31.10.2020, 00:00 Uhr Berlin (MEZ) und 05.09.2026, 00:00 Uhr Berlin
+        assert_eq!(mtime(&dist.join("2020/10/kurbis/index.html")), 1_604_098_800);
+        assert_eq!(mtime(&dist.join("2026/09/tardis/index.html")), 1788559200);
+        // Bild mit EXIF: Aufnahmezeit (Berlin, 18:48:36, MESZ) für alle drei Größen
+        for w in ["200x", "700x", "1000x"] {
+            assert_eq!(mtime(&dist.join(format!("2026/09/tardis/{w}/mit-exif.jpg"))), 1788626916, "{w}");
+        }
+        // Bild ohne EXIF: Datum des Beitrags
+        assert_eq!(mtime(&dist.join("2026/09/tardis/700x/ohne-exif.jpg")), 1788559200);
+        // Alle anderen Dateien: Zeit dieses Builds, nicht 1970
+        for rel in ["index.html", "style.css", "rss.xml"] {
+            assert!(mtime(&dist.join(rel)) > 1_700_000_000, "{rel}");
+        }
+    }
+
+    /// Ein zweiter Build ohne Änderung fasst nichts an; ändert sich die Startseite, bekommt sie die neue Zeit, die Beitragsseiten behalten ihre.
+    #[test]
+    fn unchanged_files_keep_their_time_across_builds() {
+        let root = tempfile::tempdir().unwrap();
+        fixture_site(root.path());
+        build(root.path());
+        let dist = root.path().join("dist");
+        let (post, home) = (dist.join("2020/10/kurbis/index.html"), dist.join("index.html"));
+        // Zeit der Startseite zurückdrehen, um zu sehen, ob ein zweiter Build sie anfasst
+        let old = std::time::UNIX_EPOCH + std::time::Duration::from_secs(1_000_000_000);
+        fs::OpenOptions::new().write(true).open(&home).unwrap().set_modified(old).unwrap();
+        let (_, _, ws) = build(root.path());
+        assert_eq!((ws.new, ws.changed, ws.deleted), (0, 0, 0), "zweiter Build ändert nichts");
+        assert_eq!(mtime(&home), 1_000_000_000, "unveränderte Startseite behält ihre Zeit");
+        assert_eq!(mtime(&post), 1_604_098_800);
+
+        // Neuer Beitrag: Startseite ändert sich und bekommt die Zeit dieses Builds
+        write(root.path(), "content/posts/neu/index.md", "---\ntitle: \"Neu\"\ntags: [Hüte]\ndate: 2026-09-06\n---\n\nText.\n");
+        build(root.path());
+        assert!(mtime(&home) > 1_700_000_000, "geänderte Startseite trägt die neue Zeit");
+        assert_eq!(mtime(&dist.join("2026/09/neu/index.html")), 1788645600);
+        assert_eq!(mtime(&post), 1_604_098_800, "alter Beitrag unverändert");
     }
 }
