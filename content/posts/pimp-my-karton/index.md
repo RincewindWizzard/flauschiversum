@@ -12,12 +12,12 @@ Also um mein Gedöns zum Basteln aufzubewahren, benutze ich Kartons. Normalerwei
 
 ![schwarze Kassett](DSCF3853.JPG)
 
-Dies tat ich mit vielerlei verschiedenen Kartons, die mit der Post und durch andere Gelegenheiten kamen... ihr kennt das ja. Die sahen aber doof aus und der langen Rede kurzer Sinn: Heute geht es darum hässliche Kartons wieder aufzuhübschen, weil sie einfach zu nützlich sind zum Wegwerfen.
+Dies tat ich mit vielerlei verschiedenen Kartons, die mit der Post und durch andere Gelegenheiten kamen... ihr kennt das ja. Die sahen aber doof aus und sorgten mit ihrer verschiedentlichen Optik für eine gewisse Unruhe... der langen Rede kurzer Sinn: Heute geht es darum hässliche Kartons wieder aufzuhübschen, weil sie einfach zu nützlich sind zum Wegwerfen.
 
 ![Kartons](DSCF3832.JPG)
 ![Kartons 2](DSCF3833.JPG)
 
-Ich hab bei dem einen Karton mit der Serviettentechnik experimentiert, leider war das Ergebnis nicht so zufriedenstellend, deshalb hab ich wieder mit Abtönfarben drübergepinselt. Sowas soll bei mir auch mal vorkommen...
+Ich habe bei dem einen Karton mit der Serviettentechnik experimentiert, leider war das Ergebnis nicht so zufriedenstellend, deshalb hab ich wieder mit Abtönfarben drübergepinselt. Sowas soll bei mir auch mal vorkommen...
 
 ![Serviettentechnik](DSCF3846.JPG)
 
@@ -31,6 +31,5 @@ Der Karton wird erstmal einfach so bleiben, der größere Karton war mir dann ab
 ![fertige Kartons 3](DSCF3851.JPG)
 ![fertige Kartons 4](DSCF3852.JPG)
 
-Ich werde mich nun an ein paar anderen nützlichen Kartons austoben und dann mal meine Bastelsachen sortieren, ich habe heute auf dem Flohmarkt wieder ein paar Errungenschaften gemacht.
-Natürlich kann man auch den ganzen Karton mit Papier oder Stoff einschlagen und anderweitig dekorieren, wie immer freue ich mich auch über Bilder deiner Werke, schicke sie einfach an ermeline@flauschiversum.de und ich werde sie dem Beitrag hinzufügen, solange noch keine Kommentarfunktion existiert. Viel Spaß dabei.
-
+Ich werde mich nun an ein paar anderen nützlichen Kartons austoben und dann mal meine Bastelsachen sortieren. Ich habe heute auf dem Flohmarkt wieder ein paar Errungenschaften gemacht.
+Natürlich kann man auch den ganzen Karton mit Papier oder Stoff einschlagen und anderweitig dekorieren. Wie immer freue ich mich auch über Bilder deiner Werke, schicke sie einfach per Mail und ich werde sie dem Beitrag hinzufügen. Viel Spaß dabei.
