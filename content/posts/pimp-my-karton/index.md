@@ -32,4 +32,6 @@ Der Karton wird erstmal einfach so bleiben, der größere Karton war mir dann ab
 ![fertige Kartons 4](DSCF3852.JPG)
 
 Ich werde mich nun an ein paar anderen nützlichen Kartons austoben und dann mal meine Bastelsachen sortieren. Ich habe heute auf dem Flohmarkt wieder ein paar Errungenschaften gemacht.
-Natürlich kann man auch den ganzen Karton mit Papier oder Stoff einschlagen und anderweitig dekorieren. Wie immer freue ich mich auch über Bilder deiner Werke, schicke sie einfach per Mail und ich werde sie dem Beitrag hinzufügen. Viel Spaß dabei.
+Natürlich kann man auch den ganzen Karton mit Papier oder Stoff einschlagen und anderweitig dekorieren. Wusstest du, dass man im Baumarkt und Geschäften wo man Tapeten kaufen kann oft Probestücke kostenlos mitnehmen kann. Ein tolles Bastelmaterial mit vielen Motiven verfügbar auch zum Bücher einschlagen sind Tapeten toll geeignet.  ;) Probier das doch Mal aus.
+
+Wie immer freue ich mich auch über Bilder deiner Werke, schicke sie einfach per Mail und ich werde sie dem Beitrag hinzufügen. Viel Spaß dabei.
