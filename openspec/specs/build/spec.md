@@ -40,11 +40,15 @@ Der Build SHALL alle Dateien aus `content/static/` byte-genau an ihren Pfad rela
 - **THEN** ist `<out>/fonts/Lobster.otf` eine identische Kopie
 
 ### Requirement: Stylesheet erzeugen
-Der Build SHALL `content/style/main.css` samt seinen `@import`-Dateien zu einer einzigen, minimierten CSS-Datei `<out>/style.css` zusammenführen.
+Der Build SHALL `style/main.css` samt seinen `@import`-Dateien zu einer einzigen, minimierten CSS-Datei `<out>/style.css` zusammenführen.
 
 #### Scenario: Gestaltung geändert
-- **WHEN** in `content/style/theme.css` eine Farbe geändert und neu gebaut wird
+- **WHEN** in `style/theme.css` eine Farbe geändert und neu gebaut wird
 - **THEN** enthält `<out>/style.css` die neue Farbe
+
+#### Scenario: Live-Server
+- **WHEN** `flauschiversum serve` läuft und eine Datei unter `style/` geändert wird
+- **THEN** baut der Server neu, und die Vorschau zeigt den neuen Stil
 
 ### Requirement: Wiederholter Build
 Ein erneuter Build ohne Änderungen an den Quellen SHALL ein byte-gleiches Ausgabeverzeichnis ergeben, ohne eine Datei neu zu schreiben.
@@ -100,7 +104,7 @@ Die HTML-Templates SHALL beim Kompilieren des Generators geprüft und eingebunde
 Die Stylesheet-Quellen SHALL Standard-CSS sein, ohne LESS, Sass oder einen anderen Präprozessor. Der Build fasst sie nur zusammen (`@import`) und minimiert sie. Ein separates Werkzeug wie Node.js ist dafür nicht nötig.
 
 #### Scenario: Farbe zentral ändern
-- **WHEN** in `content/style/theme.css` der Wert von `--theme-green` geändert wird
+- **WHEN** in `style/theme.css` der Wert von `--theme-green` geändert wird
 - **THEN** übernehmen alle Stellen, die `var(--theme-green)` oder daraus abgeleitete Farben (relative Farbsyntax) verwenden, nach dem Build die neue Farbe
 
 ### Requirement: Verständliche Fehlermeldungen
@@ -251,3 +255,26 @@ Der Build SHALL jedes Schlagwort eines Posts gegen `content/tags.yaml` prüfen. 
 #### Scenario: Ohne --dist
 - **WHEN** `flauschiversum clean` ohne `--dist` ausgeführt wird
 - **THEN** bleibt `dist/` unverändert
+
+### Requirement: Dateizeiten der Ausgabe
+Der Build SHALL die Änderungszeit der HTML-Seite eines Beitrags auf das Datum aus dessen Frontmatter setzen und die der Bildvarianten auf die Aufnahmezeit aus dem EXIF des Originals, ersatzweise auf das Datum des Beitrags. Die Dateizeit aller anderen Ausgaben SHALL der Zeitpunkt ihrer letzten inhaltlichen Änderung sein, denn eine unveränderte Datei wird nicht neu geschrieben.
+
+#### Scenario: Beitragsseite
+- **WHEN** ein Beitrag das Datum `2026-12-05` trägt und gebaut wird
+- **THEN** hat `<out>/2026/12/<name>/index.html` die Änderungszeit 5. Dezember 2026, 00:00 Uhr in Europe/Berlin
+
+#### Scenario: Bild mit Aufnahmezeit
+- **WHEN** das Original eines Bildes im EXIF `DateTimeOriginal` `2026:12:05 18:48:36` trägt
+- **THEN** haben seine Varianten unter `200x/`, `700x/` und `1000x/` diese Zeit (Europe/Berlin, falls das EXIF keinen Zeitversatz nennt)
+
+#### Scenario: Bild ohne EXIF-Zeit
+- **WHEN** ein Bild kein lesbares Aufnahmedatum hat
+- **THEN** haben seine Varianten die Zeit des Beitrags
+
+#### Scenario: Unveränderte Seite
+- **WHEN** ein weiterer Build keine Änderung am Inhalt der Startseite bringt
+- **THEN** behält `index.html` ihre Dateizeit
+
+#### Scenario: Neuer Beitrag
+- **WHEN** ein neuer Beitrag die Startseite ändert
+- **THEN** bekommt `index.html` die Zeit dieses Builds, und die Beitragsseite des neuen Beitrags das Datum aus ihrem Frontmatter
