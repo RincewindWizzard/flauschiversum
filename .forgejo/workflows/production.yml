@@ -12,7 +12,9 @@
 #
 # Ablauf und Geschwindigkeit:
 #   changes  prüft per scripts/ci-code-changed.sh, ob der Push nur Blog-Inhalt oder Dokumentation ändert.
-#   test     läuft nur, wenn Code betroffen ist (sonst übersprungen); `deploy` läuft trotzdem, wenn `test` nicht fehlschlägt.
+#   test     führt die Tests nur aus, wenn Code betroffen ist (sonst enden alle Schritte übersprungen, der Job gilt als erfolgreich);
+#            so läuft `deploy` auch bei einem reinen Inhalts-Push. Ein übersprungener *Job* würde `deploy` mitreißen: Forgejo
+#            überspringt Jobs, die von einem übersprungenen Job abhängen, auch mit `if: !failure()`.
 #   deploy   holt das gebaute Programm aus dem Cache (Schlüssel aus src/, templates/, assets/, Cargo.toml, Cargo.lock) und
 #            kompiliert nur, wenn es dort fehlt. Bei einem reinen Inhalts-Push wird weder Rust installiert noch kompiliert.
 # Die Rust-Version steht hier an einer Stelle (RUST_VERSION), damit die Cache-Schlüssel nicht bei jedem Rust-Release verfallen;
@@ -61,27 +63,36 @@ jobs:
 
   test:
     needs: changes
-    if: ${{ needs.changes.outputs.code == 'true' }}
     runs-on: docker
+    # Der Job läuft immer; nur die Schritte hängen an `code`. Würde der ganze Job übersprungen, würde Forgejo auch `deploy`
+    # überspringen (siehe Kopf dieser Datei), und ein neuer Beitrag ginge nie live.
     steps:
+      - name: Keine Tests nötig (nur Inhalt oder Dokumentation geändert)
+        if: ${{ needs.changes.outputs.code != 'true' }}
+        run: echo "Push ändert keinen Code, Tests entfallen."
       - uses: https://github.com/actions/checkout@v4
+        if: ${{ needs.changes.outputs.code == 'true' }}
       - uses: https://github.com/dtolnay/rust-toolchain@master
+        if: ${{ needs.changes.outputs.code == 'true' }}
         with:
           toolchain: ${{ env.RUST_VERSION }}
       - uses: https://github.com/Swatinem/rust-cache@v2
+        if: ${{ needs.changes.outputs.code == 'true' }}
         with:
           save-if: ${{ github.ref == 'refs/heads/main' }}
       - name: Tests
+        if: ${{ needs.changes.outputs.code == 'true' }}
         run: cargo test --locked
       - name: Git-Hook prüfen
+        if: ${{ needs.changes.outputs.code == 'true' }}
         run: scripts/test-git-hook.sh
       - name: Erkennung von Inhalts-Pushs prüfen
+        if: ${{ needs.changes.outputs.code == 'true' }}
         run: scripts/test-ci-changed.sh
 
   deploy:
+    # `test` läuft immer (bei reinem Inhalt ohne Arbeit); ein fehlgeschlagener Test stoppt das Deployment
     needs: [changes, test]
-    # Auch wenn `test` übersprungen wurde (reiner Inhalts-Push); ein fehlgeschlagener Test oder Abbruch stoppt das Deployment
-    if: ${{ !failure() && !cancelled() }}
     runs-on: docker
     steps:
       - uses: https://github.com/actions/checkout@v4

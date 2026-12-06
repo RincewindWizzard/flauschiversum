@@ -9,7 +9,7 @@
 ## 2. Workflow `.forgejo/workflows/production.yml`
 
 - [x] 2.1 Job `changes` (Checkout ohne Historie, Skript mit `github.event.before` und `github.sha`; bei `workflow_dispatch` `true`) — Job `changes` (Sparse-Checkout nur `scripts/`, `github.event.before` und `github.sha`; leerer Vorgänger bei `workflow_dispatch` ergibt `true`)
-- [x] 2.2 Job `test` nur bei `needs.changes.outputs.code == 'true'`; Job `deploy` mit `needs: [changes, test]` und `if: ${{ !failure() && !cancelled() }}` — `test` mit `if: needs.changes.outputs.code == 'true'`; `deploy` mit `needs: [changes, test]` und `if: !failure() && !cancelled()`
+- [x] 2.2 Job `test` läuft immer, seine Schritte nur bei `needs.changes.outputs.code == 'true'` (Job-`if` ließ Forgejo `deploy` mit überspringen, nachgebessert nach Lauf 5.3); Job `deploy` mit `needs: [changes, test]` — `test` mit `if: needs.changes.outputs.code == 'true'`; `deploy` mit `needs: [changes, test]` und `if: !failure() && !cancelled()`
 - [x] 2.3 Cache für `target/release/flauschiversum` mit Schlüssel aus `hashFiles` über `Cargo.toml`, `Cargo.lock`, `src/**`, `templates/**`, `assets/**`; bei Treffer Toolchain-Installation, `rust-cache` und Build überspringen, `./target/release/flauschiversum deploy` statt `cargo run` — Cache für `target/release/flauschiversum` mit `hashFiles('Cargo.toml', 'Cargo.lock', 'src/**', 'templates/**', 'assets/**')`; bei Treffer entfallen Rust, `rust-cache` und `cargo build`; `./target/release/flauschiversum deploy`
 - [x] 2.4 Mit `ldd` prüfen, dass das Programm nur Systembibliotheken des Images braucht — `ldd` am Debug-Programm: nur `libgcc_s`, `libm`, `libc`; das Release-Programm wurde hier nicht gebaut
 
