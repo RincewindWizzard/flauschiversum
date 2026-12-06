@@ -8,15 +8,15 @@ image: "DSCF2867.JPG"
 excerpt: "Wenn man Wolle gesponnen hat, kommt das Verzwirnen, aber wie bekommt man die Wolle von der Spindel?"
 ---
 
-Wenn man Wolle gesponnen hat, kommt das Verzwirnen, aber wie bekommt man die Wolle von der Spindel? Du siehst hier die Wolle, die ich mit der [unterstützten Spindel](/2015/05/unterstutzte-spindel/) gesponnen habe. 
+Wenn man Wolle gesponnen hat, kommt das Verzwirnen. Aber wie bekommt man die Wolle von der Spindel? Du siehst hier die Wolle, die ich mit der [unterstützten Spindel](/2015/05/unterstutzte-spindel/) gesponnen habe. 
 
 ![Spindel mit Wolle](DSCF2867.JPG)
 
-Das Garn ist sehr dünn und ich möchte es, um den Farbverlauf zu erhalten, Navajo-Verzwirnen. Auch zum Abwickeln kann man sehr gut das Skateboard-Rad mit dem Kugellager verwenden. Ich habe einen Wollwickler und mit dem geht das Abwickeln relativ schnell, das Gute an den damit angewickelten Knäulen, man kann sowohl von Innen als auch von Außen den Faden entnehmen, was später beim Stricken praktisch sein kann, wenn es um einen bestimmten Ferbverlauf geht.
+Das Garn ist sehr dünn und ich möchte es, um den Farbverlauf zu erhalten, Navajo-Verzwirnen. Auch zum Abwickeln kann man sehr gut das Skateboard-Rad mit dem Kugellager verwenden. Ich habe einen Wollwickler und mit dem geht das Abwickeln relativ schnell. Das Gute an den damit angewickelten Knäulen, man kann sowohl von Innen als auch von Außen den Faden entnehmen, was später beim Stricken praktisch sein kann, wenn es um einen bestimmten Ferbverlauf geht.
 
 ![Wollwickler](DSCF2868.JPG)
 
-Damit mir der innere Faden nicht verlohren geht, habe ich eine neue Verwendung für meine alten Ü-Ei-Hüllen gefunden. In diese kann man den Faden klemmen und beim Abziehen des Knäuls vom Wickler, die Wolle auf das Ei ziehen. 
+Damit mir der innere Faden nicht verloren geht, habe ich eine neue Verwendung für meine alten Ü-Ei-Hüllen gefunden. In diese kann man den Faden klemmen und beim Abziehen des Knäuls vom Wickler, die Wolle auf das Ei ziehen. 
 
 ![Wolle mit Ü-Ei](DSCF2869.JPG)
 

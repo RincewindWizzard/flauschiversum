@@ -8,10 +8,9 @@ image: "DSCF4094.JPG"
 excerpt: "Ich hatte die letzte Woche den Drang etwas zu nähen."
 ---
 
-Ich hatte die letzte Woche den Drang etwas zu nähen. Auf ein Großprojekt hab ich zwar schon lange Lust aber ich wollte mich zunächst mit was Kleinem eingrooven. Herausgekommen sind dabei: Kühlpacktaschen, Tatütas. ein Paar Stulpen und ein bisschen experimentieren mit meiner Nähmaschine.
+Ich hatte die letzte Woche den Drang etwas zu nähen. Auf ein Großprojekt hab ich zwar schon lange Lust aber ich wollte mich zunächst mit was Kleinem eingrooven. Herausgekommen sind dabei: Kühlpacktaschen, Tatütas, ein Paar Stulpen und ein bisschen experimentieren mit meiner Nähmaschine.
 
 ## Kühlpacktaschen
-
 ![Monster Herzchen Kühlpacktasche](DSCF4094.JPG)
 ![Monster lila Blümchen Kühlpacktasche](DSCF4093.JPG)
 ![Raben Kühlpacktasche](DSCF4095.JPG)
@@ -19,7 +18,6 @@ Ich hatte die letzte Woche den Drang etwas zu nähen. Auf ein Großprojekt hab i
 ![Blumen Kühlpacktasche](DSCF4097.JPG)
 
 ## TaTüTas
-
 ![Rabe und Bambi 1](DSCF4101.JPG)
 ![Rabe und Bambi 2](DSCF4102.JPG)
 ![Rabe und Bambi 3](DSCF4103.JPG)

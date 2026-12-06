@@ -2,7 +2,7 @@
 title: "Die Challenge"
 permalink: /2016/05/die-challenge/
 tags: [Challenge, Sonstiges]
-author: Lucy Ermeline
+author: Ermeline
 date: 2016-05-22 14:30:23
 image: "Vorschaubild.jpg"
 excerpt: "Was ist eine Challenge? Warum macht man sowas? Wie sind die Regeln?"
@@ -11,17 +11,16 @@ excerpt: "Was ist eine Challenge? Warum macht man sowas? Wie sind die Regeln?"
 ![Materialcollage](Vorschaubild.jpg)
 
 ## Was ist eine Challenge? 
-Eine Challenge ist in unserem Falle eine Herausforderung an die Fähigkeiten der Teilnehmer. Unter gleichen Vorraussetzungen stellt hierbei Jede ihre eigenen Kunstwerke her. Es geht keinesfalls darum eine Gewinnerin zu benennen, vielmehr darum die Vielfalt kreativen Wirkens zu offenbaren.
+Eine Challenge ist in unserem Falle eine Herausforderung an die Fähigkeiten der Teilnehmer. Unter gleichen Voraussetzungen stellt hierbei Jede ihre eigenen Kunstwerke her. Es geht keinesfalls darum eine Gewinnerin zu benennen, vielmehr darum die Vielfalt kreativen Wirkens zu offenbaren.
 
 ## Warum macht man sowas? 
-Bei uns war es oftmals so, dass wir durch die Werke des anderen sehr beeindruckt waren und dennoch Jede eine eigene unterschiedliche Interpretation gewählt hätte. Wir wollten unsere unterschiedlichen Herangehensweisen wissenschaftlich dokumentieren. ;) 
+Bei uns war es oftmals so, dass wir durch die Werke des anderen sehr beeindruckt waren und dennoch Jede eine eigene unterschiedliche Interpretation gewählt hätte. Wir wollten unsere unterschiedlichen Herangehensweisen dokumentieren. ;) 
 
 ## Wie sind die Regeln?
 - Jede hat die gleichen 5 Materialien,
 - es gibt keine Absprache mit der anderen, 
 - in irgendeiner Form muss von jedem Teil etwas in dem Endprodukt enthalten sein,
 - es darf mit anderen Dingen ergänzt werden.
- 
 
 In unserem Paket sind: eine Tischdecke, eine Gardine, Reste von Stuhlhussen, eine Spitzenweste und ein Hochzeitskleid (vielmehr für Jede von allem nur die Hälfte). 
 
@@ -47,31 +46,24 @@ Dann ging es ans gerechte Zerschneiden...
 ![Kleid 7](IMG_4488.JPG)
 ![Kleid 8](IMG_4489.JPG)
 
-
 Das war vor sechs Wochen, als die Challenge offiziell begann...
-
-
 
 ...heute präsentieren wir euch endlich unsere Ergebnisse.
 
-
-
 ## Diese Fotos habt ihr als Schnupperbilder bekommen.
-
 Im ersten Update bekamt ihr zu sehen, wie wir die Gardinen-Spitze verwenden.
 ![Update 1 Ermeline](IMG_20160410_115502.jpg)
-![Update 1 Lucy](Lucy1.jpg)
+![Update 1 Mitstreiterin](Lucy1.jpg)
 
 Im zweiten Update haben wir etwas gezeigt, was wir ergänzend benutzen.
 ![Update 2 Ermeline](DSCF4374.JPG)
-![Update 2 Lucy](IMG_4503.JPG)
+![Update 2 Mitstreiterin](IMG_4503.JPG)
 
 Im dritten Update wurde alles ein wenig unscharf.
 ![Update 3 Ermeline](DSCF4420.JPG)
-![Update 3 Lucy](IMG_4540.JPG)
+![Update 3 Mitstreiterin](IMG_4540.JPG)
 
-
-## Lucy 
+## die Mitstreiterin
 Zu Beginn der Challenge war ich wirklich überwältigt von dem Haufen verschiedener Stoffe, die da vor mir lagen. Habe mich also erstmal langsam herangetastet, ein paar Färbeversuche unternommen, Kordeln gedreht und unterschiedliche Blumen fabriziert. Das Färben ging bei einigen Stoffen aber gar nicht so gut, weshalb ich mich entschied, in der Natur- und Pastellskala zu bleiben.
 
 ![überwältigender Materialberg](IMG_4492.JPG)
@@ -108,11 +100,9 @@ Warum sollen Satin und Perlen eigentlich vor der Küchentür Halt machen?, fragt
 ![Küchenhandschuh2](IMG_4546.JPG) 
 
 ### Dokumentenmäppchen
-Zum Schluß hab ich mich dann noch an ein [weiteres](/2016/01/eine-spitzensache/) Scheckkarten- und Dokumentenmäppchen gemacht. Es ist zwar so groß geworden, daß es nur für eine größere Handtasche geeignet ist, aber es läßt sich wirklich alles, was frau so braucht, darin unterbringen.
+Zum Schluß hab ich mich dann noch an ein Scheckkarten- und Dokumentenmäppchen gemacht. Es ist zwar so groß geworden, daß es nur für eine größere Handtasche geeignet ist, aber es läßt sich wirklich alles, was frau so braucht, darin unterbringen.
 
-Mir würde bestimmt noch Etliches einfallen, was sich aus den gegebenen Dingen herstellen ließe, aber ich denke, ihr habt jetzt einen Eindruck bekommen, wie unterschiedlich die Objekte sein können. In jedem Teil habe ich alle 5 Materialien verwendet. Es hat viel Spaß gebracht, und ihr werdet sicherlich noch den einen oder anderen Stoff in meinen zukünftigen Projekten entdecken. 
-
-
+Mir würde bestimmt noch Etliches einfallen, was sich aus den gegebenen Dingen herstellen ließe, aber ich denke, ihr habt jetzt einen Eindruck bekommen, wie unterschiedlich die Objekte sein können. In jedem Teil habe ich alle 5 Materialien verwendet. Es hat viel Spaß gebracht, und ich werde sicherlich noch den einen oder anderen Stoff in meinen zukünftigen Projekten verwenden. 
 
 ## Ermeline
 Nachdem wir auf dem Flohmarkt die letzte Zutat zur Challenge gefunden hatten, sah es mit der Motivation gut aus aber mit den Ideen nicht wirklich. Jedoch beim Nähen mit einer Freundin, kam mir die zündende Idee, während ich ihr die Challenge erklärte und sie sich mit Ihren Kissenbezügen plagte. Ich hatte für 3€ ein Top mit kleinen Rosen darauf gekauft und auf dieser Basis entwickelte sich meine Skizze von einem Kleid. 
@@ -197,11 +187,7 @@ Ich kam Tagelang nicht zur Ruhe, weil mir immer mehr Ideen kamen. Auch habe ich 
 Auf diesem Stand blieb das Kleid dann erstmal für fast 3 Wochen.
 Erst nachdem ein dazwischengeschobener Frühjahrsputz durchgeführt war und alles was es aufzuräumen galt aufgeräumt war, hatte ich wieder Lust die Challenge zu einem Ende zu bringen. Zu welchem Anlass ich dieses Kleid tragen werde, ist noch die Frage, denn für den Alltag ist es etwas overdressed. 
 
-
-
 ## Endprodukte
-
-### LUCY
 Tasche
 ![fertige Tasche](IMG_4547.JPG)
 ![Tasche Innenansicht](IMG_4548.JPG)
@@ -234,9 +220,6 @@ Dokumentenmäppchen
 ![Mäppchen Seite 5](DSCF4435.JPG)
 ![Mäppchen Gesamtansicht Cover](DSCF4436.JPG)
 
-
-
-### ERMELINE
 Kleid
 ![Kleid 1](DSCF4538.JPG)
 ![Kleid 2](DSCF4545.JPG)
@@ -255,5 +238,3 @@ Kleid
 ![Kleid 1](DSCF4542.JPG)
 ![schon gedreht](S0014454.jpg)
 ![schon getragen](DSCF4518.JPG)
-
-

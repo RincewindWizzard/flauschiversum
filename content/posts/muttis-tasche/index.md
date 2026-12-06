@@ -8,11 +8,11 @@ image: "DSCF3721.JPG"
 excerpt: "Neulich auf dem Flohmarkt..."
 ---
 
-Neulich auf dem Flohmarkt... fand ich diese Ledertasche. Das Leder ist noch in einem guten Zustand und sie bot sich förmlich an für ein erneutes Branding. Da sprach das Mutti: "Och, ich wollt ja auch schon längst ne neue Tasche haben. Mit schönen Blumen oder so wäre die was für mich..." 
+Neulich auf dem Flohmarkt... fand ich diese Ledertasche. Das Leder ist noch in einem guten Zustand und sie bot sich förmlich an für ein erneutes Branding.
 
-Na da haben wir uns doch direkt Zuhause hingesetzt und ein paar Blüten rausgesucht. 
+Na, da haben wir uns doch direkt Zuhause hingesetzt und ein paar Blüten rausgesucht. 
 
-Diese habe ich auf die Tasche übertragen und mit dem Brenner im Leder verewigt. Nun suchen wir noch nach einem schönen Spruch, den man zwischen den Rosen beginnen und auf der Rückseite der Tasche fortsetzen kann. Für Vorschläge bin ich offen. Mal schauen für was wir uns entscheiden und wann Mutti mit der fertigen Tasche losziehen kann. Die fertige Tasche werde ich dann noch mit Fotos ergänzen.
+Diese habe ich auf die Tasche übertragen und mit dem Brenner im Leder verewigt. Nun suche ich noch nach einem schönen Spruch, den man zwischen den Rosen beginnen und auf der Rückseite der Tasche fortsetzen kann. Für Vorschläge bin ich offen. Mal schauen für was ich mich entscheide und wann man mit der fertigen Tasche losziehen kann. Die fertige Tasche werde ich dann noch mit Fotos ergänzen.
 
 ![Tasche ganz](DSCF3721.JPG)
 
@@ -20,5 +20,4 @@ Diese habe ich auf die Tasche übertragen und mit dem Brenner im Leder verewigt.
 ![Tasche Detail 2](DSCF3723.JPG)
 ![Tasche Detail 3](DSCF3722.JPG)
 
-
-
+Funfakt: Die Tasche ist so wie sie war geblieben und hat einen neuen Besitzer gefunden. 

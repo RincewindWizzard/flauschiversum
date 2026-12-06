@@ -8,7 +8,9 @@ image: "DSCF4071.JPG"
 excerpt: "Das I-Tüpfelchen ist fertig, jetzt muss nur noch eine angemessene Robe genäht werden."
 ---
 
-Das I-Tüpfelchen ist fertig, jetzt muss nur noch eine angemessene Robe genäht werden. Dieser Hut ist in einer ich-möchte-mal-wieder-filzen-Laune entstanden und er wird meine Hutgallerie (bald muss ich anbauen) würdig erweitern. Hier hat es wie so viele meiner Hüte mit einer Spitzhutform angefangen, ich habe die 1 Meter Hohlform, die ich auch schon für [Ermelines Ersatzhüte](/2014/07/schwarzgruner-zwirbelhut/) verwendete, etwas gekürzt. Im Folgenden siehst du die unterschiedlichen Schichten, die ich gelegt habe.
+Das I-Tüpfelchen ist fertig, jetzt muss nur noch eine angemessene Robe genäht werden. Dieser Hut ist in einer ich-möchte-mal-wieder-filzen-Laune entstanden und er wird meine Hutgallerie (bald muss ich anbauen) würdig erweitern. 
+
+Hier hat es, wie bei so vielen meiner Hüte, mit einer Spitzhutform angefangen. Ich habe die 1 Meter Hohlform, die ich auch schon für [Ermelines Ersatzhüte](/2014/07/schwarzgruner-zwirbelhut/) verwendete, etwas gekürzt. Im Folgenden siehst du die unterschiedlichen Schichten, die ich gelegt habe.
 
 ![1. Seite Schicht 1](DSCF4004.JPG)
 ![1. Seite Schicht 2](DSCF4005.JPG)
@@ -19,7 +21,6 @@ Das I-Tüpfelchen ist fertig, jetzt muss nur noch eine angemessene Robe genäht 
 ![1. Seite Spitze mit Folie](DSCF4010.JPG)
 ![1. Seite Schicht 5](DSCF4011.JPG)
 ![1. Seite Schicht 6](DSCF4012.JPG)
-
 
 Jetzt einmal alles nassmachen und die Luft rausdrücken...
 
@@ -39,8 +40,7 @@ Ich habe noch eine Spitze an der Hutkrempe eingeschnitten und alles nochmal nach
 ![SpitzenSchablone 3](DSCF4029.JPG)
 ![SpitzenSchablone 4](DSCF4030.JPG)
 
-
-Jetzt habe ich alles in Form gebracht und noch an ein paar Stellen nachgewalkt, nach dem endgültigen Ausspülen der Seife musste alles irgendwie fixiert werden. Leider habe ich nicht über die Oxidationsfähigkeit von Eisen nachgedacht, so hat mein Hut ein Paar kleine Roststellen abbekommen (immer nur nichtrostende Wäscheklammern und Nadeln nehmen...), die aber noch mit der Zeit und etwas Wegschrubbeln verschwinden. 
+Jetzt habe ich alles in Form gebracht und noch an ein paar Stellen nachgewalkt, nach dem endgültigen Ausspülen der Seife musste alles irgendwie fixiert werden. Leider habe ich nicht über die Oxidationsfähigkeit von Eisen nachgedacht. So hat mein Hut ein Paar kleine Roststellen abbekommen (immer nur nichtrostende Wäscheklammern und Nadeln nehmen...), die aber noch mit der Zeit und etwas Wegschrubbeln verschwinden. 
 
 ![Hut finish 1](DSCF4036.JPG)
 ![Hut finish 2](DSCF4037.JPG)
@@ -68,4 +68,3 @@ Hier noch wenige Details. Wenn du die kleine Schlangenperle entdeckst, die habe 
 ![Hutkrempe](DSCF4067.JPG)
 ![Hutkrempe nah](DSCF4069.JPG)
 ![Krempe Spitze](DSCF4070.JPG)
-
