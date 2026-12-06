@@ -73,15 +73,19 @@ Eine Einzelseite SHALL eine Markdown-Datei unter `content/pages/` mit einem Fron
 - **THEN** wird eine Seite „About“ erzeugt, die das statische Bild `/images/Ermeline.jpg` zeigt
 
 ### Requirement: Statische Dateien und Stylesheet-Quellen
-Dateien unter `content/static/` SHALL unverändert veröffentlicht werden. Die Gestaltung SHALL als normales CSS unter `content/style/` mit dem Einstieg `content/style/main.css` vorliegen. `@import` wird beim Build aufgelöst.
+Dateien unter `content/static/` SHALL unverändert veröffentlicht werden. Die Gestaltung SHALL als normales CSS im Verzeichnis `style/` im Wurzelverzeichnis des Repositorys liegen, außerhalb von `content/` und neben `templates/`, mit dem Einstieg `style/main.css`. `@import` wird beim Build aufgelöst.
 
 #### Scenario: Schrift als statische Datei
 - **WHEN** `content/static/fonts/Lobster.otf` existiert
 - **THEN** wird die Datei unverändert veröffentlicht
 
 #### Scenario: Stylesheet aus mehreren Dateien
-- **WHEN** `content/style/main.css` `@import "theme.css";` enthält
+- **WHEN** `style/main.css` `@import "theme.css";` enthält
 - **THEN** enthält `/style.css` den Inhalt von `theme.css` an dieser Stelle
+
+#### Scenario: Stil gehört nicht zum Inhalt
+- **WHEN** das Repository nach Stylesheet-Dateien unter `content/` durchsucht wird
+- **THEN** findet sich dort keine; `content/` enthält nur Beiträge, Seiten, Startseitentext, Schlagworte, Weiterleitungen und statische Dateien
 
 ### Requirement: Animationen und Videos eines Posts
 Als Animationen SHALL animierte `.gif`-Dateien gelten, als Videos Dateien mit den Endungen `.mp4` und `.webm` (unabhängig von Groß-/Kleinschreibung) im Post-Verzeichnis. Sie werden unverändert veröffentlicht. Ist eine solche Datei größer als 20 MB, gibt der Build eine Warnung aus.

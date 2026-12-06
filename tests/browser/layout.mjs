@@ -468,6 +468,28 @@ await test('Autorzeile „Von …“: rechtsbündig mit Abstand zum Text (hell u
   }
 });
 
+await test('About-Seite: Bild ragt auf schmalen Displays nicht heraus und wird nie größer als Original und Textbereich', async () => {
+  const small = await open('/about/', 360, 740, { hasTouch: true, isMobile: true });
+  const [sw, cw] = await small.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
+  assert.ok(sw <= cw, `360 px: scrollWidth ${sw} > clientWidth ${cw}`);
+  const img = small.locator('main.page img[alt="Ermeline"]');
+  await img.evaluate((el) => el.decode());
+  const [ib, mb] = [await img.boundingBox(), await box(small, 'main.page')];
+  assert.ok(ib.x >= mb.x - 1 && ib.x + ib.width <= mb.x + mb.width + 1, 'Bild liegt im Textbereich');
+  const ratio = await img.evaluate((el) => el.naturalWidth / el.naturalHeight);
+  assert.ok(Math.abs(ib.width / ib.height - ratio) < 0.01, 'Seitenverhältnis unverändert');
+  await small.close();
+  const wide = await open('/about/', 1280);
+  const w = wide.locator('main.page img[alt="Ermeline"]');
+  await w.evaluate((el) => el.decode());
+  const [bw, nw, inner] = await w.evaluate((el) => {
+    const m = getComputedStyle(el.closest('main'));
+    return [el.getBoundingClientRect().width, el.naturalWidth, el.closest('main').clientWidth - parseFloat(m.paddingLeft) - parseFloat(m.paddingRight)];
+  });
+  assert.ok(Math.abs(bw - Math.min(nw, inner)) < 1, `1280 px: Bild ${bw} px statt min(natürlich ${nw}, Textbreite ${inner})`);
+  await wide.close();
+});
+
 await browser.close();
 for (const r of results) console.log(r.join(' – '));
 process.exit(results.every((r) => r[0] === 'ok') ? 0 : 1);
