@@ -26,7 +26,7 @@ main.page img:not([class]) {
 
 ### 2. Test
 
-Playwright (`tests/browser/layout.mjs`): About-Seite (`/about/`) bei 360 px und bei 1280 px Breite öffnen. Auf 360 px gilt `scrollWidth <= clientWidth` (kein waagerechtes Scrollen), und das Bild liegt vollständig innerhalb des Textbereichs (`rechter Rand <= rechter Rand von main.page`); auf 1280 px behält das Bild seine natürliche Breite (750 px, `width == naturalWidth`). Hell und dunkel sind unerheblich (keine Farbregel).
+Playwright (`tests/browser/layout.mjs`): About-Seite (`/about/`) bei 360 px und bei 1280 px Breite öffnen. Auf 360 px gilt `scrollWidth <= clientWidth` (kein waagerechtes Scrollen), und das Bild liegt vollständig innerhalb des Textbereichs (`rechter Rand <= rechter Rand von main.page`); auf 1280 px ist das Bild so breit wie `min(Originalbreite, Breite des Textbereichs)` (der Textbereich ist mit rund 700 px schmaler als das 750 px breite Original, das Bild wird also auch auf dem Desktop auf die Textbreite verkleinert). Hell und dunkel sind unerheblich (keine Farbregel).
 
 ## Risks / Trade-offs
 

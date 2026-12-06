@@ -13,4 +13,4 @@ Bilder auf Einzelseiten SHALL unverändert mit ihrer angegebenen URL eingebunden
 
 #### Scenario: Breites Display
 - **WHEN** die About-Seite auf einem breiten Bildschirm (z. B. 1280 px) geöffnet wird
-- **THEN** wird das Bild in seiner natürlichen Breite gezeigt, nicht größer
+- **THEN** ist das Bild so breit wie das Original, höchstens aber so breit wie der Textbereich, und nie größer

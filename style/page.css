@@ -11,6 +11,13 @@ main.page {
     margin-bottom: 1.6em;
   }
 
+  /* Einfache Bilder (Markdown `![…](…)` auf Einzelseiten, rohes <img>) passen sich dem Textbereich an und behalten ihr
+     Seitenverhältnis; vergrößert wird nie. Bilder mit Klasse (img.author, Karten, figure.media) haben eigene Regeln. */
+  & img:not([class]) {
+    max-width: 100%;
+    height: auto;
+  }
+
   & li > p:last-child, & blockquote > :last-child {
     margin-bottom: 0;
   }
