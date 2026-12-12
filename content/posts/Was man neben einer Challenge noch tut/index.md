@@ -28,6 +28,3 @@ Ich habe mich anstecken lassen vom Larp-Waffen-Bau. Und ich hätte definitiv als
 ![Nudelholz](DSCF4370.JPG)
 ![Spiegeleier](DSCF4371.JPG)
 
-## Anhänge
-
-![](IMG_20160410_105223.jpg)
