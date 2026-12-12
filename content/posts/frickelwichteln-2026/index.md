@@ -42,7 +42,7 @@ zwei selbstgestrickte Lesezeichen im Kreuzstich, teilweise sogar ein selbstentwi
 ![Wichtelgeschenk 2.3](PXL_20261208_182004653.jpg)
 Eine gehäkelte Interpretation eines Tatzelwurms in Form einer plüschigen Katze für eine liebe Katzennärrin. 
 
-![Wichtelgeschenk 3](PXL_20261208_181902033.jpg)
+![Wichtelgeschenk 3.1](PXL_20261208_181902033.jpg)
 gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neuen Besitzer füllen und zwei aus Perlen gefertigte Gottesanbeterinnen die an einem Zweig sitzen und bald ihren neuen Wohnsitz an den Zimmerpflanzen einnehmen werden. 
 
 ![Wichtelgeschenk 4.1](PXL_20261208_181810742.jpg)
