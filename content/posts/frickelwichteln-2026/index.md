@@ -49,7 +49,8 @@ Gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neue
 
 ![Wichtelgeschenk 4.1](PXL_20261208_181810742.jpg)
 ![Wichtelgeschenk 4.2](PXL_20261208_181757348.jpg)
-
+![Wichtelgeschenk 4.3](PXL_20261212_194811856~2.jpg)
+Eine gewebte Borte für das Ermelinchen, mein Wichtel hat sich dafür selbst eine Technik neu beigebracht, damit ich in meinen Lieblingsfarben die Borte mit verschiedenen Katzen bekomme und zwei aus Perlen gebastelte Katzen, die Shubia und Jemima verblüffend ähnlich sehen und ein süßer Pin für meine Kutte. 
 
 ![Wichtelgeschenk 5.1](PXL_20261129_155800024.jpg)
 ![Wichtelgeschenk 5.2](PXL_20261129_155736754.jpg)
@@ -64,7 +65,3 @@ Gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neue
 ![Wichtelgeschenk 5.11](PXL_20261129_155218402.jpg)
 ![Wichtelgeschenk 5.12](PXL_20261129_155201868.jpg)
 ![Wichtelgeschenk 5.13](PXL_20261129_155150256.jpg)
-
-## Anhänge
-
-![Wichtelgeschenk 4.2](PXL_20261212_194811856~2.jpg)
