@@ -16,3 +16,5 @@ date: 2026-12-09
 ![weben](PXL_20261209_175651670.jpg)
 ![Skizze Grinsekatze](PXL_20261124_182619443.jpg)
 ![Prototypenbau](PXL_20261124_182615033.jpg)
+![Regenbogenborte](PXL_20261212_201314276.jpg)
+![Regenbogen Nah](PXL_20261212_201325934.jpg)
