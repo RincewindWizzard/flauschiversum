@@ -10,7 +10,7 @@ Jede/r von uns hat eine Person gezogen, die es zu bewichteln galt. Der Sachwert 
 
 Ich bin absolut begeistert und hätte mich selbst über jedes einzelne Geschenk so sehr gefreut. Wenn ihr auch eine Handarbeitsgruppe habt, kann ich das gegenseitige Wichteln absolut empfehlen. Ich glaube wir waren alle so happy und es wird kaum eine Gruppe geben außer unter Handarbeitenden, die deine Arbeit so wertschätzen können wie Personen die selbst Frickler sind. 
 
-Als Inspiration galt dieser ausgefüllte Steckbrief.
+Als Inspiration galt dieser ausgefüllte Steckbrief, was hättest du mir geschenkt? 
 
 Name: Ermeline
 Das mag ich: Katzen, Wolle Handarbeiten schöne Kleider, ausgefallene Dinge die nicht aussehen wie das was sie sind, Dinge die irgendwie magisch, mystisch, whimsy sind
@@ -32,8 +32,6 @@ Mein größter Traum: ein eigenes Haus haben wo jeder Freund willkommen ist und 
 Das würden Freunde über mich sagen: vermutlich sowas wie, "die kreative Irre" (mit einem lieb gemeinten Lächeln)
 Sonstiges: ich freue mich über alles wo man sieht, dass sich jemand Gedanken gemacht hat. 
 
-Was hättest du mir geschenkt? 
-
 Und hier seht ihr die fantastischen Geschenke unserer Wichtelrunde. 
 
 ![Wichtelgeschenk 1](PXL_20261208_182152977.jpg)
@@ -44,7 +42,7 @@ zwei selbstgestrickte Lesezeichen im Kreuzstich, teilweise sogar ein selbstentwi
 ![Wichtelgeschenk 2.3](PXL_20261208_182004653.jpg)
 Eine gehäkelte Interpretation eines Tatzelwurms in Form einer plüschigen Katze für eine liebe Katzennärrin. 
 
-![Wichtelgeschenk 3.1](PXL_20261208_181902033.jpg)
+![Wichtelgeschenk 3](PXL_20261208_181902033.jpg)
 gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neuen Besitzer füllen und zwei aus Perlen gefertigte Gottesanbeterinnen die an einem Zweig sitzen und bald ihren neuen Wohnsitz an den Zimmerpflanzen einnehmen werden. 
 
 ![Wichtelgeschenk 4.1](PXL_20261208_181810742.jpg)
