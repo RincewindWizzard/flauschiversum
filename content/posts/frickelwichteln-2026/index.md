@@ -37,7 +37,7 @@ Was hättest du mir geschenkt?
 Und hier seht ihr die fantastischen Geschenke unserer Wichtelrunde. 
 
 ![Wichtelgeschenk 1](PXL_20261208_182152977.jpg)
-zwei selbstgestrickte Lesezeichen im Kreuzstich mit geknüpften Freundschaftsband-Bänzeln, teilweise sogar ein selbstentwickeltes Muster, für eine Person die für mich der Inbegriff eines Bücherwurms im allerbesten Sinne ist. 
+Zwei selbstgestickte Lesezeichen im Kreuzstich mit geknüpften Freundschaftsband-Bänzeln, teilweise sogar ein selbstentwickeltes Muster, für eine Person die für mich der Inbegriff eines Bücherwurms im allerbesten Sinne ist. 
 
 ![Wichtelgeschenk 2.1](PXL_20261208_182101177.jpg)
 ![Wichtelgeschenk 2.2](PXL_20261208_182047671.jpg)
@@ -50,8 +50,7 @@ Eine gehäkelte Interpretation eines Tatzelwurms in Form einer plüschigen Katze
 Gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neuen Besitzer füllen und zwei aus Perlen gefertigte Gottesanbeterinnen, die an einem Zweig sitzen und ihren neuen Wohnsitz an den Zimmerpflanzen eingenommen haben. 
 
 ![Wichtelgeschenk 4.1](PXL_20261208_181810742~2.jpg)
-![Wichtelgeschenk 4.2](PXL_20261208_181757348.jpg)
-![Wichtelgeschenk 4.3](PXL_20261212_194811856~2.jpg)
+![Wichtelgeschenk 4.2](PXL_20261212_194811856~2.jpg)
 Eine gewebte Borte für das Ermelinchen, mein Wichtel hat sich dafür selbst eine Technik neu beigebracht, damit ich in meinen Lieblingsfarben die Borte mit verschiedenen Katzen bekomme und zwei aus Perlen gebastelte Katzen, die Shubia und Jemima verblüffend ähnlich sehen und ein süßer Pin für meine Kutte. 
 
 ![Wichtelgeschenk 5.1](PXL_20261129_155201868.jpg)
