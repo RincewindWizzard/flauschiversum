@@ -1,6 +1,6 @@
 ---
-title: "Muttis Tasche"
-permalink: /2016/01/muttis-tasche/
+title: "Ledertasche mit Rosen"
+permalink: /2016/01/ledertasche-mit-rosen/
 tags: [Taschen, Upcycling, Leder, Brandings]
 author: Ermeline
 date: 2016-01-24 18:25:10
