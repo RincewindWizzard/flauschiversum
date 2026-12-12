@@ -42,11 +42,15 @@ zwei selbstgestrickte Lesezeichen im Kreuzstich, teilweise sogar ein selbstentwi
 ![Wichtelgeschenk 2.3](PXL_20261208_182004653.jpg)
 Eine gehäkelte Interpretation eines Tatzelwurms in Form einer plüschigen Katze für eine liebe Katzennärrin. 
 
-![Wichtelgeschenk 3](PXL_20261208_181902033.jpg)
-gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neuen Besitzer füllen und zwei aus Perlen gefertigte Gottesanbeterinnen die an einem Zweig sitzen und bald ihren neuen Wohnsitz an den Zimmerpflanzen einnehmen werden. 
+![Wichtelgeschenk 3.1](PXL_20261208_181902033.jpg)
+![Wichtelgeschenk 3.2](IMG-20261212-WA0011-2.jpg)
+![Wichtelgeschenk 3.3](IMG-20261212-WA0012-2.jpg)
+Gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neuen Besitzer füllen und zwei aus Perlen gefertigte Gottesanbeterinnen, die an einem Zweig sitzen und ihren neuen Wohnsitz an den Zimmerpflanzen eingenommen haben. 
 
 ![Wichtelgeschenk 4.1](PXL_20261208_181810742.jpg)
 ![Wichtelgeschenk 4.2](PXL_20261208_181757348.jpg)
+
+
 ![Wichtelgeschenk 5.1](PXL_20261129_155800024.jpg)
 ![Wichtelgeschenk 5.2](PXL_20261129_155736754.jpg)
 ![Wichtelgeschenk 5.3](PXL_20261129_155542483.jpg)
@@ -60,8 +64,3 @@ gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neue
 ![Wichtelgeschenk 5.11](PXL_20261129_155218402.jpg)
 ![Wichtelgeschenk 5.12](PXL_20261129_155201868.jpg)
 ![Wichtelgeschenk 5.13](PXL_20261129_155150256.jpg)
-
-## Anhänge
-
-![Wichtelgeschenk 3.2](IMG-20261212-WA0011-2.jpg)
-![Wichtelgeschenk 3.3](IMG-20261212-WA0012-2.jpg)
