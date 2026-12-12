@@ -64,3 +64,7 @@ Gehäkelte Topflappen, die unerwartet eine vorhandene Topflappenlücke beim neue
 ![Wichtelgeschenk 5.11](PXL_20261129_155218402.jpg)
 ![Wichtelgeschenk 5.12](PXL_20261129_155201868.jpg)
 ![Wichtelgeschenk 5.13](PXL_20261129_155150256.jpg)
+
+## Anhänge
+
+![Wichtelgeschenk 4.2](PXL_20261212_194811856~2.jpg)
