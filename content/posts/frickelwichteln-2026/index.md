@@ -10,7 +10,7 @@ Jede/r von uns hat eine Person gezogen, die es zu bewichteln galt. Der Sachwert 
 
 Ich bin absolut begeistert und hätte mich selbst über jedes einzelne Geschenk so sehr gefreut. Wenn ihr auch eine Handarbeitsgruppe habt, kann ich das gegenseitige Wichteln absolut empfehlen. Ich glaube wir waren alle so happy und es wird kaum eine Gruppe geben außer unter Handarbeitenden, die deine Arbeit so wertschätzen können wie Personen die selbst Frickler sind. 
 
-Als Inspiration galt dieser ausgefüllte Steckbrief, was hättest du mir geschenkt? 
+Als Inspiration galt dieser ausgefüllte Steckbrief.
 
 Name: Ermeline
 Das mag ich: Katzen, Wolle Handarbeiten schöne Kleider, ausgefallene Dinge die nicht aussehen wie das was sie sind, Dinge die irgendwie magisch, mystisch, whimsy sind
@@ -31,6 +31,8 @@ Mein größter Traum: ein eigenes Haus haben wo jeder Freund willkommen ist und 
 3 Worte die mich beschreiben: kreativ, präsent, hilfsbereit
 Das würden Freunde über mich sagen: vermutlich sowas wie, "die kreative Irre" (mit einem lieb gemeinten Lächeln)
 Sonstiges: ich freue mich über alles wo man sieht, dass sich jemand Gedanken gemacht hat. 
+
+Was hättest du mir geschenkt? 
 
 Und hier seht ihr die fantastischen Geschenke unserer Wichtelrunde. 
 
