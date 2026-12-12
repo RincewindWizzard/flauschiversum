@@ -1,20 +1,34 @@
 ---
 title: "Kammgewebte Regenbögen"
 permalink: /2026/12/kammgewebte-regenboegen/
+tags: [Basteln, Wolle, weben]
 author: Ermeline
 date: 2026-12-09
+image: "PXL_20261209_195448547.jpg"
+excerpt: "Kotzende kammgewebte Regenbögen, was sonst?"
 ---
-## Anhänge
+Kotzende kammgewebte Regenbögen, was sonst? 
 
-![löschen](PXL_20261209_195657881.jpg)
+Ich habe schonmal Brettchen gewebt und mir auch einen eigenen Webrahmen dafür gebaut, aber dann habe ich ihn nie wieder angefasst. Ich liebe aber gewebte Borten, nur das Brettchenweben war nie ganz meins. Das Kammweben hat mich aber als einfachere und schnellere Variante schon lange interessiert. 
+
+Andere würden sich vermutlich einen schlichten kleinen Kamm kaufen und erstmal ausprobieren ob das was für einen ist. Ich habe mir aber vorgestellt, das ich Regenbögen weben möchte und beim Weben sollen Regenwolken Regenbögen kotzen. also habe ich erst eine Zeichnung gemacht. 
+
+![Skizze Grinsekatze](PXL_20261124_182619443.jpg)
+Und es ist nicht bei kotzenden Wolken geblieben, kann ich an dieser Stelle schonmal sagen. 
+
+![Prototypenbau](PXL_20261124_182615033.jpg)
 ![Prototyp](PXL_20261209_195641611.jpg)
+Diesen Entwurf habe ich dann aus Sperrholz ausgesägt und mit einem Skalpell die Aussparungen für die Kaffeerührstabchen gemacht und mit Schaschlikspießen sind die Seitenstreben entstanden.
+
 ![Webkämme](PXL_20261209_195620217.jpg)
+So weit so gut, aber das geht noch schöner. An einem Wochenende haben meine bessere Hälfte und ich uns dann an Blender gesetzt und diese Wolke dann nochmal modelliert und zum 3D-Druck geschickt. Was soll ich sagen, die Kämme sind angekommen und ich habe mich noch nach Feierabend hingesetzt mir alles vorbereitet und direkt mit meiner ersten Kammwebborte gestartet. 
+
+Mit Sockenwolle sind nun 3,30m Regenbogenborte entstanden, die ich plane an einem Kleidungsstück anzunähen und dort in Szene zu setzen. 
+
 ![Kammweben](PXL_20261209_195459857.jpg)
 ![Regenbogenkotze](PXL_20261209_195448547.jpg)
 ![gewebtes Band](PXL_20261209_195437629.jpg)
 ![abends auf dem Sofa](PXL_20261209_195417233.jpg)
 ![weben](PXL_20261209_175651670.jpg)
-![Skizze Grinsekatze](PXL_20261124_182619443.jpg)
-![Prototypenbau](PXL_20261124_182615033.jpg)
 ![Regenbogenborte](PXL_20261212_201314276.jpg)
 ![Regenbogen Nah](PXL_20261212_201325934.jpg)
