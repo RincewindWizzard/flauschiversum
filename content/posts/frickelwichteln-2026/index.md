@@ -1,8 +1,11 @@
 ---
 title: "Frickelwichteln 2026"
 permalink: /2026/12/frickelwichteln-2026/
+tags: [Basteln, Häkeln, Sticken, weben, Katzen]
 author: Ermeline
 date: 2026-12-09
+image: "PXL_20261208_182152977.jpg"
+excerpt: "Ein Jahr voller Frickelei neigt sich seinem Ende zu und auch bei der Frickelgruppe haben wir einen würdigen Abschluss gefunden."
 ---
 Ein Jahr voller Frickelei neigt sich seinem Ende zu und auch bei der Frickelgruppe haben wir einen würdigen Abschluss gefunden. Begeisterte Frickelnde haben sich hier gegenseitig bewichtelt. 
 
