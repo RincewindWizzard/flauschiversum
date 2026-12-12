@@ -26,3 +26,5 @@ date: 2026-12-09
 ![Wichtelgeschenk 5.11](PXL_20261129_155218402.jpg)
 ![Wichtelgeschenk 5.12](PXL_20261129_155201868.jpg)
 ![Wichtelgeschenk 5.13](PXL_20261129_155150256.jpg)
+![Wichtelgeschenk 3.2](IMG-20261212-WA0011.jpg)
+![Wichtelgeschenk 3.3](IMG-20261212-WA0012.jpg)
