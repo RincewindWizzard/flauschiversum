@@ -65,3 +65,7 @@ Eine gewebte Borte für das Ermelinchen, mein Wichtel hat sich dafür selbst ein
 ![Wichtelgeschenk 5.11](PXL_20261129_155218402.jpg)
 ![Wichtelgeschenk 5.12](PXL_20261129_155201868.jpg)
 ![Wichtelgeschenk 5.13](PXL_20261129_155150256.jpg)
+
+## Anhänge
+
+![Wichtelgeschenk 4.1](PXL_20261208_181810742~2.jpg)
