@@ -10,27 +10,27 @@ Jede/r von uns hat eine Person gezogen, die es zu bewichteln galt. Der Sachwert 
 
 Ich bin absolut begeistert und hätte mich selbst über jedes einzelne Geschenk so sehr gefreut. Wenn ihr auch eine Handarbeitsgruppe habt, kann ich das gegenseitige Wichteln absolut empfehlen. Ich glaube wir waren alle so happy und es wird kaum eine Gruppe geben außer unter Handarbeitenden, die deine Arbeit so wertschätzen können wie Personen die selbst Frickler sind. 
 
-Als Inspiration galt dieser ausgefüllte Steckbrief.
+Als Inspiration galt dieser ausgefüllte Steckbrief, ich teile hier Mal exemplarisch meinen mit euch.
 
-Name: Ermeline
-Das mag ich: Katzen, Wolle Handarbeiten schöne Kleider, ausgefallene Dinge die nicht aussehen wie das was sie sind, Dinge die irgendwie magisch, mystisch, whimsy sind
-Das mag ich nicht: Lügen, Faschismus, Unzuverlässigkeit, Soya, 100% Polyester und Rosinen
-Hobbies: Stricken, Häkeln, Klöppeln, Spinnen, alles mit Wolle und Basteln
-Haustiere/Kinder: 2 Katzen Shubia und Jemima
-Lieblingsessen: Kartoffelsuppe, Erdbeertorte, Raffaello 
-Lieblingswort: Shenanigans, Klöterkram, Klönschnack, Gedöns Supercalifragelistigexpialigetisch
-Lieblingsfarbe: blau, türkis, grün, lila und Farbverläufe aus diesen Farben und mit anderen Farben und Regenbögen 
-Lieblingsort: Zuhause wo mein Mann und meine Katzen sind
-Lieblingstier: Katze und alles katzenartige, because ACAB - all cats are beautiful
-Lieblingskleidungsstück: Kleider
-Wenn ich mir meinen Namen aussuchen könnte, würde ich heißen: Ermeline Adelrune Wollknoll 
-Wenn ich ein Fabelwesen wäre, wäre ich: einen menschenartiges Katzenwesen (ich wäre flauschig und niedlich aber auch dank meiner Daumen in der Lage zu stricken) 
-Wenn ich morgen im Lotto gewinnen würde, würde ich: mir ein Haus kaufen und mich dort kreativ selbstverwirklichen und Dinge für meine Katzen bauen
-Mit diesem Film-/Buchcharakter identifiziere ich mich: Hutmacher aus Alice im Wunderland, aber auch die schrägen Charaktere aus Serien wie Abby aus Criminal Minds oder Kimmi Gibler aus Fuller House und Mabel aus Gravity Falls
-Mein größter Traum: ein eigenes Haus haben wo jeder Freund willkommen ist und sich Menschen zum kreativen Austausch und Beisammensein treffen.
-3 Worte die mich beschreiben: kreativ, präsent, hilfsbereit
-Das würden Freunde über mich sagen: vermutlich sowas wie, "die kreative Irre" (mit einem lieb gemeinten Lächeln)
-Sonstiges: ich freue mich über alles wo man sieht, dass sich jemand Gedanken gemacht hat. 
+- Name: Ermeline
+- Das mag ich: Katzen, Wolle, Handarbeiten schöne Kleider, ausgefallene Dinge die nicht aussehen wie das was sie sind, Dinge die irgendwie magisch, mystisch, whimsy sind
+- Das mag ich nicht: Lügen, Faschismus, Unzuverlässigkeit, Soya, 100% Polyester und Rosinen
+- Hobbies: Stricken, Häkeln, Klöppeln, Spinnen, alles mit Wolle und Basteln
+- Haustiere/Kinder: 2 Katzen Shubia und Jemima
+- Lieblingsessen: Kartoffelsuppe, Erdbeertorte, Raffaello 
+- Lieblingswort: Shenanigans, Klöterkram, Klönschnack, Gedöns, Supercalifragelistigexpialigetisch
+- Lieblingsfarbe: blau, türkis, grün, lila und Farbverläufe aus diesen Farben und mit anderen Farben und Regenbögen 
+- Lieblingsort: Zuhause wo mein Mann und meine Katzen sind
+- Lieblingstier: Katze und alles katzenartige, because ACAB - all cats are beautiful
+- Lieblingskleidungsstück: Kleider
+- Wenn ich mir meinen Namen aussuchen könnte, würde ich heißen: Ermeline Adelrune Wollknoll 
+- Wenn ich ein Fabelwesen wäre, wäre ich: ein menschenartiges Katzenwesen (ich wäre flauschig und niedlich aber auch dank meiner Daumen in der Lage zu stricken) 
+- Wenn ich morgen im Lotto gewinnen würde, würde ich: mir ein Haus kaufen und mich dort kreativ selbst verwirklichen und Dinge für meine Katzen bauen
+- Mit diesem Film-/Buchcharakter identifiziere ich mich: Hutmacher aus Alice im Wunderland, aber auch die schrägen Charaktere aus Serien wie Abby aus Criminal Minds oder Kimmi Gibler aus Fuller House und Mabel aus Gravity Falls
+- Mein größter Traum: ein eigenes Haus haben wo jeder Freund willkommen ist und sich Menschen zum kreativen Austausch und Beisammensein treffen.
+- 3 Worte die mich beschreiben: kreativ, präsent, hilfsbereit
+- Das würden Freunde über mich sagen: vermutlich so was wie, "die kreative Irre" (mit einem lieb gemeinten Lächeln)
+- Sonstiges: ich freue mich über alles wo man sieht, dass sich jemand Gedanken gemacht hat. 
 
 Was hättest du mir geschenkt? 
 
