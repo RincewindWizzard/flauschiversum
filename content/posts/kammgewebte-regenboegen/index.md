@@ -32,3 +32,8 @@ Mit Sockenwolle sind nun 3,30m Regenbogenborte entstanden, die ich plane an eine
 ![weben](PXL_20261209_175651670.jpg)
 ![Regenbogenborte](PXL_20261212_201314276.jpg)
 ![Regenbogen Nah](PXL_20261212_201325934.jpg)
+
+## Anhänge
+
+![Webkämme](PXL_20261209_195620217~2.jpg)
+![Prototyp](PXL_20261209_195641611~2.jpg)
