@@ -25,7 +25,7 @@ Der Text nach dem Frontmatter SHALL als Markdown interpretiert werden. Eingebett
 - **THEN** erscheint im erzeugten HTML ein Zeilenumbruch an dieser Stelle
 
 ### Requirement: Bilder eines Posts
-Als Bilder eines Posts SHALL alle Dateien mit den Endungen `.jpg`, `.jpeg`, `.png` und `.webp` (unabhängig von Groß-/Kleinschreibung) sowie nicht animierte `.gif` im Post-Verzeichnis gelten. Dateinamen können Umlaute und Leerzeichen enthalten. Begleitdateien (`.xmp`, `.xcf`, `.html` und andere) werden nicht veröffentlicht.
+Als Bilder eines Posts SHALL alle Dateien mit den Endungen `.jpg`, `.jpeg`, `.png` und `.webp` (unabhängig von Groß-/Kleinschreibung) sowie nicht animierte `.gif` im Post-Verzeichnis gelten. Dateinamen können Umlaute und Leerzeichen enthalten. Alle anderen Dateien eines Post-Verzeichnisses regelt die Anforderung „Beitragsdateien“.
 
 #### Scenario: Bild mit Leerzeichen im Namen
 - **WHEN** `content/posts/winter-is-coming/Schwacher Moment.jpg` existiert
@@ -37,7 +37,7 @@ Als Bilder eines Posts SHALL alle Dateien mit den Endungen `.jpg`, `.jpeg`, `.pn
 
 #### Scenario: Nicht unterstützte Datei
 - **WHEN** ein Post-Verzeichnis eine `.xcf`-Datei enthält
-- **THEN** wird diese Datei nicht veröffentlicht
+- **THEN** wird sie nicht als Bild verarbeitet, aber als Beitragsdatei unverändert veröffentlicht
 
 ### Requirement: Bildreferenzen im Markdown
 Bilder, Animationen und Videos SHALL im Markdown eines Posts mit `![Alt-Text](Dateiname)` und einem relativen Dateinamen aus dem Post-Verzeichnis eingebunden werden. Der Alt-Text ist die Beschreibung. Verweist eine relative Referenz auf eine Datei, die nicht als Medium des Posts existiert, gibt der Build eine Warnung mit Post und Dateinamen aus.
@@ -145,3 +145,18 @@ Erlaubte Schlagworte SHALL in `content/tags.yaml` stehen (je Eintrag `name`). Sc
 #### Scenario: Schlagwort in anderer Schreibweise
 - **WHEN** `content/tags.yaml` das Schlagwort „Hüte“ enthält und ein Post `tags: [hüte]` angibt
 - **THEN** trägt der Post das Schlagwort „Hüte“
+
+### Requirement: Beitragsdateien
+Jede Datei im Post-Verzeichnis, die nicht schon als Bild, Animation oder Video gilt, SHALL unverändert veröffentlicht werden und unter `<Post-URL><Dateiname>` erreichbar sein, sodass relative Links im Markdown funktionieren. `index.md`, Dateien mit einem Namen ab `.` und Unterverzeichnisse sind ausgenommen. Ab 20 MB warnt der Build.
+
+#### Scenario: Blender-Datei verlinkt
+- **WHEN** das Post-Verzeichnis `2026-11-25_Webkamm.blend` enthält und der Text `[hier](2026-11-25_Webkamm.blend)` verlinkt
+- **THEN** liegt die Datei unverändert unter `<Post-URL>2026-11-25_Webkamm.blend`, und der Link im HTML zeigt darauf
+
+#### Scenario: Versteckte Datei
+- **WHEN** das Post-Verzeichnis `.DS_Store` enthält
+- **THEN** wird sie nicht veröffentlicht
+
+#### Scenario: Große Beitragsdatei
+- **WHEN** ein Post eine Datei mit 35 MB enthält
+- **THEN** wird sie veröffentlicht, und der Build warnt mit Dateiname und Größe
