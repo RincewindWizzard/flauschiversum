@@ -34,11 +34,11 @@ Jeder Push auf den Branch `dev`, auch durch einen Merge, und jeder Push auf eine
 - **THEN** zeigt die Leiste `dev`, nicht den Namen des gemergten Branches
 
 ### Requirement: Prüfung vor der Veröffentlichung
-Vor der Veröffentlichung SHALL die Pipeline die Inhalte prüfen und die Tests ausführen. Schlägt eine Prüfung fehl, wird nichts veröffentlicht, und die zuletzt veröffentlichte Staging-Seite bleibt unverändert.
+Vor der Veröffentlichung SHALL die Pipeline die Inhalte prüfen und die Tests ausführen. Schlägt eine Prüfung fehl (Fehler, nicht Warnung), wird nichts veröffentlicht, und die zuletzt veröffentlichte Staging-Seite bleibt unverändert.
 
 #### Scenario: Fehler im Frontmatter
 - **WHEN** ein Post auf dem gepushten Branch ein unbekanntes Schlagwort trägt
-- **THEN** bricht der Lauf mit der Meldung des Builds ab, und die Staging-Seite zeigt weiter den vorigen Stand
+- **THEN** meldet der Lauf die Warnung des Builds und veröffentlicht trotzdem
 
 #### Scenario: Fehlschlagender Test
 - **WHEN** ein Test fehlschlägt

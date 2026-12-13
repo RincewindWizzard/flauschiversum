@@ -76,7 +76,7 @@ Der Build SHALL nach dem Schreiben alle Dateien und leeren Verzeichnisse im Ausg
 - **THEN** bricht der Build ab, ohne etwas zu löschen
 
 ### Requirement: Inhalte prüfen
-`flauschiversum check` SHALL alle Inhalte prüfen, ohne etwas zu schreiben: Frontmatter, doppelte URLs, Bildreferenzen und interne Links. Fehler beenden das Programm mit einem Exit-Code ungleich 0. Warnungen werden nur ausgegeben. `build` führt dieselben Prüfungen aus.
+`flauschiversum check` SHALL alle Inhalte prüfen, ohne etwas zu schreiben: Frontmatter, doppelte URLs, Bildreferenzen und interne Links. Probleme in einzelnen Posts, Einzelseiten, Medien und Weiterleitungen sind Warnungen und beenden das Programm nicht: Im Zweifel wird veröffentlicht. Nur Fehler, die die ganze Seite unbrauchbar machen (zum Beispiel eine kaputte `content/tags.yaml` oder ein fehlendes Verzeichnis `content/posts/`), beenden das Programm mit einem Exit-Code ungleich 0. `build` führt dieselben Prüfungen aus.
 
 #### Scenario: Kaputter interner Link
 - **WHEN** ein Post auf `/2014/01/gibts-nicht/` verlinkt und diese URL nicht erzeugt wird
@@ -174,7 +174,7 @@ Die Fortschrittsmeldungen SHALL nur von den Kommandos ausgelöst werden; Tests u
 - **THEN** werden keine Fortschrittsmeldungen ausgegeben
 
 ### Requirement: Weiterleitungen prüfen und erzeugen
-Der Build SHALL die Datei `content/redirects.yaml` (Liste `von: nach`, jeweils interne Pfade mit führendem und abschließendem `/`) auswerten und für jeden Eintrag unter dem alten Pfad eine Weiterleitungsseite erzeugen. Verweist ein Eintrag auf sich selbst, hat ein Ziel, das nicht existiert, oder liegt die alte Adresse auf einer vorhandenen Seite, bricht der Build mit der Angabe des Eintrags ab. Die Datei darf fehlen.
+Der Build SHALL die Datei `content/redirects.yaml` (Liste `von: nach`, jeweils interne Pfade mit führendem und abschließendem `/`) auswerten und für jeden Eintrag unter dem alten Pfad eine Weiterleitungsseite erzeugen. Verweist ein Eintrag auf sich selbst, hat ein Ziel, das nicht existiert, oder liegt die alte Adresse auf einer vorhandenen Seite, warnt der Build mit der Angabe des Eintrags und ignoriert ihn; die übrigen Weiterleitungen und die Seite werden normal erzeugt. Die Datei darf fehlen.
 
 #### Scenario: Gültige Weiterleitung
 - **WHEN** `content/redirects.yaml` den Eintrag `/kategorie/basteln/: /tag/basteln/` enthält
@@ -182,22 +182,22 @@ Der Build SHALL die Datei `content/redirects.yaml` (Liste `von: nach`, jeweils i
 
 #### Scenario: Ziel existiert nicht
 - **WHEN** ein Eintrag auf `/tag/gibtsnicht/` verweist
-- **THEN** bricht der Build ab und nennt den Eintrag
+- **THEN** warnt der Build mit dem Eintrag, ignoriert ihn und läuft weiter
 
 #### Scenario: Alte Adresse belegt
 - **WHEN** die alte Adresse eines Eintrags bereits eine Seite hat
-- **THEN** bricht der Build ab und nennt die Adresse
+- **THEN** warnt der Build mit der Adresse, ignoriert den Eintrag und läuft weiter
 
 #### Scenario: Keine Datei
 - **WHEN** `content/redirects.yaml` fehlt
 - **THEN** baut der Build ohne Weiterleitungen und ohne Fehler
 
 ### Requirement: Schlagworte prüfen
-Der Build SHALL jedes Schlagwort eines Posts gegen `content/tags.yaml` prüfen. Ein unbekanntes Schlagwort bricht den Build ab und nennt Post, Wert und – wenn vorhanden – das ähnlichste erlaubte Schlagwort. Doppelte Schlagworte in einem Post und Schlagworte, die weniger als zwei Posts tragen, werden als Warnung gemeldet. Hat ein Post noch ein Feld `category`, meldet der Build eine Warnung mit dem Hinweis, den Wert als Schlagwort zu führen; das Feld wird sonst ignoriert.
+Der Build SHALL jedes Schlagwort eines Posts gegen `content/tags.yaml` prüfen. Ein unbekanntes Schlagwort wird als Warnung mit Post, Wert und – wenn vorhanden – dem ähnlichsten erlaubten Schlagwort gemeldet und aus dem Post entfernt; der Post wird veröffentlicht. Doppelte Schlagworte in einem Post und Schlagworte, die weniger als zwei Posts tragen, werden als Warnung gemeldet. Hat ein Post noch ein Feld `category`, meldet der Build eine Warnung mit dem Hinweis, den Wert als Schlagwort zu führen; das Feld wird sonst ignoriert.
 
 #### Scenario: Tippfehler im Schlagwort
 - **WHEN** ein Post `tags: [Kazen]` angibt und „Katzen“ erlaubt ist
-- **THEN** bricht der Build ab und nennt den Post, „Kazen“ und den Vorschlag „Katzen“
+- **THEN** warnt der Build mit Post, „Kazen“ und dem Vorschlag „Katzen“, der Post erscheint ohne dieses Schlagwort, und der Build läuft weiter
 
 #### Scenario: Altes Feld category
 - **WHEN** ein Post noch `category: basteln` im Frontmatter hat

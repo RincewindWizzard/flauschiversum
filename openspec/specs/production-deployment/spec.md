@@ -130,7 +130,7 @@ Für Umgebungen ohne GitHub Actions SHALL das Repository einen `post-receive`-Ho
 - **THEN** passiert nichts
 
 #### Scenario: Fehler im Build
-- **WHEN** der Build mit einem Fehler im Inhalt abbricht
+- **WHEN** der Build mit einem schweren Fehler abbricht (zum Beispiel kaputte `content/tags.yaml`)
 - **THEN** wird nichts übertragen, und der Pusher erhält die Fehlermeldung
 
 ### Requirement: Prüfung der Live-Seite
@@ -179,7 +179,7 @@ Der Forgejo-Workflow `.forgejo/workflows/production.yml` SHALL `cargo test` und 
 
 #### Scenario: Fehler im Inhalt
 - **WHEN** ein Push nur Inhalt ändert und ein Beitrag ein unbekanntes Schlagwort trägt
-- **THEN** bricht der Build beim Deployen mit der Meldung des Programms ab, und auf dem Server ändert sich nichts
+- **THEN** meldet der Build beim Deployen eine Warnung und die Seite wird trotzdem deployed
 
 #### Scenario: Änderung nicht bestimmbar
 - **WHEN** der Vorgänger-Commit des Pushs nicht abrufbar ist, der Lauf von Hand gestartet wurde oder die Prüfung fehlschlägt

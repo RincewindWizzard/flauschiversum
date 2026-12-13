@@ -30,7 +30,7 @@ Jeder Post SHALL unter der URL erreichbar sein, die im Frontmatter-Feld `permali
 - **THEN** bleibt seine URL unverändert
 
 ### Requirement: Live-URLs sind maßgeblich
-Die Menge der Post-URLs SHALL alle 194 URLs enthalten, unter denen die Posts auf https://flauschiversum.de/ vor dem Neubau erreichbar waren. Dazu trägt jeder dieser Posts seine Live-URL als `permalink`. Zwei Posts mit derselben URL sind ein Fehler, und der Build bricht ab.
+Die Menge der Post-URLs SHALL alle 194 URLs enthalten, unter denen die Posts auf https://flauschiversum.de/ vor dem Neubau erreichbar waren. Dazu trägt jeder dieser Posts seine Live-URL als `permalink`. Haben zwei Posts dieselbe URL, warnt der Build; der zuerst geladene (nach Verzeichnisname) behält die URL, der andere wird übersprungen.
 
 #### Scenario: Abweichender Slug
 - **WHEN** der Post „Gib´s mir!… - Audrey II“ vom Mai 2014 veröffentlicht wird
@@ -38,7 +38,7 @@ Die Menge der Post-URLs SHALL alle 194 URLs enthalten, unter denen die Posts auf
 
 #### Scenario: Doppelte URL
 - **WHEN** zwei Posts denselben `permalink` haben
-- **THEN** bricht der Build mit einer Fehlermeldung ab, die beide Post-Verzeichnisse nennt
+- **THEN** warnt der Build mit beiden Post-Verzeichnissen, nur einer der beiden Posts wird veröffentlicht, und der Build läuft weiter
 
 ### Requirement: URL der Einzelseiten
 Jede Einzelseite SHALL unter `/<slug>/` erreichbar sein, wobei der Slug aus ihrem Titel gebildet wird. Die bestehenden Seiten sind `/about/`, `/impressum/` und `/tipps-und-tricks/`.
@@ -117,11 +117,11 @@ Alle vom Generator in HTML, Feed und Sitemap geschriebenen URLs SHALL nach RFC 3
 - **THEN** endet die URL im `src`-Attribut auf `700x/Schwacher%20Moment.jpg`
 
 ### Requirement: Reservierte Pfade
-Einzelseiten und Posts SHALL keine URL verwenden, die mit den Pfaden `/themen/`, `/suche/`, `/beitraege/`, `/tag/` oder `/pagefind/` übereinstimmt oder darunter liegt. Eine Kollision bricht den Build ab.
+Einzelseiten und Posts SHALL keine URL verwenden, die mit den Pfaden `/themen/`, `/suche/`, `/beitraege/`, `/tag/` oder `/pagefind/` übereinstimmt oder darunter liegt. Ein Post mit reserviertem Pfad wird mit Warnung übersprungen, eine Einzelseite ebenso; der Build läuft weiter.
 
 #### Scenario: Einzelseite mit reserviertem Titel
 - **WHEN** eine Einzelseite den Titel „Themen“ hat
-- **THEN** bricht der Build ab und nennt die Datei und die kollidierende URL `/themen/`
+- **THEN** warnt der Build mit Datei und kollidierender URL `/themen/`, die Seite entfällt, und der Build läuft weiter
 
 ### Requirement: Konfigurierbare Basis-URL
 Der Build SHALL eine Basis-URL (Standard `https://flauschiversum.de`) annehmen können, die nur aus Schema und Host besteht (z.B. `https://staging.flauschiversum.de`), ohne Pfadanteil. Alle Absolut-URLs in kanonischen Verweisen, Open Graph, strukturierten Daten, Sitemap und Feed richten sich nach dieser Basis. Interne Verweise bleiben wurzelbezogen (`/themen/`), und die Dateien im Ausgabeverzeichnis liegen unabhängig von der Basis an denselben Stellen.
