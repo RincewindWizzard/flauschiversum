@@ -33,3 +33,6 @@ Mit Sockenwolle sind nun 3,30m Regenbogenborte entstanden, die ich plane an eine
 ![Regenbogen Nah](PXL_20261212_201325934.jpg)
 
 Wie findet ihr meine Regenbogenborte? Zum Ende hin hatte ich den Dreh mit der Fadenspannung raus und es ging Ratz fatz, ein tolles Setup auch für unterwegs in der Bahn oder wenn man Mal irgendwo länger sitzt. 
+
+
+Die 3D Datei zum Drucken findet ihr [hier](2026-11-25_Webkamm.blend).
