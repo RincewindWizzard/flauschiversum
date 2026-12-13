@@ -1,13 +1,13 @@
 ---
-title: "kostenlose Strickanleitungen"
-permalink: /2014/06/kostenlose-strickanleitungen/
-tags: [Stricken, Linktipps, Wolle]
+title: "kostenlose Anleitungen"
+permalink: /2014/06/kostenlose-Anleitungen/
+tags: [Stricken, Linktipps, Wolle, Häkeln, weben]
 author: Ermeline
 date: 2014-06-29 15:32:06
-excerpt: "Sooo dann wollen wir doch mal das Wissen um meine Strickanleitungsquellen teilen."
+excerpt: "Sooo dann wollen wir doch mal das Wissen um meine Anleitungsquellen teilen."
 ---
 
-Sooo dann wollen wir doch mal das Wissen um meine Strickanleitungsquellen teilen. Also als erstes gilt es erneut [ravelry](https://www.ravelry.com/account/login) zu erwähnen, die Registrierung ist kostenlos und man kann aus einem mordsmäßig großen Fundus schöpfen. Viele Anleitungen der folgenden Seiten werden dort auch schon auf verschiedenste Weisen verlinkt sein.
+Sooo dann wollen wir doch mal das Wissen um meine Anleitungsquellen teilen. Also als erstes gilt es erneut [ravelry](https://www.ravelry.com/account/login) zu erwähnen, die Registrierung ist kostenlos und man kann aus einem mordsmäßig großen Fundus schöpfen. Viele Anleitungen der folgenden Seiten werden dort auch schon auf verschiedenste Weisen verlinkt sein.
 Für diejenigen, die sich nicht registrieren wollen...
 
 - [Garnstudio](http://www.garnstudio.com/lang/de/kategori_oversikt.php)
