@@ -4,7 +4,6 @@ permalink: /2016/04/was-man-neben-einer-challenge-noch-tut/
 tags: [Challenge, Sonstiges]
 author: Lucy, Ermeline
 date: 2016-04-18 13:50:11
-image: "IMG_20160410_105223.jpg"
 excerpt: "Es gibt viele Dinge, die neben der Challenge von Lucy und mir entstanden sind."
 ---
 
