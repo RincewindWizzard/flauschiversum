@@ -452,13 +452,14 @@ pub mod tests {
         write(
             root,
             "content/posts/alraune/index.md",
-            "---\ntitle: \"Alraune\"\npermalink: /2014/01/alraune/\nauthor: Ermeline\ntags: [LARP, Hüte]\ndate: 2014-01-04 19:10:28\nimage: \"DSCF0527.jpg\"\nexcerpt: \"Mal wieder etwas für das Hobby LARP.\"\n---\n\n![Alraune oben](DSCF0527.jpg)\n![Alraune nah oben](DSCF0528.jpg)\n![Clip](clip.mp4)\n\nMal wieder etwas für das Hobby LARP.\n\n![Ohrenschützer](DSCF0531.jpg)\n\nSiehe [Kürbis](/2020/10/kurbis/) und [kaputt](/2014/01/gibts-nicht/).\n",
+            "---\ntitle: \"Alraune\"\npermalink: /2014/01/alraune/\nauthor: Ermeline\ntags: [LARP, Hüte]\ndate: 2014-01-04 19:10:28\nimage: \"DSCF0527.jpg\"\nexcerpt: \"Mal wieder etwas für das Hobby LARP.\"\n---\n\n![Alraune oben](DSCF0527.jpg)\n![Alraune nah oben](DSCF0528.jpg)\n![Clip](clip.mp4)\n\nMal wieder etwas für das Hobby LARP.\n\n![Ohrenschützer](DSCF0531.jpg)\n\nSiehe [Kürbis](/2020/10/kurbis/), [kaputt](/2014/01/gibts-nicht/) und die [3D-Datei](Webkamm.blend).\n",
         );
         write(root, "content/posts/alraune/DSCF0527.jpg", jpeg(800, 600, 40));
         write(root, "content/posts/alraune/DSCF0528.jpg", jpeg(600, 800, 90));
         write(root, "content/posts/alraune/DSCF0531.jpg", jpeg(1200, 900, 150));
         write(root, "content/posts/alraune/clip.mp4", b"kein echtes Video");
-        write(root, "content/posts/alraune/Stifttextur.xcf", b"ignoriert");
+        write(root, "content/posts/alraune/Webkamm.blend", b"BLENDER-v300");
+        write(root, "content/posts/alraune/.DS_Store", b"versteckt");
         write(
             root,
             "content/posts/kuerbis/index.md",
@@ -553,7 +554,11 @@ pub mod tests {
             assert!(root.join("dist/2014/01/alraune").join(f).is_file(), "{f}");
         }
         assert_eq!(fs::read(root.join("dist/2014/01/alraune/clip.mp4")).unwrap(), b"kein echtes Video");
-        assert!(!root.join("dist/2014/01/alraune/Stifttextur.xcf").exists());
+        // Beliebige Beitragsdateien werden unverändert durchgereicht, versteckte nicht
+        assert_eq!(fs::read(root.join("dist/2014/01/alraune/Webkamm.blend")).unwrap(), b"BLENDER-v300");
+        assert!(!root.join("dist/2014/01/alraune/.DS_Store").exists());
+        let alraune = fs::read_to_string(root.join("dist/2014/01/alraune/index.html")).unwrap();
+        assert!(alraune.contains("Webkamm.blend"), "Link auf die Datei fehlt");
         assert!(fs::read(root.join("dist/2020/10/kurbis/700x/kürbis thumb.png")).unwrap().starts_with(b"\x89PNG"));
         assert_eq!(stats.processed.load(Ordering::Relaxed), 4);
 

@@ -208,7 +208,21 @@ fn is_local(dest: &str) -> bool {
 /// Rendert Markdown eines Posts. Bilder eines Absatzes werden zu einer Mediengruppe.
 pub fn render_post(md: &str, ctx: &PostContext) -> Rendered {
     let normalized = normalize(md);
-    let events: Vec<Event> = Parser::new_ext(&normalized, options()).collect();
+    // Links auf Beitragsdateien (`[hier](Datei.blend)`) zeigen auf die veröffentlichte Datei (im Feed absolut)
+    let events: Vec<Event> = Parser::new_ext(&normalized, options())
+        .map(|ev| match ev {
+            Event::Start(Tag::Link { link_type, dest_url, title, id }) => {
+                let name = urls::decode_path(&dest_url);
+                let dest_url = if is_local(&name) && ctx.media.get(&name).is_some_and(|i| i.kind == MediaKind::File) {
+                    media_url(ctx, &name).into()
+                } else {
+                    dest_url
+                };
+                Event::Start(Tag::Link { link_type, dest_url, title, id })
+            }
+            other => other,
+        })
+        .collect();
     let mut out = String::new();
     let mut missing = Vec::new();
     let mut media_count = 0usize;
@@ -256,7 +270,7 @@ pub fn render_post(md: &str, ctx: &PostContext) -> Rendered {
                     }
                     k += 1;
                 }
-                if is_local(&dest) && ctx.media.contains_key(&dest) {
+                if is_local(&dest) && ctx.media.get(&dest).is_some_and(|i| i.kind != MediaKind::File) {
                     group.push(MediaRef { file_name: dest, alt });
                     j = k + 1;
                     continue;
@@ -367,6 +381,8 @@ fn write_figure(out: &mut String, m: &MediaRef, info: &MediaInfo, ctx: &PostCont
             let loading = if *count == 0 { "" } else { " loading=\"lazy\"" };
             let _ = write!(out, "<figure class=\"media\"><img src=\"{src}\"{size} alt=\"{alt}\"{loading}>{caption}</figure>");
         }
+        // Dateien werden nur verlinkt, nie als Figure gezeigt (siehe Prüfung beim Parsen)
+        MediaKind::File => {}
         MediaKind::Video => {
             let src = media_url(ctx, &m.file_name);
             let label = if m.alt.is_empty() { String::new() } else { format!(" aria-label=\"{alt}\"") };

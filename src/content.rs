@@ -17,6 +17,8 @@ pub enum MediaKind {
     Animation,
     /// Video, wird unverändert ausgeliefert.
     Video,
+    /// Beliebige andere Datei (z. B. `.blend`, `.pdf`), wird unverändert ausgeliefert und nur verlinkt.
+    File,
 }
 
 #[derive(Debug, Clone)]
@@ -87,7 +89,12 @@ pub struct Site {
 
 /// Ordnet eine Datei anhand ihrer Endung (und bei GIF ihres Inhalts) ein.
 pub fn classify(path: &Path) -> Option<MediaKind> {
-    let ext = path.extension()?.to_str()?.to_ascii_lowercase();
+    let name = path.file_name()?.to_str()?;
+    // Versteckte Dateien (`.DS_Store` o. Ä.) und Dateien ohne Endung bleiben draußen
+    if name.starts_with('.') {
+        return None;
+    }
+    let ext = path.extension().and_then(|e| e.to_str()).unwrap_or("").to_ascii_lowercase();
     match ext.as_str() {
         "jpg" | "jpeg" | "png" | "webp" => Some(MediaKind::Image),
         "gif" => {
@@ -95,7 +102,7 @@ pub fn classify(path: &Path) -> Option<MediaKind> {
             Some(if gif_frame_count(&data) > 1 { MediaKind::Animation } else { MediaKind::Image })
         }
         "mp4" | "webm" => Some(MediaKind::Video),
-        _ => None,
+        _ => Some(MediaKind::File),
     }
 }
 
@@ -572,9 +579,11 @@ mod tests {
         assert_eq!(classify(&p("e.webp")), Some(MediaKind::Image));
         assert_eq!(classify(&p("f.mp4")), Some(MediaKind::Video));
         assert_eq!(classify(&p("g.WebM")), Some(MediaKind::Video));
-        assert_eq!(classify(&p("h.xcf")), None);
-        assert_eq!(classify(&p("i.xmp")), None);
-        assert_eq!(classify(&p("j.html")), None);
+        assert_eq!(classify(&p("h.xcf")), Some(MediaKind::File));
+        assert_eq!(classify(&p("i.blend")), Some(MediaKind::File));
+        assert_eq!(classify(&p("j.pdf")), Some(MediaKind::File));
+        assert_eq!(classify(&p("LIESMICH")), Some(MediaKind::File));
+        assert_eq!(classify(&p(".DS_Store")), None);
     }
 
     fn write_post(root: &Path, dir: &str, frontmatter: &str) {

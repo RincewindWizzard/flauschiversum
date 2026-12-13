@@ -190,6 +190,15 @@ fn build_one(
     outputs: &Outputs,
     stats: &Stats,
 ) -> Result<(MediaInfo, bool)> {
+    if kind == MediaKind::File {
+        let original_url = urls::original_path(post_url, file_name);
+        outputs.insert(original_url.clone(), Content::File(path.to_path_buf()));
+        if let Some(t) = post_time {
+            outputs.set_time(&original_url, t);
+        }
+        let info = MediaInfo { kind, full: None, preview: None, thumb: None, original: None, preview_len: 0 };
+        return Ok((info, false));
+    }
     let data = fs::read(path)?;
     if kind != MediaKind::Image {
         let original_url = urls::original_path(post_url, file_name);
