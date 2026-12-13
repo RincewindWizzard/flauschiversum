@@ -168,7 +168,7 @@ pub fn build(
                     Some(((post.url.clone(), media.file_name.clone()), info))
                 }
                 Err(e) => {
-                    diag.error(&source, format!("Medium kann nicht verarbeitet werden: {e:#}"));
+                    diag.warning(&source, format!("Medium kann nicht verarbeitet werden und entfällt: {e:#}"));
                     None
                 }
             }

@@ -1,8 +1,23 @@
-## 1. Prüfung lockern
+## 1. Beiträge und Seiten (`src/content.rs`)
 
-- [ ] 1.1 In `src/content.rs` die Prüfung von `image`: Warnung (Post, Dateiname, Folge) statt Fehler, `image` entfällt, der Post wird weiter gebaut; prüfen: `cargo build` ohne Warnungen des Compilers
-- [ ] 1.2 Tests: Post mit fehlendem Vorschaubild baut mit Warnung und ohne Bild in Beitragsseite und Liste; vorhandener Test, der den Fehler erwartet, angepasst; ein anderer Frontmatter-Fehler (fehlender Titel) bricht weiter ab; prüfen: `cargo test --release` grün
-- [ ] 1.3 Mit dem früheren Fehlerfall gegenprobieren (Verweis auf ein nicht vorhandenes Bild): `flauschiversum check` zeigt die Warnung und endet mit Erfolg
+- [x] 1.1 `image` fehlt → Warnung, `image = None`; unbekanntes Schlagwort → Warnung, Schlagwort entfällt; ungültiger `permalink` → Warnung, Standard-URL; fehlender `title` → Warnung, Verzeichnisname
+- [x] 1.2 Kein/ungültiges `date`, unlesbare/ungültige/fehlende Frontmatter, Einzelseite ohne Titel → Warnung „wird übersprungen“
+- [x] 1.3 Doppelte URL und reservierter Pfad → Warnung, betroffener Inhalt wird übersprungen (nicht mehr Fehler)
+- [x] 1.4 Fehlerhafte `redirects.yaml`-Einträge (Format, Selbstverweis) → Warnung, Eintrag ignoriert
+
+## 2. Weiterleitungen und Medien
+
+- [x] 2.1 `src/site.rs`: Weiterleitung mit belegter Adresse oder fehlendem Ziel → Warnung, Eintrag ignoriert
+- [x] 2.2 `src/media/mod.rs`: nicht verarbeitbares Medium → Warnung, Medium entfällt, Seite wird trotzdem gebaut
+
+## 3. Tests
+
+- [x] 3.1 Tests je Rückfall/Überspringen (Warnung statt Fehler, andere Posts gebaut); vorhandene Tests, die Fehler erwarten, angepasst; echte Seitenfehler (`tags.yaml` kaputt) brechen weiter ab; prüfen: `cargo test --release -- --include-ignored` grün
+- [x] 3.2 Gegenprobe mit dem Fall vom 13.12. (Verweis auf nicht vorhandenes Bild): `flauschiversum check` zeigt Warnung, Exit-Code 0
+
+## 4. Schnellerer Checkout im Workflow
+
+- [x] 4.1 `.forgejo/workflows/production.yml`: alle Checkouts mit `fetch-depth: 1` (nur der neueste Commit, keine Historie); der Zeitgewinn zeigt sich erst im nächsten Lauf
 
 ## Workflow follow-up
 

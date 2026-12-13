@@ -1,7 +1,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Frontmatter eines Posts
-Die `index.md` eines Posts SHALL mit einem YAML-Frontmatter beginnen. Pflichtfelder sind `title` und `date` (`YYYY-MM-DD` oder `YYYY-MM-DD HH:MM:SS`, Ortszeit Europe/Berlin). Optional sind `permalink`, `author`, `image`, `excerpt` und `tags` (Liste von Schlagworten). Ein Feld `category` gibt es nicht mehr; Themen werden ausschließlich über Schlagworte geführt. Fehlt ein Pflichtfeld oder ist ein Feld ungültig, bricht der Build mit Datei und Feld ab. Eine Ausnahme ist `image`: Nennt es eine Datei, die im Post-Verzeichnis nicht als Bild existiert, ist das nur eine Warnung, der Post erscheint ohne Vorschaubild.
+Die `index.md` eines Posts SHALL mit einem YAML-Frontmatter beginnen. Pflichtfelder sind `title` und `date` (`YYYY-MM-DD` oder `YYYY-MM-DD HH:MM:SS`, Ortszeit Europe/Berlin). Optional sind `permalink`, `author`, `image`, `excerpt` und `tags` (Liste von Schlagworten). Ein Feld `category` gibt es nicht mehr; Themen werden ausschließlich über Schlagworte geführt. Probleme in einem Post sind Warnungen mit Datei und Feld, nie ein Grund, die Seite nicht zu veröffentlichen: Im Zweifel wird veröffentlicht, so viel wie möglich vom Post bleibt erhalten. Ein ungültiger `permalink` fällt auf die Standard-URL zurück, ein unbekanntes Schlagwort entfällt, ein nicht vorhandenes `image` entfällt (Post ohne Vorschaubild), ein fehlender `title` wird durch den Verzeichnisnamen ersetzt. Ohne gültiges `date` oder ohne lesbares Frontmatter lässt sich der Post nicht einordnen; er wird dann mit Warnung übersprungen und alle anderen Posts werden veröffentlicht.
 
 #### Scenario: Datum mit Uhrzeit
 - **WHEN** das Frontmatter `date: 2014-01-04 19:10:28` enthält
@@ -13,7 +13,7 @@ Die `index.md` eines Posts SHALL mit einem YAML-Frontmatter beginnen. Pflichtfel
 
 #### Scenario: Fehlender Titel
 - **WHEN** eine `index.md` kein Feld `title` hat
-- **THEN** bricht der Build ab und nennt den Pfad der Datei und das fehlende Feld `title`
+- **THEN** warnt der Build mit Pfad der Datei und Feld `title`, der Post erscheint mit dem Verzeichnisnamen als Titel, und der Build läuft weiter
 
 #### Scenario: Vorschaubild existiert nicht
 - **WHEN** `image` einen Dateinamen nennt, der im Post-Verzeichnis nicht als Bild existiert

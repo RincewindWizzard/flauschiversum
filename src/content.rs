@@ -234,7 +234,7 @@ fn load_redirects(root: &Path, diag: &Diagnostics) -> Vec<(String, String)> {
     let map: std::collections::BTreeMap<String, String> = match serde_yaml_ng::from_str(&text) {
         Ok(m) => m,
         Err(e) => {
-            diag.error(source, format!("Datei ist ungültig (erwartet `/alte-adresse/: /neue-adresse/`): {e}"));
+            diag.warning(source, format!("Datei ist ungültig und wird ignoriert (erwartet `/alte-adresse/: /neue-adresse/`): {e}"));
             return Vec::new();
         }
     };
@@ -243,9 +243,9 @@ fn load_redirects(root: &Path, diag: &Diagnostics) -> Vec<(String, String)> {
     for (from, to) in map {
         // Ziel darf die Startseite `/` sein, die alte Adresse nicht (sie würde die Startseite selbst ersetzen)
         if !valid(&from) || from == "/" || !valid(&to) {
-            diag.error(source, format!("Weiterleitung `{from}` → `{to}`: Adressen müssen mit `/` beginnen und enden (die alte Adresse darf nicht `/` sein)"));
+            diag.warning(source, format!("Weiterleitung `{from}` → `{to}` wird ignoriert: Adressen müssen mit `/` beginnen und enden (die alte Adresse darf nicht `/` sein)"));
         } else if from == to {
-            diag.error(source, format!("Weiterleitung `{from}` zeigt auf sich selbst"));
+            diag.warning(source, format!("Weiterleitung `{from}` zeigt auf sich selbst und wird ignoriert"));
         } else {
             out.push((from, to));
         }
@@ -280,8 +280,7 @@ pub fn load_vocabulary(root: &Path, diag: &Diagnostics) -> Vocabulary {
 }
 
 /// Prüft die `tags` eines Posts gegen die erlaubten Schlagworte.
-fn resolve_tags(source: &str, tags: Vec<String>, vocab: &Vocabulary, diag: &Diagnostics) -> Option<Vec<String>> {
-    let mut ok = true;
+fn resolve_tags(source: &str, tags: Vec<String>, vocab: &Vocabulary, diag: &Diagnostics) -> Vec<String> {
     let mut resolved: Vec<String> = Vec::new();
     for t in tags {
         match vocab.tags.iter().find(|v| v.to_lowercase() == t.to_lowercase()) {
@@ -291,30 +290,29 @@ fn resolve_tags(source: &str, tags: Vec<String>, vocab: &Vocabulary, diag: &Diag
                 let hint = closest(&t, vocab.tags.iter().map(String::as_str))
                     .map(|s| format!(" Meintest du `{s}`?"))
                     .unwrap_or_else(|| " Neue Schlagworte erst in `content/tags.yaml` eintragen.".to_string());
-                diag.error(source, format!("Feld `tags`: `{t}` ist kein bekanntes Schlagwort.{hint}"));
-                ok = false;
+                diag.warning(source, format!("Feld `tags`: `{t}` ist kein bekanntes Schlagwort und wird weggelassen.{hint}"));
             }
         }
     }
-    ok.then_some(resolved)
+    resolved
 }
 
 fn read_frontmatter(path: &Path, source: &str, diag: &Diagnostics) -> Option<Frontmatter> {
     let text = match fs::read_to_string(path) {
         Ok(t) => t,
         Err(e) => {
-            diag.error(source, format!("Datei kann nicht gelesen werden: {e}"));
+            diag.warning(source, format!("Datei kann nicht gelesen werden, wird übersprungen: {e}"));
             return None;
         }
     };
     let Some((yaml, markdown)) = split_frontmatter(&text) else {
-        diag.error(source, "Frontmatter fehlt (Datei muss mit `---` beginnen und den Block mit `---` schließen)");
+        diag.warning(source, "Frontmatter fehlt (Datei muss mit `---` beginnen und den Block mit `---` schließen); wird übersprungen");
         return None;
     };
     let mapping: serde_yaml_ng::Mapping = match serde_yaml_ng::from_str(yaml) {
         Ok(m) => m,
         Err(e) => {
-            diag.error(source, format!("Frontmatter ist kein gültiges YAML: {e}"));
+            diag.warning(source, format!("Frontmatter ist kein gültiges YAML, wird übersprungen: {e}"));
             return None;
         }
     };
@@ -343,34 +341,34 @@ fn load_post(root: &Path, dir: &Path, vocab: &Vocabulary, diag: &Diagnostics) ->
     }
     let f = |k: &str| fm.fields.get(k).filter(|v| !v.is_empty()).cloned();
 
-    let title = f("title");
-    if title.is_none() {
-        diag.error(&source, "Pflichtfeld `title` fehlt");
-    }
+    let dir_name = dir.file_name()?.to_string_lossy().into_owned();
+    let title = f("title").unwrap_or_else(|| {
+        diag.warning(&source, format!("Pflichtfeld `title` fehlt; der Beitrag erscheint mit dem Verzeichnisnamen `{dir_name}` als Titel"));
+        dir_name.clone()
+    });
     let date = match f("date") {
         None => {
-            diag.error(&source, "Pflichtfeld `date` fehlt");
+            diag.warning(&source, "Pflichtfeld `date` fehlt; Beitrag wird übersprungen");
             None
         }
         Some(raw) => {
             let parsed = parse_date(&raw);
             if parsed.is_none() {
-                diag.error(
+                diag.warning(
                     &source,
-                    format!("Feld `date` hat ein ungültiges Format: `{raw}` (erwartet `YYYY-MM-DD` oder `YYYY-MM-DD HH:MM:SS`)"),
+                    format!("Feld `date` hat ein ungültiges Format: `{raw}` (erwartet `YYYY-MM-DD` oder `YYYY-MM-DD HH:MM:SS`); Beitrag wird übersprungen"),
                 );
             }
             parsed
         }
     };
-    let (title, date) = (title?, date?);
+    let date = date?;
 
-    let dir_name = dir.file_name()?.to_string_lossy().into_owned();
     let url = match f("permalink") {
         Some(p) if p.starts_with('/') && p.ends_with('/') && !p.contains("//") => p,
         Some(p) => {
-            diag.error(&source, format!("Feld `permalink` muss mit `/` beginnen und enden: `{p}`"));
-            return None;
+            diag.warning(&source, format!("Feld `permalink` muss mit `/` beginnen und enden: `{p}`; es wird die Standard-URL verwendet"));
+            urls::default_post_url(&date, &dir_name)
         }
         None => urls::default_post_url(&date, &dir_name),
     };
@@ -396,16 +394,15 @@ fn load_post(root: &Path, dir: &Path, vocab: &Vocabulary, diag: &Diagnostics) ->
         media.push(Media { file_name, path, kind });
     }
 
-    let image = f("image");
-    if let Some(img) = &image {
+    let image = f("image").filter(|img| {
         let ok = media.iter().any(|m| &m.file_name == img && m.kind == MediaKind::Image);
         if !ok {
-            diag.error(&source, format!("Feld `image`: Bild `{img}` existiert nicht im Post-Verzeichnis"));
-            return None;
+            diag.warning(&source, format!("Feld `image`: Bild `{img}` existiert nicht im Post-Verzeichnis; der Beitrag erscheint ohne Vorschaubild"));
         }
-    }
+        ok
+    });
 
-    let tags = resolve_tags(&source, fm.tags.clone(), vocab, diag)?;
+    let tags = resolve_tags(&source, fm.tags.clone(), vocab, diag);
 
     Some(Post {
         source,
@@ -425,7 +422,7 @@ fn load_page(root: &Path, path: &Path, diag: &Diagnostics) -> Option<Page> {
     let source = rel(root, path);
     let fm = read_frontmatter(path, &source, diag)?;
     let Some(title) = fm.fields.get("title").filter(|t| !t.is_empty()).cloned() else {
-        diag.error(&source, "Pflichtfeld `title` fehlt");
+        diag.warning(&source, "Pflichtfeld `title` fehlt; Seite wird übersprungen");
         return None;
     };
     Some(Page { source, url: urls::page_url(&title), title, markdown: fm.markdown })
@@ -460,15 +457,22 @@ pub fn load(root: &Path, now: &Zoned, diag: &Diagnostics) -> Site {
         }
     }
 
-    // Doppelte URLs
-    let mut seen: HashMap<&str, &str> = HashMap::new();
-    for (url, source) in all_posts.iter().map(|p| (p.url.as_str(), p.source.as_str()))
-        .chain(pages.iter().map(|p| (p.url.as_str(), p.source.as_str())))
-    {
-        if let Some(other) = seen.insert(url, source) {
-            diag.error(source, format!("URL `{url}` wird auch von `{other}` verwendet"));
+    // Doppelte URLs: der zuerst geladene Inhalt behält die URL, der andere wird übersprungen
+    let mut seen: HashMap<String, String> = HashMap::new();
+    let mut claim = |url: &str, source: &str| -> bool {
+        match seen.get(url) {
+            Some(other) => {
+                diag.warning(source, format!("URL `{url}` wird schon von `{other}` verwendet; dieser Inhalt wird übersprungen"));
+                false
+            }
+            None => {
+                seen.insert(url.to_string(), source.to_string());
+                true
+            }
         }
-    }
+    };
+    all_posts.retain(|p| claim(&p.url, &p.source));
+    pages.retain(|p| claim(&p.url, &p.source));
 
     for tag in &vocab.tags {
         let n = all_posts.iter().filter(|p| p.tags.contains(tag)).count();
@@ -477,14 +481,16 @@ pub fn load(root: &Path, now: &Zoned, diag: &Diagnostics) -> Site {
         }
     }
 
-    for (url, source) in all_posts.iter().map(|p| (p.url.as_str(), p.source.as_str()))
-        .chain(pages.iter().map(|p| (p.url.as_str(), p.source.as_str())))
-    {
+    let reserved = |url: &str, source: &str| -> bool {
         let first = url.trim_start_matches('/').split('/').next().unwrap_or("");
         if RESERVED_PATHS.contains(&first) {
-            diag.error(source, format!("URL `{url}` ist für die Seiten des Generators reserviert (`/{first}/`); bitte anderen `permalink` oder Titel wählen"));
+            diag.warning(source, format!("URL `{url}` ist für die Seiten des Generators reserviert (`/{first}/`); dieser Inhalt wird übersprungen (bitte anderen `permalink` oder Titel wählen)"));
+            return true;
         }
-    }
+        false
+    };
+    all_posts.retain(|p| !reserved(&p.url, &p.source));
+    pages.retain(|p| !reserved(&p.url, &p.source));
 
     let total = all_posts.len();
     all_posts.retain(|p| p.date <= *now);
@@ -642,6 +648,55 @@ mod tests {
         let site = load(root.path(), &now(), &diag);
         let urls: Vec<_> = site.posts.iter().map(|p| p.url.as_str()).collect();
         assert_eq!(urls, ["/2026/01/gruene-muetze/", "/2020/10/kurbis/"]);
+    }
+
+    #[test]
+    fn content_problems_are_warnings_and_everything_else_is_published() {
+        let root = tempfile::tempdir().unwrap();
+        write_vocab(root.path());
+        write_post(root.path(), "bild", "title: Bild\ndate: 2020-01-01\nimage: fehlt.jpg\n");
+        write_post(root.path(), "tag", "title: Tag\ndate: 2020-01-02\ntags: [Katzen, Gibtsnicht]\n");
+        write_post(root.path(), "link", "title: Link\ndate: 2020-01-03\npermalink: kaputt\n");
+        write_post(root.path(), "ohne-titel", "date: 2020-01-04\n");
+        write_post(root.path(), "ohne-datum", "title: Ohne Datum\n");
+        write_post(root.path(), "reserviert", "title: Res\ndate: 2020-01-05\npermalink: /themen/x/\n");
+        write_post(root.path(), "eins", "title: Eins\ndate: 2020-01-06\npermalink: /x/\n");
+        write_post(root.path(), "zwei", "title: Zwei\ndate: 2020-01-07\npermalink: /x/\n");
+        let kaputt = root.path().join("content/posts/kaputt");
+        fs::create_dir_all(&kaputt).unwrap();
+        fs::write(kaputt.join("index.md"), "kein Frontmatter\n").unwrap();
+        fs::create_dir_all(root.path().join("content/pages")).unwrap();
+        fs::write(root.path().join("content/pages/leer.md"), "---\nfoo: bar\n---\nx\n").unwrap();
+        fs::write(root.path().join("content/redirects.yaml"), "/a/: /a/\nnicht gut: /b/\n").unwrap();
+
+        let diag = Diagnostics::default();
+        let site = load(root.path(), &now(), &diag);
+        assert!(!diag.has_errors(), "{:?}", messages(&diag));
+        let by = |t: &str| site.posts.iter().find(|p| p.title == t);
+        assert_eq!(by("Bild").unwrap().image, None);
+        assert_eq!(by("Tag").unwrap().tags, ["Katzen"]);
+        assert_eq!(by("Link").unwrap().url, "/2020/01/link/");
+        assert!(by("ohne-titel").is_some(), "Verzeichnisname als Titel");
+        assert!(by("Ohne Datum").is_none());
+        assert!(by("Res").is_none());
+        assert_eq!(site.posts.iter().filter(|p| p.url == "/x/").count(), 1);
+        assert!(site.pages.is_empty());
+        assert!(site.redirects.is_empty());
+        let m = messages(&diag).join("\n");
+        for needle in ["fehlt.jpg", "Gibtsnicht", "permalink", "`title`", "`date`", "reserviert", "wird schon von", "kein", "leer.md", "sich selbst", "nicht gut"] {
+            assert!(m.contains(needle), "{needle} fehlt in {m}");
+        }
+    }
+
+    #[test]
+    fn broken_tags_yaml_is_still_an_error() {
+        let root = tempfile::tempdir().unwrap();
+        fs::create_dir_all(root.path().join("content")).unwrap();
+        fs::write(root.path().join("content/tags.yaml"), "- {name\n").unwrap();
+        write_post(root.path(), "a", "title: A\ndate: 2020-01-01\n");
+        let diag = Diagnostics::default();
+        load(root.path(), &now(), &diag);
+        assert!(diag.has_errors());
     }
 
     fn write_vocab(root: &Path) {

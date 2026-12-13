@@ -54,6 +54,7 @@ jobs:
       - uses: https://github.com/actions/checkout@v4
         with:
           sparse-checkout: scripts
+          fetch-depth: 1
       - name: Betrifft der Push Code?
         id: check
         run: |
@@ -72,6 +73,8 @@ jobs:
         run: echo "Push ändert keinen Code, Tests entfallen."
       - uses: https://github.com/actions/checkout@v4
         if: ${{ needs.changes.outputs.code == 'true' }}
+        with:
+          fetch-depth: 1
       - uses: https://github.com/dtolnay/rust-toolchain@master
         if: ${{ needs.changes.outputs.code == 'true' }}
         with:
@@ -95,7 +98,10 @@ jobs:
     needs: [changes, test]
     runs-on: docker
     steps:
+      # Nur der neueste Commit, keine Historie: der Build liest nur den Arbeitsbaum
       - uses: https://github.com/actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       # Das gebaute Programm: gleicher Schlüssel, solange sich nichts ändert, was in das Programm eingeht. Der Inhalt unter
       # content/ und das Stylesheet unter style/ liest es erst beim Lauf, sie gehören nicht zum Schlüssel.

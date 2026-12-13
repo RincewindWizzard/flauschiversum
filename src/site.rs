@@ -289,11 +289,11 @@ pub fn generate(opts: &BuildOptions, diag: &Diagnostics, stats: &Stats) -> Resul
     // Weiterleitungen alter Adressen (Cool URIs): kleine Seite mit Meta-Refresh und kanonischem Verweis
     for (from, to) in &site.redirects {
         if outputs.contains(from) {
-            diag.error("content/redirects.yaml", format!("Weiterleitung `{from}`: unter dieser Adresse gibt es schon eine Seite"));
+            diag.warning("content/redirects.yaml", format!("Weiterleitung `{from}` wird ignoriert: unter dieser Adresse gibt es schon eine Seite"));
             continue;
         }
         if !outputs.contains(to) {
-            diag.error("content/redirects.yaml", format!("Weiterleitung `{from}` → `{to}`: Ziel existiert nicht"));
+            diag.warning("content/redirects.yaml", format!("Weiterleitung `{from}` → `{to}` wird ignoriert: Ziel existiert nicht"));
             continue;
         }
         let target = urls::encode_path(to);
