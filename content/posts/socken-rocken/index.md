@@ -6,9 +6,11 @@ date: 2026-12-14
 ---
 Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu stricken, vielleicht war es nicht das Klügste mit Loch gemusterten Kniestrümpfen aus Polywolle von Aldi anfangen zu wollen. Das ist, wie man sich denken kann, nichts geworden also tat ich Socken als meine Endgegner ab und nahm mir auch aufgrund des SecondSockSyndroms vor, nie wieder welche zu stricken und nur noch stricken zu lassen.
 
-## Die erste ihrer Art
+## Die Motivationssocken
 
 Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese absolut fantastisch weiche Regenbogen glitzernde handgefärbte Wolle von so Wollverliebt. Die ich auf dem Wollefest in Leipzig erstanden habe und mit deren Hilfe ich mich erneut meiner Socken-Nemesis gestellt habe um sie zu besiegen. Denn wie ihr im Laufe dieses Beitrags feststellen werdet, danach ging die Sockskalation erst richtig los. Dieses Sockenpaar nenne ich liebevoll meine Motivationssocken und es brauchte einen großen Motivator um mich nochmal zum Sockenstricken zu bekommen. 
+
+Diese Socken sind während der Unterrichtsstunden zu meinem beruflichen Quereinstieg entstanden und darum sind sie sogar ein doppelter Motivator gewesen. 
 
 ![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Das Garn](IMG-20240630-WA0005.jpg)
@@ -16,7 +18,11 @@ Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese
 ![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 ![Herzchenferse geschafft](IMG-20240702-WA0003.jpg)
 
-## Anhänge
+## GumGum Restesocken
 
+Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war noch genug übrig um ein vollständiges Paar in der Gumgumtechnik zu stricken. Ich hatte hier Lust die Socken zwar zusammengehörig aber unterschiedlich in den Bündchen, Fersen und Spitzen zu stricken, also haben sie die jeweils andere Farbe vom Knäul erhalten. 
 ![Gumgum Ringelsocken](IMG-20240703-WA0001.jpg)
 ![Ferse geschafft](IMG-20240705-WA0003.jpg)
+
+Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul. 
+
