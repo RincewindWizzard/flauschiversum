@@ -14,16 +14,17 @@ Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese
 
 Diese Socken sind während der Unterrichtsstunden zu meinem beruflichen Quereinstieg entstanden und darum sind sie sogar ein doppelter Motivator gewesen. 
 
-![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Das Garn](IMG-20240630-WA0005.jpg)
+![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Sie wächst](IMG-20240630-WA0017.jpg)
-![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 ![Herzchenferse geschafft](IMG-20240702-WA0003.jpg)
+![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 
 ## GumGum Restesocken 05.07.2024
 Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war noch genug übrig um ein vollständiges Paar in der Gumgumtechnik zu stricken. Ich hatte hier Lust die Socken zwar zusammengehörig aber unterschiedlich in den Bündchen, Fersen und Spitzen zu stricken, also haben sie die jeweils andere Farbe vom Knäul erhalten. 
 ![Gumgum Ringelsocken](IMG-20240703-WA0001.jpg)
 ![Ferse geschafft](IMG-20240705-WA0003.jpg)
+![fertige Gummelsocken](IMG-20240706-WA0003_042708.jpeg)
 
 ## das Dreiergespann 06.07.2024
 Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul.
@@ -55,6 +56,7 @@ Papa liebt selbstgestrickte Socken also durfte auch dieses Knäul in seiner Farb
 
 ## gegengleiche Socken 19.03.2026
 Dieses Paar habe ich von innen und außen aus dem Knäul gestrickt, weshalb die Farbabschnitte gegenläufig sind. 
+![Mittagspause](IMG-20260312-WA0001_042656.jpeg)
 ![gegenläufige Socken](IMG_20260319_200612_125727.jpg)
 
 ## zwei vermeintlich gleiche Socken 25.03.2026
@@ -75,6 +77,7 @@ Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunäc
 ![der Strang](photo_4891283023007138-3.jpg)
 ![auf der Haspel](photo_4891283114552607-3.jpg)
 ![ready to knit](photo_4891283393436773-3.jpg)
+![orange Ringel](IMG-20260714-WA0005_042620.jpeg)
 ![Orange Ringelsocken](PXL_20261114_220932966.jpg)
 ![Ringel](IMG-20261114-WA0006.jpg)
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
@@ -94,8 +97,3 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge
-
-![fertige Gummelsocken](IMG-20240706-WA0003_042708.jpeg)
-![Mittagspause](IMG-20260312-WA0001_042656.jpeg)
-![orange Ringel](IMG-20260714-WA0005_042620.jpeg)
