@@ -48,6 +48,14 @@ insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt.
 ![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
 ![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
 
+## Urlaubssocken 28.09.2025
+Diese Socken fanden ihren Weg über Umwege zu mir. Sie starteten als Langzeit-UfO von jemand anderem um dann bei mir aufgeribbelt und ihrer Bestimmung zugeführt zu werden um dann zur Besitzerin zurück zu reisen. Umso schöner ist es doch, dass die Besitzerin die Socken wirklich gerne bei ihren Urlauben dabei hat. Alle naselang erreichen mich Bilder von den Urlaubssocken.
+![Angenadelt](signal-2025-09-21-19-50-06-281.jpg)
+![fertige Socken](signal-2025-09-28-20-26-00-516.jpg)
+![an der Besitzerin](signal-2025-10-07-18-41-13-116.jpg)
+![Lanzarote besockt](signal-2025-11-25-11-08-48-819.jpg)
+![Costa Brava besockt](signal-2026-10-25-08-38-28-623.jpg)
+
 ## Schnäppchensocken 08.02.2026
 Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
@@ -128,10 +136,3 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Anhänge
-
-![Angenadelt](signal-2025-09-21-19-50-06-281.jpg)
-![fertige Socken](signal-2025-09-28-20-26-00-516.jpg)
-![an der Besitzerin](signal-2025-10-07-18-41-13-116.jpg)
-![Lanzarote besockt](signal-2025-11-25-11-08-48-819.jpg)
-![Costa Brava besockt](signal-2026-10-25-08-38-28-623.jpg)
