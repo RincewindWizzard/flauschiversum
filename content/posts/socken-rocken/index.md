@@ -39,6 +39,6 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Anhänge
+## blaue Socken zum Nikolausi 
 
 ![Socken in 43/44](PXL_20261206_214829901.jpg)
