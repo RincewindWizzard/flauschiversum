@@ -44,6 +44,12 @@ Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
 ![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
 
+## Regenbogensocken und Handschuhe 03.04.2026 
+Dieses Knäul habe ich ebenfalls vom Wollefest und meine Güte!! Wie intensiv wollen Farben sein? Kein Wunder, dass die Wolle "Ringelding Neon OMG!" heißt. Bis auf 3 Maschen habe ich die Fadenspannung konstant durchgehalten, diese Socken strickten sich komplett von selbst. Ich hab selten ein weicheres faebintensiveres Garn zwischen den Fingern gehabt. Ich liebe die Socken so sehr aber sie sind zu perfekt und schön und schade um getragen zu werden. Ich hatte am Ende noch genug Garn übrig um ein passendes Paar fingerlose Handschuhe zu stricken. 
+![Knallerfarben angenadelt](IMG_20260330_122756_010252.jpg)
+![Regenbogensocken](IMG-20260402-WA0004.jpg)
+![die Handschuhe](IMG_20260403_173058_010424.jpg)
+
 ## orange Ringelsocken 15.11.2026
 Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
 ![der Strang](photo_4891283023007138-3.jpg)
@@ -68,8 +74,3 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Regenbogensocken und Handschuhe 03.04.2026 
-Dieses Knäul habe ich ebenfalls vom Wollefest und meine Güte!! Wie intensiv wollen Farben sein? Kein Wunder, dass die Wolle "Ringelding Neon OMG!" heißt. Bis auf 3 Maschen habe ich die Fadenspannung konstant durchgehalten, diese Socken strickten sich komplett von selbst. Ich hab selten ein weicheres faebintensiveres Garn zwischen den Fingern gehabt. Ich liebe die Socken so sehr aber sie sind zu perfekt und schön und schade um getragen zu werden. Ich hatte am Ende noch genug Garn übrig um ein passendes Paar fingerlose Handschuhe zu stricken. 
-![Knallerfarben angenadelt](IMG_20260330_122756_010252.jpg)
-![Regenbogensocken](IMG-20260402-WA0004.jpg)
-![die Handschuhe](IMG_20260403_173058_010424.jpg)
