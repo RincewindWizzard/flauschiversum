@@ -25,3 +25,11 @@ Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war n
 ## das Dreiergespann
 Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul.
 ![MotivationsTriplett](Screenshot_20261214-141912.jpg)
+
+## Anhänge
+
+![Orange Rongelsocken](PXL_20261114_220932966.jpg)
+![löschen](PXL_20261114_221009171.jpg)
+![loschen](PXL_20261114_221021459.jpg)
+![Ringel](IMG-20261114-WA0006.jpg)
+![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
