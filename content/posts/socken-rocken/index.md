@@ -4,10 +4,15 @@ permalink: /2026/12/socken-rocken/
 author: Ermeline
 date: 2026-12-14
 ---
-## Anhänge
+Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu stricken, vielleicht war es nicht das Klügste mit Loch gemusterten Kniestrümpfen aus Polywolle von Aldi anfangen zu wollen. Das ist, wie man sich denken kann, nichts geworden also tat ich Socken als meine Endgegner ab und nahm mir auch aufgrund des SecondSockSyndroms vor, nie wieder welche zu stricken und nur noch stricken zu lassen.
+
+## Die erste ihrer Art
+
+Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese absolut fantastisch weiche Regenbogen glitzernde handgefärbte Wolle von so Wollverliebt. Die ich auf dem Wollefest in Leipzig erstanden habe und mit deren Hilfe ich mich erneut meiner Socken-Nemesis gestellt habe um sie zu besiegen. Denn wie ihr im Laufe dieses Beitrags feststellen werdet, danach ging die Sockskalation erst richtig los. Dieses Sockenpaar nenne ich liebevoll meine Motivationssocken und es brauchte einen großen Motivator um mich nochmal zum Sockenstricken zu bekommen. 
 
 ![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Das Garn](IMG-20240630-WA0005.jpg)
 ![Sie wächst](IMG-20240630-WA0017.jpg)
 ![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 ![Herzchenferse geschafft](IMG-20240702-WA0003.jpg)
+
