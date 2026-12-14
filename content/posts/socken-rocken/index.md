@@ -157,4 +157,8 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 DiesenSocken hier haben erst kürzlich eine neue Besitzerin gefunden. und sind auch im Sommer von den Nadeln gehüpft.
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
 
+## Anhänge
 
+![Wurmsocken Kopf](PXL_20261214_175036290.jpg)
+![Wumsocken](PXL_20261214_175017990.jpg)
+![Anfang BeetlejuiceSocken](IMG-20241013-WA0030.jpg)
