@@ -26,17 +26,6 @@ Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war n
 Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul.
 ![MotivationsTriplett](Screenshot_20261214-141912.jpg)
 
-## orange Ringelsocken 
-Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
-![der Strang](photo_4891283023007138-3.jpg)
-![auf der Haspel](photo_4891283114552607-3.jpg)
-![ready to knit](photo_4891283393436773-3.jpg)
-![Orange Ringelsocken](PXL_20261114_220932966.jpg)
-![Ringel](IMG-20261114-WA0006.jpg)
-![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
-
-
-
 ## Schnäppchensocken 08.02.2026
 Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
@@ -50,6 +39,15 @@ Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders
 ![nur noch Spitze vernähen](IMG_20260322_230835_125905.jpg)
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
 ![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
+
+## orange Ringelsocken 15.11.2026
+Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
+![der Strang](photo_4891283023007138-3.jpg)
+![auf der Haspel](photo_4891283114552607-3.jpg)
+![ready to knit](photo_4891283393436773-3.jpg)
+![Orange Ringelsocken](PXL_20261114_220932966.jpg)
+![Ringel](IMG-20261114-WA0006.jpg)
+![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
 
 ## blaue Socken zum Nikolausi 06.12.2026
 Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergange weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
