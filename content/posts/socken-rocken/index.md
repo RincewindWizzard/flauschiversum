@@ -98,8 +98,8 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge
-
+## Anhänge 03.03.2026
+Diese weichen Socken sind für meinen besten Freund entstanden und auch wenn es keinen abschließenden Fotobeweis gibt, die Spiralsocken sind fertig geworden und wurden an den rechtmäßigen Besitzer übergeben. Das Garn ist ein handgefärbtes Garn vom Wollefest. 
 ![Glitzer blaugrauviolett](IMG_20260403_180351_010509.jpg)
 ![im Knäul](IMG_20260403_181508_010535.jpg)
 ![angestrickte Spiralen](IMG-20260403-WA0022.jpg)
