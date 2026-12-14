@@ -57,4 +57,3 @@ Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch n
 ![nur och Spitze vernähen](IMG_20260322_230835_125905.jpg)
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
 ![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
-![löschen](IMG-20260325-WA0006.jpg)
