@@ -38,3 +38,4 @@ Das Garn ist von
 
 ![Das Garn](photo_4891283023007138-2.jpg)
 ![auf der Haspel](photo_4891283114552607-2.jpg)
+![ready to knit](photo_4891283393436773-2.jpg)
