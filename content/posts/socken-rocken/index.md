@@ -34,26 +34,27 @@ Das Garn ist von
 ![Ringel](IMG-20261114-WA0006.jpg)
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
 
-## wachsende Babysocken 07.12.2026
-Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben Sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
-![Babysocken](PXL_20261214_124535983.jpg)
-![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## blaue Socken zum Nikolausi 06.12.2026
-Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergange weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
-![Socken in 43/44](PXL_20261206_214829901.jpg)
 
 ## Schnäppchensocken 08.02.2026
 Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
-
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
 ![ein Schnapper](IMG-20260130-WA0003_125712.jpeg)
 ![halb fertig mit Shubia und Garnaufbewahrung](51d94eb37097ead2.jpg)
 ![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
 
-## zwei vermeintlich gleiche Socken
+## zwei vermeintlich gleiche Socken 25.03.2026
 Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders Lust und die wollte ich auch für mich stricken. Aber obwohl hier das Versprechen auf dem Knäul gegeben wurde man erhielte zwei gleiche Socken, ist doch sehr früh ersichtlich, dass bei der einen die Farbe wesentlich schwächer gefärbt ist. Ich scheine hier ein Knäul bekommen zu haben, wo zwischendrin die Farben aufgefüllt wurden. Obwohl ich grundsätzlich kein Problem mit gewollt unterschiedlichen Socken habe, war hier doch das Ziel zwei gleiche Socken zu erhalten nicht erfüllt und ich war etwas enttäuscht. Fast hätte ich sie nicht weitergestrickt, wenn sich nicht eine liebe Kollegin gemeldet hätte, die sich nicht an den verschiedenen Farben stört und den Socken eine neue Heimat geben wollte. 
 ![angenadelt](IMG_20260320_164721_125830.jpg)
 ![nur noch Spitze vernähen](IMG_20260322_230835_125905.jpg)
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
 ![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
+
+## blaue Socken zum Nikolausi 06.12.2026
+Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergange weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
+![Socken in 43/44](PXL_20261206_214829901.jpg)
+
+## wachsende Babysocken 07.12.2026
+Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
+![Babysocken](PXL_20261214_124535983.jpg)
+![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
