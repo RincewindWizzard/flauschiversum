@@ -163,4 +163,6 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 DiesenSocken hier haben erst kürzlich eine neue Besitzerin gefunden. und sind auch im Sommer von den Nadeln gehüpft.
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
 
+## Anhänge
 
+![Socken unterwegs](IMG-20251224-WA0023.jpg)
