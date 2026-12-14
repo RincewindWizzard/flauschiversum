@@ -86,6 +86,7 @@ Diese Socken sind aus einem handgefärbten Garn entstanden, das ich an unserem A
 ## nochmal Papasocken 18.02.2026
 Papa liebt selbstgestrickte Socken also durfte auch dieses Knäul in seiner Farbe an seine Füße wandern. Die Socken sind fertig geworden auf der Strickreise nach Finnland. Aus dem Rest habe ich eine Tasche für meine Powerbank gestrickt. Für meinen Papa stricke ich immer ein sehr elastisches Bündchen, das sich aber wenig zusammenzieht. Denn einschnürende Bündchen sind seine Endgegner und bei gekauften Socken werden die Bündchen einfach abgeschnitten. Um die gestrickten Socken vor der Schere zu schützen, schlage ich die Maschen für seine Socken mit zwei Nadeln an und stricke das Bündchen in 1 li 3 re und die Spitze wird aufgrund des breiten Fußes mit einer verkürzten Propellerspitze gestrickt. 
 ![Socke an Katze](393a8524e11eb689.jpg)
+![Socken unterwegs](IMG-20251224-WA0023.jpg)
 ![nochmal Papasocken](IMG-20260218-WA0005.jpg)
 ![sitzen, passen, wackeln, haben Luft](signal-2026-05-14-06-14-33-016~2.jpg)
 
@@ -165,4 +166,4 @@ DiesenSocken hier haben erst kürzlich eine neue Besitzerin gefunden. und sind a
 
 ## Anhänge
 
-![Socken unterwegs](IMG-20251224-WA0023.jpg)
+
