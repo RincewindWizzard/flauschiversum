@@ -149,3 +149,7 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 
 Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand.
 ![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
+
+## Anhänge
+
+![Restesocken](PXL_20261214_175205623.jpg)
