@@ -68,8 +68,8 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge
-
+## Regenbogensocken und Handschuhe 03.04.2026 
+Dieses Knäul habe ich ebenfalls vom Wollefest und meine Güte!! Wie intensiv wollen Farben sein? Bis auf 3 Maschen habe ich die Fabenspannung konstant durchgehalten, diese Socken strickten sich komplett von selbst. Ich hab selten ein weicheres faebintensiveres Garn zwischen den Fingern gehabt. Ich liebe die Socken so sehr aber sie sind zu perfekt und. schön und schade um getragen zu werden. Ich hatte am Ende noch genug Garn übrig um ein passendes Paar fingerlose Handschuhe zu stricken. 
 ![Knallerfarben angenadelt](IMG_20260330_122756_010252.jpg)
-![für Handschuhe hat es sogar auch noch gereicht](IMG_20260403_173058_010424.jpg)
 ![Regenbogensocken](IMG-20260402-WA0004.jpg)
+![für Handschuhe hat es sogar auch noch gereicht](IMG_20260403_173058_010424.jpg)
