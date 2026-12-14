@@ -48,10 +48,9 @@ Diese Socken sind auch aus einem ganzen Bund an Resteknäulen entstanden die gut
 ![fertige Socken](IMG-20250412-WA0004.jpg)
 
 ## Socken für die Familie 18.08.2025
-insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
+insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
 ![im Kreis der Familie](IMG-20250818-WA0004.jpg)
 ![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
-![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
 
 ## Urlaubssocken 28.09.2025
 Diese Socken fanden ihren Weg über Umwege zu mir. Sie starteten als Langzeit-UfO von jemand anderem um dann bei mir aufgeribbelt und ihrer Bestimmung zugeführt zu werden um dann zur Besitzerin zurück zu reisen. Umso schöner ist es doch, dass die Besitzerin die Socken wirklich gerne bei ihren Urlauben dabei hat. Alle naselang erreichen mich Bilder von den Urlaubssocken.
@@ -148,3 +147,5 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 ![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
 ![die fertigen Restesocken](IMG-20250317-WA0034.jpg)
 
+Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand.
+![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
