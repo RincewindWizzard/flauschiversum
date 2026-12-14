@@ -60,3 +60,4 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ## Anhänge
 
 ![der Strang](photo_4891283023007138-3.jpg)
+![auf der Haspel](photo_4891283114552607-3.jpg)
