@@ -33,6 +33,10 @@ Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch n
 ![halb fertig mit Shubia und Garnaufbewahrung](51d94eb37097ead2.jpg)
 ![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
 
+## gegengleiche Socken 19.03.2026
+Dieses Paar habe ich von innen und außen aus dem Knäul gestrickt, weshalb die Farbabschnitte gegenläufig sind. 
+![gegenläufige Socken](IMG_20260319_200612_125727.jpg)
+
 ## zwei vermeintlich gleiche Socken 25.03.2026
 Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders Lust und die wollte ich auch für mich stricken. Aber obwohl hier das Versprechen auf dem Knäul gegeben wurde man erhielte zwei gleiche Socken, ist doch sehr früh ersichtlich, dass bei der einen die Farbe wesentlich schwächer gefärbt ist. Ich scheine hier ein Knäul bekommen zu haben, wo zwischendrin die Farben aufgefüllt wurden. Obwohl ich grundsätzlich kein Problem mit gewollt unterschiedlichen Socken habe, war hier doch das Ziel zwei gleiche Socken zu erhalten nicht erfüllt und ich war etwas enttäuscht. Fast hätte ich sie nicht weitergestrickt, wenn sich nicht eine liebe Kollegin gemeldet hätte, die sich nicht an den verschiedenen Farben stört und den Socken eine neue Heimat geben wollte. 
 ![angenadelt](IMG_20260320_164721_125830.jpg)
@@ -58,6 +62,4 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Anhänge
 
-![gegenläufige Socken](IMG_20260319_200612_125727.jpg)
