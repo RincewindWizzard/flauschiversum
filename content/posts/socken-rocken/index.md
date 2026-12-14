@@ -36,6 +36,11 @@ Papa mag rot und solche Socken soll er bekommen. Ich habe hier das Knäul von In
 ![nur noch zunähen](IMG-20250311-WA0004.jpg)
 ![fertige Socken](IMG-20250313-WA0006.jpg)
 
+## wer braucht immer Socken? 09.04.2025
+Richtig, hier ist auch wieder mein Papa der Profiteur meiner inzwischen unaufhaltsamen Sockenserie. Diese schlichten roten Socken, mit Stich ins Beerenpink, gehören nun meinem liebsten Sockenabnehmer. 
+![rotes Sockenherz](signal-2025-04-09-22-24-26-500.jpg)
+![Passen Papa auch](signal-2025-04-15-15-04-18-505-1~2.jpg)
+
 ## Schnäppchensocken 08.02.2026
 Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
@@ -89,7 +94,3 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge
-
-![rotes Sockenherz](signal-2025-04-09-22-24-26-500.jpg)
-![Passen Papa auch](signal-2025-04-15-15-04-18-505-1~2.jpg)
