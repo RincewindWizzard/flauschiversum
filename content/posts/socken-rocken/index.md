@@ -50,3 +50,11 @@ Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch n
 ![ein Schnapper](IMG-20260130-WA0003_125712.jpeg)
 ![halb fertig mit Shubia und Garnaufbewahrung](51d94eb37097ead2.jpg)
 ![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
+
+## Anhänge
+
+![angenadelt](IMG_20260320_164721_125830.jpg)
+![nur och Spitze vernähen](IMG_20260322_230835_125905.jpg)
+![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
+![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
+![löschen](IMG-20260325-WA0006.jpg)
