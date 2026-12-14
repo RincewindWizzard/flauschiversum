@@ -28,6 +28,9 @@ Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für 
 
 ## orange Ringelsocken 
 Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
+![der Strang](photo_4891283023007138-3.jpg)
+![auf der Haspel](photo_4891283114552607-3.jpg)
+![ready to knit](photo_4891283393436773-3.jpg)
 ![Orange Ringelsocken](PXL_20261114_220932966.jpg)
 ![Ringel](IMG-20261114-WA0006.jpg)
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
@@ -56,9 +59,3 @@ Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der G
 Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
 ![Babysocken](PXL_20261214_124535983.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
-
-## Anhänge
-
-![der Strang](photo_4891283023007138-3.jpg)
-![auf der Haspel](photo_4891283114552607-3.jpg)
-![ready to knit](photo_4891283393436773-3.jpg)
