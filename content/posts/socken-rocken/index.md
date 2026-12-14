@@ -128,3 +128,10 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
+## Anhänge
+
+![Angenadelt](signal-2025-09-21-19-50-06-281.jpg)
+![fertige Socken](signal-2025-09-28-20-26-00-516.jpg)
+![an der Besitzerin](signal-2025-10-07-18-41-13-116.jpg)
+![Lanzarote besockt](signal-2025-11-25-11-08-48-819.jpg)
+![Costa Brava besockt](signal-2026-10-25-08-38-28-623.jpg)
