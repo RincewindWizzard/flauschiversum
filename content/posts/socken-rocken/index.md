@@ -39,6 +39,6 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## blaue Socken zum Nikolausi 
-
+## blaue Socken zum Nikolausi 06.12.2026
+Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergange weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
 ![Socken in 43/44](PXL_20261206_214829901.jpg)
