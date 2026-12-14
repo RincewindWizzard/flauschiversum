@@ -131,6 +131,12 @@ Diese Socken haben besonders viel Spaß gemacht. Nicht nur wegen dem Motiv sonde
 ![der schreiende Tom](Lizzard Scream_055436.png)
 ![der lächelnde Tom](Lizzard Smile_055501.png)
 
+## BeetlejuiceSocken 
+Kommen wir zu einem ungeliebteren Paar Socken. Angefangen wurden sie im Oktober 2024, fertiggestellt erst Anfang 2026. Der Gedanke dahinter war toll, das Garn war das falsche und die Person für die sie ursprünglich gedacht waren, ist kein Teil dieser Reise mehr. Also haben sie laaange unfertig herumgelegen obwohl nicht mehr viel zu tun war. Es fehlte nur noch die Fußspitze und die Augen mussten aufgestickt werden. Die Lippen der Würmer sind im ICord gestrickt, auf Zähne habe ich verzichtet und auch die Zacken habe ich mir mangels Motivation gespart. Alles in allem eine witzige Idee, die ich vermutlich, sollte ich sie nochmal stricken, anders umsetzen würde. Jetzt schlummern die Socken (Größe 38) in einer dunklen Schachtel und warten darauf irgendwann Mal adoptiert zu werden. Aber auch solche Fehlschläge darf man Mal haben. Und vielleicht freut sich ja trotzdem irgendwann jemand über diese BeetlejuiceWürmer.
+![Wurmsocken Kopf](PXL_20261214_175036290.jpg)
+![Wumsocken](PXL_20261214_175017990.jpg)
+![Anfang BeetlejuiceSocken](IMG-20241013-WA0030.jpg)
+
 ## orange Ringelsocken 15.11.2026
 Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
 ![der Strang](photo_4891283023007138-3.jpg)
@@ -157,8 +163,4 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 DiesenSocken hier haben erst kürzlich eine neue Besitzerin gefunden. und sind auch im Sommer von den Nadeln gehüpft.
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
 
-## Anhänge
 
-![Wurmsocken Kopf](PXL_20261214_175036290.jpg)
-![Wumsocken](PXL_20261214_175017990.jpg)
-![Anfang BeetlejuiceSocken](IMG-20241013-WA0030.jpg)
