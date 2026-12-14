@@ -43,9 +43,10 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergange weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
 ![Socken in 43/44](PXL_20261206_214829901.jpg)
 
-## Anhänge
+## Schnäppchensocken 08.02.2026
+Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
 
-![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
 ![ein Schnapper](IMG-20260130-WA0003_125712.jpeg)
 ![halb fertig mit Shubia und Garnaufbewahrung](51d94eb37097ead2.jpg)
+![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
