@@ -85,3 +85,4 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![Ferse in der Entstehung](IMG-20250309-WA0001.jpg)
 ![neu](signal-2026-05-14-06-14-33-016.jpg)
 ![löschen](signal-2025-03-19-18-53-14-496.jpg)
+![sitzt, passt, wackelt hat Luft](signal-2026-05-14-06-14-33-016~2.jpg)
