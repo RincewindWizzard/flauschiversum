@@ -37,6 +37,11 @@ Papa mag rot und solche Socken soll er bekommen. Ich habe hier das Knäul von In
 ![nur noch zunähen](IMG-20250311-WA0004.jpg)
 ![fertige Socken](IMG-20250313-WA0006.jpg)
 
+## Die Realisations Socken 17.03.2025
+Bei diesen Socken ist mir erst so richtig bewusst geworden, wie viel Freude mir das Sockenstricken bereitet. Nicht weil diese hier irgendwie anders oder besonders im Vergleich zu den Vorherigen gewesen sind, aber hier habe ich realisiert, wie viel Spaß es mir bereitet Socken zu stricken und dass ich Jahre meines Lebens verschwendet habe, in denen ich keine gestrickt habe. Unter den angestrickten Socken sieht man auch eines meiner zwei absoluten Socken Lieblingsbücher von Silvie Rasch, in dem sie Socken wie einen Baukasten mit verschiedenen Techniken für die Einzelbestandteile einer Socke konzipiert und beschrieben hat. Meine Sockenbibel, in der ich meine Notizen zu den Socken einpflege, die ich für die Familie stricke oder wenn ich Abwandlungen mache. Ohne sie wäre meine Reise vermutlich nie so tief in die Sockenschublade gegangen, wie sie nun ist. Ich habe meine Art Socken zu stricken gefunden. Einen nicht unerheblichen Teil hat dieses Buch beigetragen, weil es die Probleme, die ich wähnte entmystifiziert und mich mit dem Sockenstricken infiziert hat. 
+![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
+![die fertigen Restesocken](IMG-20250317-WA0034.jpg)
+
 ## wer braucht immer Socken? 09.04.2025
 Richtig, hier ist auch wieder mein Papa der Profiteur meiner inzwischen unaufhaltsamen Sockenserie. Diese schlichten roten Socken, mit Stich ins Beerenpink, gehören nun meinem liebsten Sockenabnehmer. 
 ![rotes Sockenherz](signal-2025-04-09-22-24-26-500.jpg)
@@ -46,6 +51,11 @@ Richtig, hier ist auch wieder mein Papa der Profiteur meiner inzwischen unaufhal
 Diese Socken sind auch aus einem ganzen Bund an Resteknäulen entstanden die gut zusammenpassten. Ich habe hier wieder die GjmgumTechnik genutzt um die Reste zu vertuschen. Es strickt sich übrigens auch super in der Hängematte auf Balkonien mit Shubia zusammen. 
 ![stricken in der Hängematte](Screenshot_20261214-134658.jpg)
 ![fertige Socken](IMG-20250412-WA0004.jpg)
+
+## Restesocken 12.07.2025
+Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand. 2025 habe ich eine ganze Menge Sockenreste verstrickt, weil ich auf verschiedenen Wegen Wolle erhalten habe, mit der sonst keiner etwas anzufangen wusste. 
+![hier stricke ich Socken auf dem CSD](Screenshot_20261214-134725.jpg)
+![Restesocken](PXL_20261214_175205623.jpg)
 
 ## Socken für die Familie 18.08.2025
 insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
@@ -140,16 +150,11 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Restesocken beste Socken 
-Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken stricken. Dieses Sammelsurium hier ist ebenfalls im Laufe der Zeit entstanden. Die ersten wurden am 30.03.2025 fertiggestellt. Die zweiten haben erst kürzlich eine neue Besitzerin gefunden. Und bei den letzten ist mir am 17.03.2025 erst so richtig bewusst geworden, wie viel Freude mir das Sockenstricken bereitet. 
+## Restesocken beste Socken 30.08.2025
+Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken stricken. 
 ![Restesocken](signal-2025-08-30-11-23-26-411.jpg)
+
+DiesenSocken hier haben erst kürzlich eine neue Besitzerin gefunden. und sind auch im Sommer von den Nadeln gehüpft.
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
-![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
-![die fertigen Restesocken](IMG-20250317-WA0034.jpg)
 
-Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand.
-![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
 
-## Anhänge
-
-![Restesocken](PXL_20261214_175205623.jpg)
