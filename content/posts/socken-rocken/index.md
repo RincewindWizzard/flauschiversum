@@ -31,3 +31,4 @@ Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für 
 ![Orange Rongelsocken](PXL_20261114_220932966.jpg)
 ![Ringel](IMG-20261114-WA0006.jpg)
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
+![das Garn](photo_4891283023007138.jpg)
