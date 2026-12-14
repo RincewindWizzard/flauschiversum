@@ -97,3 +97,9 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![stricken in der Bahn](IMG_20260328_050836_010100.jpg)
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
+
+## Anhänge
+
+![Glitzer blaugrauviolett](IMG_20260403_180351_010509.jpg)
+![im Knäul](IMG_20260403_181508_010535.jpg)
+![angestrickte Spiralen](IMG-20260403-WA0022.jpg)
