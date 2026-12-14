@@ -16,3 +16,7 @@ Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese
 ![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 ![Herzchenferse geschafft](IMG-20240702-WA0003.jpg)
 
+## Anhänge
+
+![Gumgum Ringelsocken](IMG-20240703-WA0001.jpg)
+![Ferse geschafft](IMG-20240705-WA0003.jpg)
