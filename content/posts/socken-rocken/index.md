@@ -7,13 +7,13 @@ date: 2026-12-14
 image: "Screenshot_20261214-141912.jpg"
 excerpt: "Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu stricken, aber es gab eine Zeit da hätte ich dich ausgelacht, wenn du mir gesagt hättest, dass ich Mal so eskalieren würde."
 ---
-Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu stricken, aber es gab eine Zeit da hätte ich dich ausgelacht, wenn du mir gesagt hättest, dass ich Mal so eskalieren würde. Vielleicht war es damals nicht das Klügste mit Loch gemusterten Kniestrümpfen aus Polywolle von Aldi anfangen zu wollen. Das ist, wie man sich denken kann, nichts geworden also tat ich Socken als meine Endgegner ab und nahm mir auch aufgrund des SecondSockSyndroms vor, nie wieder welche zu stricken und nur noch stricken zu lassen.
+Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu stricken, aber es gab eine Zeit, da hätte ich dich ausgelacht, wenn du mir gesagt hättest, dass ich Mal so eskalieren würde. Vielleicht war es damals nicht das Klügste mit Loch gemusterten Kniestrümpfen aus Polywolle von Aldi anfangen zu wollen. Das ist, wie man sich denken kann, nichts geworden, also tat ich Socken als meine Endgegner ab und nahm mir auch aufgrund des SecondSockSyndroms vor, nie wieder welche zu stricken und nur noch stricken zu lassen.
+
+Im folgenden Beitrag seht ihr chronologisch und möglichst vollständig meine Reise durch die Sockenwelt die mir nun zu Füßen liegt. auf dem letzten Bild der Slideshow seht ihr dann in der Regel die fertigen Socken. Viel Spaß beim Stöbern in meiner Sockenschublade.  
 
 ## Die Motivationssocken 03.07.2024
-Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese absolut fantastisch weiche Regenbogen glitzernde handgefärbte Wolle von so Wollverliebt. Die ich auf dem Wollefest in Leipzig erstanden habe und mit deren Hilfe ich mich erneut meiner Socken-Nemesis gestellt habe um sie zu besiegen. Denn wie ihr im Laufe dieses Beitrags feststellen werdet, danach ging die Sockskalation erst richtig los. Dieses Sockenpaar nenne ich liebevoll meine Motivationssocken und es brauchte einen großen Motivator um mich nochmal zum Sockenstricken zu bekommen. 
-
+Zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese absolut fantastisch weiche Regenbogen glitzernde handgefärbte Wolle von so Wollverliebt. Die ich auf dem Wollefest in Leipzig erstanden habe und mit deren Hilfe ich mich erneut meiner Socken-Nemesis gestellt habe um sie zu besiegen. Denn wie ihr im Laufe dieses Beitrags feststellen werdet, danach ging die Sockskalation erst richtig los. Dieses Sockenpaar nenne ich liebevoll meine Motivationssocken und es brauchte einen großen Motivator um mich nochmal zum Sockenstricken zu bekommen.
 Diese Socken sind während der Unterrichtsstunden zu meinem beruflichen Quereinstieg entstanden und darum sind sie sogar ein doppelter Motivator gewesen. 
-
 ![Das Garn](IMG-20240630-WA0005.jpg)
 ![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Sie wächst](IMG-20240630-WA0017.jpg)
@@ -67,6 +67,12 @@ Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
 ![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
 
+## Unterwegssocken 28.03.2026
+Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leipziger Wollefest lohnt es sich, Socken in der Bahn zu stricken? Am Ende des Tages hat die Bahnfahrt lange genug gedauert um mit neuem Sockenfutter nach Hause zu fahren und zeitgleich ein fertiges Paar Socken vorweisen zu können. 
+![stricken in der Bahn](IMG_20260328_050836_010100.jpg)
+![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
+![fertige Socke](IMG_20260328_222532_010220.jpg)
+
 ## magische Glitzersocken 03.04.2026
 Diese weichen Socken sind für meinen besten Freund entstanden und auch wenn es keinen abschließenden Fotobeweis gibt, die Spiralsocken sind fertig geworden und wurden an den rechtmäßigen Besitzer übergeben. Das Garn ist ein handgefärbtes Garn vom Wollefest von meiner Lieblingshandfärberin. Ich habe an diesem Tag viele Projekte beendet.
 ![Glitzer blaugrauviolett](IMG_20260403_180351_010509.jpg)
@@ -78,6 +84,18 @@ Dieses Knäul habe ich ebenfalls vom Wollefest und meine Güte!! Wie intensiv wo
 ![Knallerfarben angenadelt](IMG_20260330_122756_010252.jpg)
 ![Regenbogensocken](IMG-20260402-WA0004.jpg)
 ![die Handschuhe](IMG_20260403_173058_010424.jpg)
+
+## Tom the Lizard Socken 17.07.2026
+Diese Socken haben besonders viel Spaß gemacht. Nicht nur wegen dem Motiv sondern weil sie für einen Kollegen sind mit dem ich auch schon die Schulbank gedrückt habe. Sein Lieblingsmeme ist die kleine Eidechse Tom aus dem Film Hoppers und eigentlich besteht eine Unterhaltung aus diesen beiden sich abwechselnden Bildern und er hat sich grüne Socken gewünscht... Die Kombination lag nahe, umso mehr freue ich mich, wie gut die kleine Eidechse sich auf den Socken macht, ich habe euch die Vorlage auch angehängt. 
+![Bündchen angenadelt](IMG_20260523_191158_010625.jpg)
+![Bündchen fertig](IMG_20260523_210818_010643.jpg)
+![Bein fertig](IMG_20260630_232126_010702.jpg)
+![Ferse entsteht](IMG_20260702_224352_010730.jpg)
+![Grundsocken fertig](IMG_20260713_181948_010754.jpg)
+![die fertigen Socken](IMG_20260717_222615_010851.jpg)
+![so sehen überwältigt freudige Füße aus](IMG-20260727-WA0000.jpg)
+![der schreiende Tom](Lizzard Scream_055436.png)
+![der lächelnde Tom](Lizzard Smile_055501.png)
 
 ## orange Ringelsocken 15.11.2026
 Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
@@ -97,21 +115,3 @@ Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der G
 Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
-
-## Unterwegssocken 28.03.2026
-Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leipziger Wollefest lohnt es sich, Socken in der Bahn zu stricken? Am Ende des Tages hat die Bahnfahrt lange genug gedauert um mit neuem Sockenfutter nach Hause zu fahren und zeitgleich ein fertiges Paar Socken vorweisen zu können. 
-![stricken in der Bahn](IMG_20260328_050836_010100.jpg)
-![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
-![fertige Socke](IMG_20260328_222532_010220.jpg)
-
-## Anhänge
-
-![so sehen überwältigt freudige Füße aus](IMG-20260727-WA0000.jpg)
-![der schreiende Tom](Lizzard Scream_055436.png)
-![der lächelnde Tom](Lizzard Smile_055501.png)
-![die fertigen Socken](IMG_20260717_222615_010851.jpg)
-![Bündchen fertig](IMG_20260523_210818_010643.jpg)
-![Bein Fertug](IMG_20260630_232126_010702.jpg)
-![Ferse entsteht](IMG_20260702_224352_010730.jpg)
-![Grundsocken fertig](IMG_20260713_181948_010754.jpg)
-![Bündchen angenadelt](IMG_20260523_191158_010625.jpg)
