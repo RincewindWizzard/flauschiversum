@@ -42,6 +42,11 @@ Richtig, hier ist auch wieder mein Papa der Profiteur meiner inzwischen unaufhal
 ![rotes Sockenherz](signal-2025-04-09-22-24-26-500.jpg)
 ![Passen Papa auch](signal-2025-04-15-15-04-18-505-1~2.jpg)
 
+## Glut und Asche Socken 12.04.2025
+Diese Socken sind auch aus einem ganzen Bund an Resteknäulen entstanden die gut zusammenpassten. Ich habe hier wieder die GjmgumTechnik genutzt um die Reste zu vertuschen. Es strickt sich übrigens auch super in der Hängematte auf Balkonien mit Shubia zusammen. 
+![stricken in der Hängematte](Screenshot_20261214-134658.jpg)
+![fertige Socken](IMG-20250412-WA0004.jpg)
+
 ## Socken für die Familie 18.08.2025
 insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
 ![im Kreis der Familie](IMG-20250818-WA0004.jpg)
@@ -143,7 +148,3 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 ![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
 ![die fertigen Restesocken](IMG-20250317-WA0034.jpg)
 
-## Anhänge
-
-![stricken in der Hängematte](Screenshot_20261214-134658.jpg)
-![fertige Socken](IMG-20250412-WA0004.jpg)
