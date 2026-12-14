@@ -48,7 +48,7 @@ Richtig, hier ist auch wieder mein Papa der Profiteur meiner inzwischen unaufhal
 ![Passen Papa auch](signal-2025-04-15-15-04-18-505-1~2.jpg)
 
 ## Glut und Asche Socken 12.04.2025
-Diese Socken sind auch aus einem ganzen Bund an Resteknäulen entstanden die gut zusammenpassten. Ich habe hier wieder die GjmgumTechnik genutzt um die Reste zu vertuschen. Es strickt sich übrigens auch super in der Hängematte auf Balkonien mit Shubia zusammen. 
+Diese Socken sind auch aus einem ganzen Bund an Resteknäulen entstanden, die gut zusammenpassten. Ich habe hier wieder die GumgumTechnik genutzt um die Reste zu vertuschen. Es strickt sich übrigens auch super in der Hängematte auf Balkonien mit Shubia zusammen. 
 ![stricken in der Hängematte](Screenshot_20261214-134658.jpg)
 ![fertige Socken](IMG-20250412-WA0004.jpg)
 
@@ -58,7 +58,7 @@ Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auc
 ![Restesocken](PXL_20261214_175205623.jpg)
 
 ## Socken für die Familie 18.08.2025
-insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
+Insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
 ![im Kreis der Familie](IMG-20250818-WA0004.jpg)
 ![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
 
@@ -71,7 +71,7 @@ Diese Socken hier haben erst kürzlich eine neue Besitzerin gefunden und sind au
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
 
 ## Urlaubssocken 28.09.2025
-Diese Socken fanden ihren Weg über Umwege zu mir. Sie starteten als Langzeit-UfO von jemand anderem um dann bei mir aufgeribbelt und ihrer Bestimmung zugeführt zu werden um dann zur Besitzerin zurück zu reisen. Umso schöner ist es doch, dass die Besitzerin die Socken wirklich gerne bei ihren Urlauben dabei hat. Alle naselang erreichen mich Bilder von den Urlaubssocken.
+Diese Socken fanden ihren Weg über Umwege zu mir. Sie starteten als Langzeit-UfO von jemand anderem - um dann bei mir aufgeribbelt und ihrer Bestimmung zugeführt zu werden - um dann zur Besitzerin zurück zu reisen. Umso schöner ist es doch, dass die Besitzerin die Socken wirklich gerne bei ihren Urlauben dabei hat. Alle naselang erreichen mich Bilder von den Urlaubssocken.
 ![Angenadelt](signal-2025-09-21-19-50-06-281.jpg)
 ![fertige Socken](signal-2025-09-28-20-26-00-516.jpg)
 ![an der Besitzerin](signal-2025-10-07-18-41-13-116.jpg)
@@ -99,12 +99,12 @@ Papa liebt selbstgestrickte Socken also durfte auch dieses Knäul in seiner Farb
 ![sitzen, passen, wackeln, haben Luft](signal-2026-05-14-06-14-33-016~2.jpg)
 
 ## gegengleiche Socken 19.03.2026
-Dieses Paar habe ich von innen und außen aus dem Knäul gestrickt, weshalb die Farbabschnitte gegenläufig sind. 
+Dieses Paar habe ich von Innen und Außen aus dem Knäul gestrickt, weshalb die Farbabschnitte gegenläufig sind. 
 ![Mittagspause](IMG-20260312-WA0001_042656.jpeg)
 ![gegenläufige Socken](IMG_20260319_200612_125727.jpg)
 
 ## zwei vermeintlich gleiche Socken 25.03.2026
-Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders Lust und die wollte ich auch für mich stricken. Aber obwohl hier das Versprechen auf dem Knäul gegeben wurde man erhielte zwei gleiche Socken, ist doch sehr früh ersichtlich, dass bei der einen die Farbe wesentlich schwächer gefärbt ist. Ich scheine hier ein Knäul bekommen zu haben, wo zwischendrin die Farben aufgefüllt wurden. Obwohl ich grundsätzlich kein Problem mit gewollt unterschiedlichen Socken habe, war hier doch das Ziel zwei gleiche Socken zu erhalten nicht erfüllt und ich war etwas enttäuscht. Fast hätte ich sie nicht weitergestrickt, wenn sich nicht eine liebe Kollegin gemeldet hätte, die sich nicht an den verschiedenen Farben stört und den Socken eine neue Heimat geben wollte. 
+Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders Lust und die wollte ich auch für mich stricken. Aber obwohl hier das Versprechen auf dem Knäul gegeben wurde, man erhielte zwei gleiche Socken, ist doch sehr früh ersichtlich, dass bei der einen die Farbe wesentlich schwächer gefärbt ist. Ich scheine hier ein Knäul bekommen zu haben, wo zwischendrin die Farben aufgefüllt wurden. Obwohl ich grundsätzlich kein Problem mit gewollt unterschiedlichen Socken habe, war hier doch das Ziel zwei gleiche Socken zu erhalten nicht erfüllt und ich war etwas enttäuscht. Fast hätte ich sie nicht weitergestrickt, wenn sich nicht eine liebe Kollegin gemeldet hätte, die sich nicht an den verschiedenen Farben stört und den Socken eine neue Heimat geben wollte. 
 ![angenadelt](IMG_20260320_164721_125830.jpg)
 ![nur noch Spitze vernähen](IMG_20260322_230835_125905.jpg)
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
@@ -129,7 +129,7 @@ Dieses Knäul habe ich ebenfalls vom Wollefest und meine Güte!! Wie intensiv wo
 ![die Handschuhe](IMG_20260403_173058_010424.jpg)
 
 ## Tom the Lizard Socken 17.07.2026
-Diese Socken haben besonders viel Spaß gemacht. Nicht nur wegen dem Motiv sondern weil sie für einen Kollegen sind mit dem ich auch schon die Schulbank gedrückt habe. Sein Lieblingsmeme ist die kleine Eidechse Tom aus dem Film Hoppers und eigentlich besteht eine Unterhaltung aus diesen beiden sich abwechselnden Bildern und er hat sich grüne Socken gewünscht... Die Kombination lag nahe, umso mehr freue ich mich, wie gut die kleine Eidechse sich auf den Socken macht, ich habe euch die Vorlage auch angehängt. 
+Diese Socken haben besonders viel Spaß gemacht. Nicht nur wegen dem Motiv, sondern weil sie für einen Kollegen sind, mit dem ich auch schon die Schulbank gedrückt habe. Sein Lieblingsmeme ist die kleine Eidechse Tom aus dem Film Hoppers und eigentlich besteht unsere Unterhaltung aus diesen beiden sich abwechselnden Bildern und er hat sich grüne Socken gewünscht... Die Kombination lag nahe, umso mehr freue ich mich, wie gut die kleine Eidechse sich auf den Socken macht, ich habe euch die Vorlage auch angehängt. Und den freudigen besockten Fußen sieht man an, dass er mit vielem gerechnet hat aber nicht damit. 
 ![Bündchen angenadelt](IMG_20260523_191158_010625.jpg)
 ![Bündchen fertig](IMG_20260523_210818_010643.jpg)
 ![Bein fertig](IMG_20260630_232126_010702.jpg)
@@ -147,7 +147,7 @@ Kommen wir zu einem ungeliebteren Paar Socken. Angefangen wurden sie im Oktober 
 ![Anfang BeetlejuiceSocken](IMG-20241013-WA0030.jpg)
 
 ## orange Ringelsocken 15.11.2026
-Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
+Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Orangelastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
 ![der Strang](photo_4891283023007138-3.jpg)
 ![auf der Haspel](photo_4891283114552607-3.jpg)
 ![ready to knit](photo_4891283393436773-3.jpg)
@@ -161,7 +161,7 @@ Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der G
 ![Socken in 43/44](PXL_20261206_214829901.jpg)
 
 ## wachsende Babysocken 07.12.2026
-Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
+Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. Hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden links gestrickt, so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
