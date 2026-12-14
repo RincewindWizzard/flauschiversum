@@ -9,7 +9,7 @@ excerpt: "Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu 
 ---
 Ich habe schon sehr früh in meiner Strickkarriere versucht Socken zu stricken, aber es gab eine Zeit, da hätte ich dich ausgelacht, wenn du mir gesagt hättest, dass ich Mal so eskalieren würde. Vielleicht war es damals nicht das Klügste mit Loch gemusterten Kniestrümpfen aus Polywolle von Aldi anfangen zu wollen. Das ist, wie man sich denken kann, nichts geworden, also tat ich Socken als meine Endgegner ab und nahm mir auch aufgrund des SecondSockSyndroms vor, nie wieder welche zu stricken und nur noch stricken zu lassen.
 
-Im folgenden Beitrag seht ihr chronologisch und möglichst vollständig meine Reise durch die Sockenwelt die mir nun zu Füßen liegt. auf dem letzten Bild der Slideshow seht ihr dann in der Regel die fertigen Socken. Viel Spaß beim Stöbern in meiner Sockenschublade.  
+Im folgenden Beitrag seht ihr chronologisch und möglichst vollständig meine Reise durch die Sockenwelt, die mir nun zu Füßen liegt. Auf dem letzten Bild der Slideshow seht ihr dann in der Regel die fertigen Socken. Viel Spaß beim Stöbern in meiner Sockenschublade.  
 
 ## Die Motivationssocken 03.07.2024
 Zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese absolut fantastisch weiche Regenbogen glitzernde handgefärbte Wolle von so Wollverliebt. Die ich auf dem Wollefest in Leipzig erstanden habe und mit deren Hilfe ich mich erneut meiner Socken-Nemesis gestellt habe um sie zu besiegen. Denn wie ihr im Laufe dieses Beitrags feststellen werdet, danach ging die Sockskalation erst richtig los. Dieses Sockenpaar nenne ich liebevoll meine Motivationssocken und es brauchte einen großen Motivator um mich nochmal zum Sockenstricken zu bekommen.
