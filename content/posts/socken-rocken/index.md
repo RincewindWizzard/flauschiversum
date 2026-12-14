@@ -49,6 +49,12 @@ Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch n
 ![halb fertig mit Shubia und Garnaufbewahrung](51d94eb37097ead2.jpg)
 ![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
 
+## Socktopus 16.02.2026
+Diese Socken sind aus einem handgefärbten Garn entstanden, das ich an unserem Abreisetag auf einem Straßenflohmarkt in LaPalma mitgenommen habe. Ein robustes Garn mit leichten Farbsprenkeln und einem schönen blauen Grundton. Beim Stricken erinnerte sie mich an Wellen und ich hatte Lust diesen kleinen Oktopus zu applizieren nach der Anleitung Demi Octopus von Jennifer Wang. In diesem leuchtenden Pink mit grünen Flecken ist das ein richtiger Eyecatcher. Hier habe ich das erste Mal mit der Nadelstärke 2mm gestrickt und es wurde mir direkt zum Verhängnis. Für meine Füße sind die Socken viel zu schmal aber nochmal aufribbeln wollte ich sie nicht, der passende Besitzer wird noch kommen. Aus dem Rest habe ich dann noch Handschuhe gestrickt. 
+![Angenadelt](IMG-20260208-WA0013_011318.jpeg)
+![Oktopus Socken](IMG-20260216-WA0022.jpg)
+![Handschuhe aus Resten](IMG_20260418_085741_011346.jpg)
+
 ## nochmal Papasocken 18.02.2026
 Papa liebt selbstgestrickte Socken also durfte auch dieses Knäul in seiner Farbe an seine Füße wandern. Die Socken sind fertig geworden auf der Strickreise nach Finnland. Aus dem Rest habe ich eine Tasche für meine Powerbank gestrickt. Für meinen Papa stricke ich immer ein sehr elastisches Bündchen, das sich aber wenig zusammenzieht. Denn einschnürende Bündchen sind seine Endgegner und bei gekauften Socken werden die Bündchen einfach abgeschnitten. Um die gestrickten Socken vor der Schere zu schützen, schlage ich die Maschen für seine Socken mit zwei Nadeln an und stricke das Bündchen in 1 li 3 re und die Spitze wird aufgrund des breiten Fußes mit einer verkürzten Propellerspitze gestrickt. 
 ![Socke an Katze](393a8524e11eb689.jpg)
@@ -116,9 +122,4 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Socktopus 16.02.2026
-Diese Socken sind aus einem handgefärbten Garn entstanden, das ich an unserem Abreisetag auf einem Straßenflohmarkt in LaPalma mitgenommen habe. Ein robustes Garn mit leichten Farbsprenkeln und einem schönen blauen Grundton. Beim Stricken erinnerte sie mich an Wellen und ich hatte Lust diesen kleinen Oktopus zu applizieren nach der Anleitung Demi Octopus von Jennifer Wang. In diesem leuchtenden Pink mit grünen Flecken ist das ein richtiger Eyecatcher. Hier habe ich das erste Mal mit der Nadelstärke 2mm gestrickt und es wurde mir direkt zum Verhängnis. Für meine Füße sind die Socken viel zu schmal aber nochmal aufribbeln wollte ich sie nicht, der passende Besitzer wird noch kommen. Aus dem Rest habe ich dann noch Handschuhe gestrickt. 
-![Angenadelt](IMG-20260208-WA0013_011318.jpeg)
-![Oktopus Socken](IMG-20260216-WA0022.jpg)
-![Handschuhe aus Resten](IMG_20260418_085741_011346.jpg)
 
