@@ -24,5 +24,8 @@ Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war n
 ![Gumgum Ringelsocken](IMG-20240703-WA0001.jpg)
 ![Ferse geschafft](IMG-20240705-WA0003.jpg)
 
-Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul. 
+Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul.
 
+## Anhänge
+
+![MotivationsTriplett](Screenshot_20261214-141912.jpg)
