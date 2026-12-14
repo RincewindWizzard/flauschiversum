@@ -104,3 +104,14 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
+## Anhänge
+
+![so sehen überwältigt freudige Füße aus](IMG-20260727-WA0000.jpg)
+![der schreiende Tom](Lizzard Scream_055436.png)
+![der lächelnde Tom](Lizzard Smile_055501.png)
+![die fertigen Socken](IMG_20260717_222615_010851.jpg)
+![Bündchen fertig](IMG_20260523_210818_010643.jpg)
+![Bein Fertug](IMG_20260630_232126_010702.jpg)
+![Ferse entsteht](IMG_20260702_224352_010730.jpg)
+![Grundsocken fertig](IMG_20260713_181948_010754.jpg)
+![Bündchen angenadelt](IMG_20260523_191158_010625.jpg)
