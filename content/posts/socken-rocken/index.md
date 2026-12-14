@@ -33,3 +33,4 @@ Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für 
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
 ![das Garn](photo_4891283023007138.jpg)
 ![auf der Haspel](photo_4891283114552607.jpg)
+![ready to knit](photo_4891283393436773.jpg)
