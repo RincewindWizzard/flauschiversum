@@ -43,6 +43,11 @@ Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch n
 ![halb fertig mit Shubia und Garnaufbewahrung](51d94eb37097ead2.jpg)
 ![fertige Schnäpchensocken](IMG-20260208-WA0010.jpg)
 
+## nochmal Papasocken 18.02.2026
+Papa liebt selbstgestrickte Socken also durfte auch dieses Knäul in seiner Farbe an seine Füße wandern. Die Socken sind fertig geworden auf der Strickreise nach Finnland. Aus dem Rest habe ich eine Tasche für meine Powerbank gestrickt. Für meinen Papa stricke ich immer ein sehr elastisches Bündchen, das sich aber wenig zusammenzieht. Denn einschnürende Bündchen sind seine Endgegner und bei gekauften Socken werden die Bündchen einfach abgeschnitten. Um die gestrickten Socken vor der Schere zu schützen, schlage ich die Maschen für seine Socken mit zwei Nadeln an und stricke das Bündchen in 1 li 3 re und die Spitze wird aufgrund des breiten Fußes mit einer verkürzten Propellerspitze gestrickt. 
+![nochmal Papasocken](IMG-20260218-WA0005.jpg)
+![sitzen, passen, wackeln, haben Luft](signal-2026-05-14-06-14-33-016~2.jpg)
+
 ## gegengleiche Socken 19.03.2026
 Dieses Paar habe ich von innen und außen aus dem Knäul gestrickt, weshalb die Farbabschnitte gegenläufig sind. 
 ![gegenläufige Socken](IMG_20260319_200612_125727.jpg)
@@ -84,7 +89,3 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge
-
-![nochmal Papasocken](IMG-20260218-WA0005.jpg)
-![sitzen, passen, wackeln, haben Luft](signal-2026-05-14-06-14-33-016~2.jpg)
