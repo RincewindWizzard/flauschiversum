@@ -122,4 +122,8 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
+## Anhänge
 
+![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
+![im Kreis der Familie](IMG-20250818-WA0004.jpg)
+![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
