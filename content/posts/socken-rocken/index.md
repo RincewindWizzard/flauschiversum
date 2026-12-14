@@ -77,12 +77,9 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge
+## rot gestreifte Papasocken 11.03.2025
 
 ![nur noch zunähen](IMG-20250311-WA0004.jpg)
 ![gegengleicher Farbwechsel](IMG-20250309-WA0006.jpg)
 ![fertige Socken](IMG-20250313-WA0006.jpg)
 ![Ferse in der Entstehung](IMG-20250309-WA0001.jpg)
-![neu](signal-2026-05-14-06-14-33-016.jpg)
-![löschen](signal-2025-03-19-18-53-14-496.jpg)
-![sitzt, passt, wackelt hat Luft](signal-2026-05-14-06-14-33-016~2.jpg)
