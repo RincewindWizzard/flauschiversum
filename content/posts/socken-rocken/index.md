@@ -62,4 +62,8 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
+## Anhänge
 
+![stricken in der Bahn](IMG_20260328_050836_010100.jpg)
+![unterwegs mit gleichgesinnten](IMG_20260328_060027_010159.jpg)
+![fertige Socke](IMG_20260328_222532_010220.jpg)
