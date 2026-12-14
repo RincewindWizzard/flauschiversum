@@ -117,7 +117,8 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
 ## Socktopus 16.02.2026
-Diese Socken sind aus einem Handgefärbten Garn entstanden, die ich an unserem Abreisetag auf einem Straßenflohmarkt in LaPalma mitgenommen habe. Ein robustes Garn mit leichten Farbsprenkeln und einem schönen blauen Grundton. Beim Stricken erinnerte sie mich an Wellen und ich hatte Lust diesen kleinen Oktopus zu applizieren nach der Anleitung Demi Octopus 
+Diese Socken sind aus einem handgefärbten Garn entstanden, das ich an unserem Abreisetag auf einem Straßenflohmarkt in LaPalma mitgenommen habe. Ein robustes Garn mit leichten Farbsprenkeln und einem schönen blauen Grundton. Beim Stricken erinnerte sie mich an Wellen und ich hatte Lust diesen kleinen Oktopus zu applizieren nach der Anleitung Demi Octopus von Jennifer Wang. In diesem leuchtenden Pink mit grünen Flecken ist das ein richtiger Eyecatcher. Hier habe ich das erste Mal mit der Nadelstärke 2mm gestrickt und es wurde mir direkt zum Verhängnis. Für meine Füße sind die Socken viel zu schmal aber nochmal aufribbeln wollte ich sie nicht, der passende Besitzer wird noch kommen. Aus dem Rest habe ich dann noch Handschuhe gestrickt. 
 ![Angenadelt](IMG-20260208-WA0013_011318.jpeg)
-![Handschuhe aus Resten](IMG_20260418_085741_011346.jpg)
 ![Oktopus Socken](IMG-20260216-WA0022.jpg)
+![Handschuhe aus Resten](IMG_20260418_085741_011346.jpg)
+
