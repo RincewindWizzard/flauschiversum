@@ -115,3 +115,9 @@ Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der G
 Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
+
+## Anhänge
+
+![Angenadelt](IMG-20260208-WA0013_011318.jpeg)
+![Handschuhe aus Resten](IMG_20260418_085741_011346.jpg)
+![Oktopus Socken](IMG-20260216-WA0022.jpg)
