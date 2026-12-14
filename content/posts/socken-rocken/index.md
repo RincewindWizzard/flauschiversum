@@ -27,15 +27,14 @@ Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für 
 ![MotivationsTriplett](Screenshot_20261214-141912.jpg)
 
 ## orange Ringelsocken
-Das Garn ist von 
+Das Garn ist von Andreas 
+
+![Das Garn](photo_4891283023007138-2.jpg)
 ![Orange Rongelsocken](PXL_20261114_220932966.jpg)
 ![löschen](PXL_20261114_221009171.jpg)
 ![loschen](PXL_20261114_221021459.jpg)
 ![Ringel](IMG-20261114-WA0006.jpg)
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
 
-## Anhänge
-
-![Das Garn](photo_4891283023007138-2.jpg)
 ![auf der Haspel](photo_4891283114552607-2.jpg)
 ![ready to knit](photo_4891283393436773-2.jpg)
