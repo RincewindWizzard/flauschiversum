@@ -181,3 +181,7 @@ Viel Spaß eure Ermeline, ich freue mich über Drachenbabyfotos.
 Eines habe ich von Svenja bekommen, sie hat gerade erst mit dem Häkeln begonnen, ist der Drache nicht richtig toll geworden?
 ![Drache vorne](Svenjas_Drache.jpg)
 ![Drache Seite](Svenjas_Drache_2.jpg)
+
+## Anhänge
+
+![der erste Drache](IMG-20260830-WA0000.jpg)
