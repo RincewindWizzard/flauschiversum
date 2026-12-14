@@ -42,6 +42,12 @@ Richtig, hier ist auch wieder mein Papa der Profiteur meiner inzwischen unaufhal
 ![rotes Sockenherz](signal-2025-04-09-22-24-26-500.jpg)
 ![Passen Papa auch](signal-2025-04-15-15-04-18-505-1~2.jpg)
 
+## Socken für die Familie 18.08.2025
+insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt. Auf dem einen Bild könnt ihr sehen, ich stricke nicht nur im Sitzen sondern auch am Wegesrand. Jedes Mitglied hat die Socken in der Wunschfarbe bekommen. 
+![im Kreis der Familie](IMG-20250818-WA0004.jpg)
+![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
+![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
+
 ## Schnäppchensocken 08.02.2026
 Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
@@ -122,8 +128,3 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Anhänge
-
-![Hier stricke ich die grau pinken Socken](Screenshot_20261214-134725.jpg)
-![im Kreis der Familie](IMG-20250818-WA0004.jpg)
-![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
