@@ -164,3 +164,9 @@ Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der G
 Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
+
+Bis hierhin ist das doch schon eine beschauliche Menge und ich bin mir nicht Mal sicher, ob das wirklich alle Socken waren, die ich gestrickt habe. Eines ist sicher, die Reise ist noch nicht vorbei.
+
+To be continued... da gibt es noch meine 6-fach Sockenwollbeseitigungsaktion, die gerade läuft und ein Paar LGBTQIA-Socken zu denen es, wenn das Experiment geglückt ist, auch eine Anleitung geben wird. 
+
+In diesem Sinne - Sock on und immer warme Füße in dieser kalten Jahreszeit. 
