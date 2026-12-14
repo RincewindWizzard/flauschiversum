@@ -136,3 +136,9 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
+## Anhänge
+
+![Restesocken](signal-2025-08-30-11-23-26-411.jpg)
+![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
+![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
+![die fertigen Restesocken](IMG-20250317-WA0034.jpg)
