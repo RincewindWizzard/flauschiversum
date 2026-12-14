@@ -142,3 +142,8 @@ Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
 ![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
 ![die fertigen Restesocken](IMG-20250317-WA0034.jpg)
+
+## Anhänge
+
+![stricken in der Hängematte](Screenshot_20261214-134658.jpg)
+![fertige Socken](IMG-20250412-WA0004.jpg)
