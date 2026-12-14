@@ -97,3 +97,6 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
+## Anhänge
+
+![Babysocken](PXL_20261214_124535983~2.jpg)
