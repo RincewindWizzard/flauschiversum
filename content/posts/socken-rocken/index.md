@@ -98,7 +98,7 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Anhänge 28.03.2026
+## Unterwegssocken 28.03.2026
 Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leipziger Wollefest lohnt es sich, Socken in der Bahn zu stricken? Am Ende des Tages hat die Bahnfahrt lange genug gedauert um mit neuem Sockenfutter nach Hause zu fahren und zeitgleich ein fertiges Paar Socken vorweisen zu können. 
 ![stricken in der Bahn](IMG_20260328_050836_010100.jpg)
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
