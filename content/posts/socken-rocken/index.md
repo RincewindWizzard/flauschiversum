@@ -11,14 +11,14 @@ Aber zum Glück wurde ich 2024 erneut herausgefordert und geholfen hat mir diese
 
 Diese Socken sind während der Unterrichtsstunden zu meinem beruflichen Quereinstieg entstanden und darum sind sie sogar ein doppelter Motivator gewesen. 
 
-![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Das Garn](IMG-20240630-WA0005.jpg)
+![Motivationssocke angenadelt](IMG-20240630-WA0009.jpg)
 ![Sie wächst](IMG-20240630-WA0017.jpg)
-![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 ![Herzchenferse geschafft](IMG-20240702-WA0003.jpg)
+![das erste erfolgreiche Sockenpaar](IMG-20240702-WA0006.jpg)
 
 ## GumGum Restesocken
-Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war noch genug übrig um ein vollständiges Paar in der Gumgumtechnik zu stricken. Ich hatte hier Lust die Socken zwar zusammengehörig aber unterschiedlich in den Bündchen, Fersen und Spitzen zu stricken, also haben sie die jeweils andere Farbe vom Knäul erhalten. 
+Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war noch genug übrig um ein vollständiges Paar in der Gumgumtechnik zu stricken. Und damit habe ich eine neue Technik für mich entdeckt die mich sehr begeistert. Ich hatte hier Lust die Socken zwar zusammengehörig aber unterschiedlich in den Bündchen, Fersen und Spitzen zu stricken, also haben sie die jeweils andere Farbe vom Knäul erhalten. 
 ![Gumgum Ringelsocken](IMG-20240703-WA0001.jpg)
 ![Ferse geschafft](IMG-20240705-WA0003.jpg)
 
