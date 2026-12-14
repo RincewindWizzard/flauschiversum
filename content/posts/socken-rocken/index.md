@@ -136,8 +136,8 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
 
-## Anhänge
-
+## Restesocken beste Socken 
+Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken stricken. Dieses Sammelsurium hier ist ebenfalls im Laufe der Zeit entstanden. Die ersten wurden am 30.03.2025 fertiggestellt. Die zweiten haben erst kürzlich eine neue Besitzerin gefunden. Und bei den letzten ist mir am 17.03.2025 erst so richtig bewusst geworden, wie viel Freude mir das Sockenstricken bereitet. 
 ![Restesocken](signal-2025-08-30-11-23-26-411.jpg)
 ![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
 ![noch mehr Restesocken](IMG-20250315-WA0010.jpg)
