@@ -27,8 +27,8 @@ Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für 
 ![MotivationsTriplett](Screenshot_20261214-141912.jpg)
 
 ## orange Ringelsocken 
-Das Garn ist von Andrea loves Wool 
-![Orange Rongelsocken](PXL_20261114_220932966.jpg)
+Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunächst sie wäre im Farbton mehr rötlich als es am Ende war. Trotz der Oranglastigkeit werden diese Socken meinen Papa glücklich machen und ich finde die Ringel kommen sehr gut heraus. 
+![Orange Ringelsocken](PXL_20261114_220932966.jpg)
 ![Ringel](IMG-20261114-WA0006.jpg)
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
 
