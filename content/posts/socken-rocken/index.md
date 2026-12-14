@@ -62,6 +62,14 @@ insgesamt 5 Paare habe ich gestrickt und in einem Paket an die Lieben geschickt.
 ![im Kreis der Familie](IMG-20250818-WA0004.jpg)
 ![türkise Socken](signal-2025-08-21-21-43-40-555.jpg)
 
+## Restesocken beste Socken 30.08.2025
+Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken stricken. 
+![Restesocken](signal-2025-08-30-11-23-26-411.jpg)
+
+## Noch mehr Restesocken 02.09.2025
+Diese Socken hier haben erst kürzlich eine neue Besitzerin gefunden und sind auch im Sommer 2025 von den Nadeln gehüpft.
+![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
+
 ## Urlaubssocken 28.09.2025
 Diese Socken fanden ihren Weg über Umwege zu mir. Sie starteten als Langzeit-UfO von jemand anderem um dann bei mir aufgeribbelt und ihrer Bestimmung zugeführt zu werden um dann zur Besitzerin zurück zu reisen. Umso schöner ist es doch, dass die Besitzerin die Socken wirklich gerne bei ihren Urlauben dabei hat. Alle naselang erreichen mich Bilder von den Urlaubssocken.
 ![Angenadelt](signal-2025-09-21-19-50-06-281.jpg)
@@ -132,8 +140,8 @@ Diese Socken haben besonders viel Spaß gemacht. Nicht nur wegen dem Motiv sonde
 ![der schreiende Tom](Lizzard Scream_055436.png)
 ![der lächelnde Tom](Lizzard Smile_055501.png)
 
-## BeetlejuiceSocken 
-Kommen wir zu einem ungeliebteren Paar Socken. Angefangen wurden sie im Oktober 2024, fertiggestellt erst Anfang 2026. Der Gedanke dahinter war toll, das Garn war das falsche und die Person für die sie ursprünglich gedacht waren, ist kein Teil dieser Reise mehr. Also haben sie laaange unfertig herumgelegen obwohl nicht mehr viel zu tun war. Es fehlte nur noch die Fußspitze und die Augen mussten aufgestickt werden. Die Lippen der Würmer sind im ICord gestrickt, auf Zähne habe ich verzichtet und auch die Zacken habe ich mir mangels Motivation gespart. Alles in allem eine witzige Idee, die ich vermutlich, sollte ich sie nochmal stricken, anders umsetzen würde. Jetzt schlummern die Socken (Größe 38) in einer dunklen Schachtel und warten darauf irgendwann Mal adoptiert zu werden. Aber auch solche Fehlschläge darf man Mal haben. Und vielleicht freut sich ja trotzdem irgendwann jemand über diese BeetlejuiceWürmer.
+## BeetlejuiceSocken 01.09.2026
+Kommen wir zu einem ungeliebteren Paar Socken. Angefangen wurden sie im Oktober 2024, fertiggestellt erst 2026 bei einer UfO-Beseitigungs-Aktion. Der Gedanke dahinter war toll, das Garn war das falsche und die Person für die sie ursprünglich gedacht waren, ist kein Teil dieser Reise mehr. Also haben sie laaange unfertig herumgelegen obwohl nicht mehr viel zu tun war. Es fehlte nur noch die Fußspitze und die Augen mussten aufgestickt werden. Die Lippen der Würmer sind im ICord gestrickt, auf Zähne habe ich verzichtet und auch die Zacken habe ich mir mangels Motivation gespart. Alles in allem eine witzige Idee, die ich vermutlich, sollte ich sie nochmal stricken, anders umsetzen würde. Jetzt schlummern die Socken (Größe 38) in einer dunklen Schachtel und warten darauf irgendwann Mal adoptiert zu werden. Aber auch solche Fehlschläge darf man Mal haben. Und vielleicht freut sich ja trotzdem irgendwann jemand über diese BeetlejuiceWürmer.
 ![Wurmsocken Kopf](PXL_20261214_175036290.jpg)
 ![Wumsocken](PXL_20261214_175017990.jpg)
 ![Anfang BeetlejuiceSocken](IMG-20241013-WA0030.jpg)
@@ -156,14 +164,3 @@ Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der G
 Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe gegeben sockenmäßig eskalieren zu dürfen. Also werde ich ein Paar Experimente machen. In diesem Fall habe ich Mal mit sehr viel Elastizität gearbeitet und bin gespannt ob und wie lange die Socken mit wachsen. hier ist das Bündchen mit abwechselnd 4 Maschen links und rechts gestrickt und der Fuß ist immer mit 4 Runden rechts und 4 Runden Links gestrickt so ergibt sich diese lustige Ziehharmonika, die der Socke jedoch maximale funktionale Elastizität verspricht. 
 ![Babysocken](PXL_20261214_124535983~2.jpg)
 ![Babysocken wachsen mit](PXL_20261214_124553709.jpg)
-
-## Restesocken beste Socken 30.08.2025
-Aus den ganzen kleinen Resteknäulen kann man immernoch tolle vollwertige Socken stricken. 
-![Restesocken](signal-2025-08-30-11-23-26-411.jpg)
-
-DiesenSocken hier haben erst kürzlich eine neue Besitzerin gefunden. und sind auch im Sommer von den Nadeln gehüpft.
-![ein ungleiches Paar](motion_photo_6964168414016470041.jpg)
-
-## Anhänge
-
-
