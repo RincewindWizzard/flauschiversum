@@ -84,3 +84,7 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
+## Anhänge
+
+![nochmal Papasocken](IMG-20260218-WA0005.jpg)
+![sitzen, passen, wackeln, haben Luft](signal-2026-05-14-06-14-33-016~2.jpg)
