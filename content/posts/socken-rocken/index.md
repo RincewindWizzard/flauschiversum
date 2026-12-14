@@ -83,7 +83,7 @@ Das Garn ist ein handgefärbtes Garn von Andrea loves Wool und ich dachte zunäc
 ![Verschnürt und bereit zum Verschenkt werden](signal-2026-11-15-18-35-19-710.jpg)
 
 ## blaue Socken zum Nikolausi 06.12.2026
-Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergange weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
+Diese Socken sind aus zwei verschiedenen Knäulen gestrickt, teilweise mit der Gumgumtechnik um die Farbübergänge weicher zu gestalten, besonders vor und nach dem Bündchen, den Fersen und der Spitze. Gewünscht wurden blaue Socken und die wurden noch direkt nach der Übergabe übergezogen und sitzen wie angegossen. 
 ![Socken in 43/44](PXL_20261206_214829901.jpg)
 
 ## wachsende Babysocken 07.12.2026
