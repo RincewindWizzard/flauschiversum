@@ -61,3 +61,4 @@ Und es wurde wieder ein Menschlein geboren und die Eltern haben mir die Freigabe
 
 ![der Strang](photo_4891283023007138-3.jpg)
 ![auf der Haspel](photo_4891283114552607-3.jpg)
+![ready to knit](photo_4891283393436773-3.jpg)
