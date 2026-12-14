@@ -78,8 +78,9 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
 ## rot gestreifte Papasocken 11.03.2025
-
-![nur noch zunähen](IMG-20250311-WA0004.jpg)
-![gegengleicher Farbwechsel](IMG-20250309-WA0006.jpg)
-![fertige Socken](IMG-20250313-WA0006.jpg)
+Papa mag rot und solche Socken soll er bekommen. Ich habe hier das Knäul von Innen und Außen gestrickt, darum sind die Farbwechsel auch hier gegenläufig. Manche Leute lassen sich ja davon triggern, zum Glück gehört mein Papa nicht dazu. 
 ![Ferse in der Entstehung](IMG-20250309-WA0001.jpg)
+![gegengleicher Farbwechsel](IMG-20250309-WA0006.jpg)
+![nur noch zunähen](IMG-20250311-WA0004.jpg)
+![fertige Socken](IMG-20250313-WA0006.jpg)
+
