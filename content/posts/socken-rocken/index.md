@@ -67,6 +67,12 @@ Auf diese Socken hatte ich eigentlich aufgrund der quietschigen Farben besonders
 ![man sieht den Farbunterschied](IMG_20260322_230840_125943.jpg)
 ![hier im direkten Vergleich](IMG_20260325_110430_010023.jpg)
 
+## magische Glitzersocken 03.04.2026
+Diese weichen Socken sind für meinen besten Freund entstanden und auch wenn es keinen abschließenden Fotobeweis gibt, die Spiralsocken sind fertig geworden und wurden an den rechtmäßigen Besitzer übergeben. Das Garn ist ein handgefärbtes Garn vom Wollefest von meiner Lieblingshandfärberin. Ich habe an diesem Tag viele Projekte beendet.
+![Glitzer blaugrauviolett](IMG_20260403_180351_010509.jpg)
+![im Knäul](IMG_20260403_181508_010535.jpg)
+![angestrickte Spiralen](IMG-20260403-WA0022.jpg)
+
 ## Regenbogensocken und Handschuhe 03.04.2026 
 Dieses Knäul habe ich ebenfalls vom Wollefest und meine Güte!! Wie intensiv wollen Farben sein? Kein Wunder, dass die Wolle "Ringelding Neon OMG!" heißt. Bis auf 3 Maschen habe ich die Fadenspannung konstant durchgehalten, diese Socken strickten sich komplett von selbst. Ich hab selten ein weicheres faebintensiveres Garn zwischen den Fingern gehabt. Ich liebe die Socken so sehr aber sie sind zu perfekt und schön und schade um getragen zu werden. Ich hatte am Ende noch genug Garn übrig um ein passendes Paar fingerlose Handschuhe zu stricken. 
 ![Knallerfarben angenadelt](IMG_20260330_122756_010252.jpg)
@@ -98,8 +104,3 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
-## Anhänge 03.03.2026
-Diese weichen Socken sind für meinen besten Freund entstanden und auch wenn es keinen abschließenden Fotobeweis gibt, die Spiralsocken sind fertig geworden und wurden an den rechtmäßigen Besitzer übergeben. Das Garn ist ein handgefärbtes Garn vom Wollefest. 
-![Glitzer blaugrauviolett](IMG_20260403_180351_010509.jpg)
-![im Knäul](IMG_20260403_181508_010535.jpg)
-![angestrickte Spiralen](IMG-20260403-WA0022.jpg)
