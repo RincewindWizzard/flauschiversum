@@ -94,3 +94,8 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
 
+## Anhänge
+
+![fertige Gummelsocken](IMG-20240706-WA0003_042708.jpeg)
+![Mittagspause](IMG-20260312-WA0001_042656.jpeg)
+![orange Ringel](IMG-20260714-WA0005_042620.jpeg)
