@@ -29,6 +29,13 @@ Ob man sie tatsächlich Restesocken nennen darf ist hier fraglich, denn es war n
 Und weil immernoch etwas von meinem Motivationsgarn übrig war, konnte ich für das Kind eines Freundes noch ein Paar Babysocken stricken. Das nenne ich Mal ein ergiebiges Knäul.
 ![MotivationsTriplett](Screenshot_20261214-141912.jpg)
 
+## rot gestreifte Papasocken 11.03.2025
+Papa mag rot und solche Socken soll er bekommen. Ich habe hier das Knäul von Innen und Außen gestrickt, darum sind die Farbwechsel auch hier gegenläufig. Manche Leute lassen sich ja davon triggern, zum Glück gehört mein Papa nicht dazu. 
+![Ferse in der Entstehung](IMG-20250309-WA0001.jpg)
+![gegengleicher Farbwechsel](IMG-20250309-WA0006.jpg)
+![nur noch zunähen](IMG-20250311-WA0004.jpg)
+![fertige Socken](IMG-20250313-WA0006.jpg)
+
 ## Schnäppchensocken 08.02.2026
 Für diese Socken habe ich ein wenig länger gebraucht aber nebenbei sind auch noch andere Dinge entstanden. Der Farbverlauf ist nicht ganz wie auf dem Knäul abgebildet, aber es hat Spaß gemacht diese Socken zu stricken, die sehr weich geworden sind und für 2,50€ je Knäul als Sonderposten durchaus ihr Geld wert waren. 
 ![das Knäul](IMG-20260130-WA0001_125658.jpeg)
@@ -76,11 +83,4 @@ Socken sind das perfekte Unterwegsprojekt und wo wenn nicht auf dem Weg zum Leip
 ![stricken in der Bahn](IMG_20260328_050836_010100.jpg)
 ![unterwegs mit Gleichgesinnten](IMG_20260328_060027_010159.jpg)
 ![fertige Socke](IMG_20260328_222532_010220.jpg)
-
-## rot gestreifte Papasocken 11.03.2025
-Papa mag rot und solche Socken soll er bekommen. Ich habe hier das Knäul von Innen und Außen gestrickt, darum sind die Farbwechsel auch hier gegenläufig. Manche Leute lassen sich ja davon triggern, zum Glück gehört mein Papa nicht dazu. 
-![Ferse in der Entstehung](IMG-20250309-WA0001.jpg)
-![gegengleicher Farbwechsel](IMG-20250309-WA0006.jpg)
-![nur noch zunähen](IMG-20250311-WA0004.jpg)
-![fertige Socken](IMG-20250313-WA0006.jpg)
 
