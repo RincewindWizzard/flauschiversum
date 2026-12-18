@@ -91,6 +91,7 @@ pub fn generate(opts: &BuildOptions, diag: &Diagnostics, stats: &Stats) -> Resul
     let mut search_script_href = String::from("/assets/js/search.js");
     let mut topbar_script_href = String::from("/assets/js/topbar.js");
     let mut toc_script_href = String::from("/assets/js/toc.js");
+    let mut bingo_script_href = String::from("/assets/js/bingo.js");
     for entry in walkdir::WalkDir::new(&assets).into_iter().filter_map(Result::ok).filter(|e| e.file_type().is_file()) {
         let rel = entry.path().strip_prefix(&assets).unwrap().to_string_lossy().replace('\\', "/");
         if rel == "badge.png" {
@@ -104,6 +105,9 @@ pub fn generate(opts: &BuildOptions, diag: &Diagnostics, stats: &Stats) -> Resul
         }
         if rel == "js/toc.js" {
             toc_script_href = format!("/assets/js/toc.js?v={}", short_hash(&fs::read(entry.path())?));
+        }
+        if rel == "js/bingo.js" {
+            bingo_script_href = format!("/assets/js/bingo.js?v={}", short_hash(&fs::read(entry.path())?));
         }
         if rel == "js/search.js" {
             search_script_href = format!("/assets/js/search.js?v={}", short_hash(&fs::read(entry.path())?));
@@ -325,6 +329,7 @@ pub fn generate(opts: &BuildOptions, diag: &Diagnostics, stats: &Stats) -> Resul
     crate::progress::step("Baue den Suchindex …");
     // Suche: Seite und Index
     outputs.insert("/suche/", Content::Bytes(render::render_search(search_script_href, &common).into_bytes()));
+    outputs.insert("/bingo/", Content::Bytes(render::render_bingo(bingo_script_href, &site.bingo, &common).into_bytes()));
     for (path, data) in search::build(search_docs, &opts.cache).context("Suchindex")? {
         outputs.insert(path, Content::Bytes(data));
     }
@@ -447,6 +452,7 @@ pub mod tests {
         }
         write(root, "content/start.md", "Willkommen im **Flauschiversum**!\n");
         write(root, "content/tags.yaml", "- name: LARP\n- name: Hüte\n- name: Halloween\n");
+        write(root, "content/bingo.yaml", (1..=26).map(|i| format!("- Begriff {i}\n")).collect::<String>() + "- \"</script> & <b>\"\n");
         write(root, "content/redirects.yaml", "/kategorie/basteln/: /tag/larp/\n/2026/10/katze/: /\n");
         write(root, "content/pages/about.md", "---\ntitle: \"About\"\n---\n\n# Das Flauschiversum\n\nEin Blog über Wolle & Filz.\n\n[Kürbis](/2020/10/kurbis/)\n");
         write(
@@ -561,6 +567,15 @@ pub mod tests {
         assert!(alraune.contains("Webkamm.blend"), "Link auf die Datei fehlt");
         assert!(fs::read(root.join("dist/2020/10/kurbis/700x/kürbis thumb.png")).unwrap().starts_with(b"\x89PNG"));
         assert_eq!(stats.processed.load(Ordering::Relaxed), 4);
+
+        // Bingo: Seite mit eingebetteten Begriffen, Menüpunkt zuletzt, Skript nur dort
+        let bingo = fs::read_to_string(root.join("dist/bingo/index.html")).unwrap();
+        assert!(bingo.contains("<div class=\"bingo-feld\">") && bingo.contains("/assets/js/bingo.js?v="));
+        assert!(bingo.contains("\"Begriff 26\"") && bingo.contains("<\\/script> & <b>"), "Begriffe eingebettet und maskiert");
+        assert!(!read(root, "index.html").contains("bingo.js") && !read(root, "suche/index.html").contains("bingo.js"));
+        let nav = |html: &str| html[html.find("aria-label=\"Hauptnavigation\"").unwrap()..].split("</nav>").next().unwrap().to_string();
+        assert!(nav(&read(root, "index.html")).trim_end().ends_with("<li><a href=\"/bingo/\">Bingo</a></li>\n        </ul>"), "Bingo ist der letzte Menüpunkt");
+        assert!(root.join("dist/assets/js/bingo.js").is_file());
 
         // Kaputter interner Link wird mit Quelldatei gemeldet
         let warnings: Vec<_> = diag.all().into_iter().map(|d| format!("{}: {}", d.file, d.message)).collect();

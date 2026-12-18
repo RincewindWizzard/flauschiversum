@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+{% block header %}
+<header class="topic-head bingo-head">
+  <h1>Bingo</h1>
+  <p class="bingo-intro">Stell dir dein eigenes Bingo zusammen und lade es als PDF herunter. Alles passiert hier in deinem Browser: Nichts wird an uns gesendet, und es gibt keinen Link zum Teilen.</p>
+</header>
+{% endblock %}
+{% block content %}
+<main class="topic bingo-page">
+  <div class="bingo-feld">
+    <noscript>
+      <p class="notice">Das Bingo braucht JavaScript. Ohne kannst du stöbern: in den <a href="/themen/">Themen</a> oder in <a href="/beitraege/">allen Beiträgen</a>.</p>
+    </noscript>
+  </div>
+  <script type="application/json" id="bingo-begriffe">{{ begriffe_json|safe }}</script>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="{{ script_href }}"></script>
+{% endblock %}

@@ -176,6 +176,15 @@ pub struct SearchTemplate {
 }
 
 #[derive(Template)]
+#[template(path = "bingo.html")]
+pub struct BingoTemplate {
+    pub head: Head,
+    pub script_href: String,
+    /// Begriffe als JSON (bereits so maskiert, dass sie in `<script type="application/json">` stehen können).
+    pub begriffe_json: String,
+}
+
+#[derive(Template)]
 #[template(path = "post.html")]
 pub struct PostTemplate {
     pub head: Head,
@@ -357,6 +366,19 @@ pub fn render_search(script_href: String, common: &Common) -> String {
     head.noindex = true;
     head.body_class = "has-aside aside-early";
     SearchTemplate { head, script_href }.render().expect("Such-Template")
+}
+
+pub fn render_bingo(script_href: String, begriffe: &[String], common: &Common) -> String {
+    let head = base_head(
+        common,
+        format!("Bingo – {BLOG_NAME}"),
+        "Bingo".to_string(),
+        format!("Erstelle dein eigenes Bullshit-Bingo und lade es als PDF herunter – direkt im Browser, ohne Konto."),
+        common.base.absolute("/bingo/"),
+    );
+    // Im JSON darf nichts den Skript-Block beenden oder als Kommentar beginnen
+    let begriffe_json = serde_json::to_string(begriffe).unwrap_or_else(|_| "[]".into()).replace("</", "<\\/").replace("<!--", "<\\u0021--");
+    BingoTemplate { head, script_href, begriffe_json }.render().expect("Bingo-Template")
 }
 
 pub fn render_topics(tags: Vec<TopicLink>, common: &Common) -> String {

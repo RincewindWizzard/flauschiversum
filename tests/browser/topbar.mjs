@@ -114,7 +114,7 @@ await test('Themen und Tipps und Tricks sind einfache Links ohne Dropdown und oh
   assert.equal(await page.locator('.topnav .submenu, .topnav button, .topnav [aria-expanded]').count(), 0, 'keine Dropdowns');
   assert.equal((await page.locator('.topnav').textContent()).includes('Kategori'), false);
   const names = await page.locator('.topnav a').allTextContents();
-  assert.deepEqual(names.map((n) => n.trim()), ['Beiträge', 'Themen', 'Tipps und Tricks']);
+  assert.deepEqual(names.map((n) => n.trim()), ['Beiträge', 'Themen', 'Tipps und Tricks', 'Bingo']);
   await page.hover('.topnav a[href="/themen/"]');
   assert.equal(await page.locator('.topnav li ul:visible').count(), 0);
   await page.click('.topnav a[href="/themen/"]');
@@ -133,16 +133,16 @@ await test('About me steht im Footer und öffnet /about/, Tipps und Tricks nicht
   await page.close();
 });
 
-await test('Tastatur: Tab-Reihenfolge Marke, Beiträge, Themen, Tipps und Tricks, Suche, Umschalter', async () => {
+await test('Tastatur: Tab-Reihenfolge Marke, Beiträge, Themen, Tipps und Tricks, Bingo, Suche, Umschalter', async () => {
   const page = await open('/', 1280);
   await page.focus('.brand');
   const seen = [];
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 7; i++) {
     await page.keyboard.press('Tab');
     seen.push(await page.evaluate(() => document.activeElement.getAttribute('href') ?? document.activeElement.getAttribute('name') ?? document.activeElement.getAttribute('aria-label') ?? document.activeElement.tagName));
   }
-  assert.deepEqual(seen.slice(0, 3), ['/beitraege/', '/themen/', '/tipps-und-tricks/']);
-  assert.equal(seen[3], 'q');
+  assert.deepEqual(seen.slice(0, 4), ['/beitraege/', '/themen/', '/tipps-und-tricks/', '/bingo/']);
+  assert.equal(seen[4], 'q');
   const outline = await page.evaluate(() => { const s = getComputedStyle(document.querySelector('.topnav a')); return s.outlineStyle; });
   assert.ok(outline);
   await page.close();
@@ -152,7 +152,7 @@ await test('Ohne JavaScript: alle Menülinks stehen im Quelltext, nichts klappt 
   const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1280, height: 900 } });
   const page = await ctx.newPage();
   await page.goto(BASE + '/');
-  for (const href of ['/beitraege/', '/themen/', '/tipps-und-tricks/']) assert.ok(await page.locator(`.topnav a[href="${href}"]`).isVisible(), href);
+  for (const href of ['/beitraege/', '/themen/', '/tipps-und-tricks/', '/bingo/']) assert.ok(await page.locator(`.topnav a[href="${href}"]`).isVisible(), href);
   await ctx.close();
 });
 
@@ -170,7 +170,7 @@ await test('Handy 360 px: Hamburger-Knopf, Liste mit Beiträgen, Themen und Tipp
   await noHScroll(page, 'Handy zu');
   await page.locator('details.menu-toggle > summary').tap();
   assert.ok(await page.locator('.topnav').isVisible());
-  for (const name of ['Beiträge', 'Themen', 'Tipps und Tricks']) assert.ok(await page.locator('.topnav > ul > li > a', { hasText: new RegExp(`^${name}$`) }).isVisible(), name);
+  for (const name of ['Beiträge', 'Themen', 'Tipps und Tricks', 'Bingo']) assert.ok(await page.locator('.topnav > ul > li > a', { hasText: new RegExp(`^${name}$`) }).isVisible(), name);
   assert.equal(await page.locator('.topnav > ul > li > a', { hasText: /About|Kategori/ }).count(), 0);
   const heights = await page.locator('.topnav a').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height));
   assert.ok(Math.min(...heights) >= 40, `Klickflächen (min ${Math.min(...heights)} px)`);

@@ -48,6 +48,7 @@ expression: "stable(&read(root, \"2014/01/alraune/index.html\"))"
           <li><a href="/beitraege/">Beiträge</a></li>
           <li><a href="/themen/">Themen</a></li>
           <li><a href="/tipps-und-tricks/">Tipps und Tricks</a></li>
+          <li><a href="/bingo/">Bingo</a></li>
         </ul>
       </nav>
     </details>

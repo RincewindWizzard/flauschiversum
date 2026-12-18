@@ -1,6 +1,6 @@
 //! Laden und Prüfen der Inhalte unter `content/`.
 
-use crate::config::{MEDIA_WARN_BYTES, RESERVED_PATHS, TIME_ZONE};
+use crate::config::{BINGO_MAX_ZEICHEN, BINGO_MIN_BEGRIFFE, MEDIA_WARN_BYTES, RESERVED_PATHS, TIME_ZONE};
 use crate::diag::Diagnostics;
 use crate::urls;
 use jiff::Zoned;
@@ -85,6 +85,8 @@ pub struct Site {
     pub redirects: Vec<(String, String)>,
     /// Begrüßungstext der Startseite (Markdown aus `content/start.md`), falls vorhanden.
     pub start: Option<String>,
+    /// Begriffe für den Modus „Bullshit-Bingo“ (aus `content/bingo.yaml`), ohne leere und doppelte Einträge.
+    pub bingo: Vec<String>,
 }
 
 /// Ordnet eine Datei anhand ihrer Endung (und bei GIF ihres Inhalts) ein.
@@ -256,6 +258,43 @@ fn load_redirects(root: &Path, diag: &Diagnostics) -> Vec<(String, String)> {
         } else {
             out.push((from, to));
         }
+    }
+    out
+}
+
+/// Lädt `content/bingo.yaml`: Begriffe für das Bullshit-Bingo. Probleme sind nur Warnungen (die Seite wird immer veröffentlicht).
+fn load_bingo(root: &Path, diag: &Diagnostics) -> Vec<String> {
+    let source = "content/bingo.yaml";
+    let Ok(text) = fs::read_to_string(root.join(source)) else {
+        diag.warning(source, "Datei fehlt; der Modus „Bullshit-Bingo“ hat keine Begriffe");
+        return Vec::new();
+    };
+    let list: Vec<String> = match serde_yaml_ng::from_str(&text) {
+        Ok(l) => l,
+        Err(e) => {
+            diag.warning(source, format!("Datei ist ungültig und wird ignoriert (erwartet eine Liste von Texten): {e}"));
+            return Vec::new();
+        }
+    };
+    let mut out: Vec<String> = Vec::new();
+    for raw in list {
+        let mut t = raw.split_whitespace().collect::<Vec<_>>().join(" ");
+        if t.is_empty() {
+            diag.warning(source, "Ein leerer Eintrag wird ignoriert");
+            continue;
+        }
+        if t.chars().count() > BINGO_MAX_ZEICHEN {
+            diag.warning(source, format!("Begriff `{t}` ist länger als {BINGO_MAX_ZEICHEN} Zeichen und wird gekürzt"));
+            t = t.chars().take(BINGO_MAX_ZEICHEN).collect();
+        }
+        if out.contains(&t) {
+            diag.warning(source, format!("Begriff `{t}` kommt doppelt vor und wird nur einmal angeboten"));
+            continue;
+        }
+        out.push(t);
+    }
+    if out.len() < BINGO_MIN_BEGRIFFE {
+        diag.warning(source, format!("Nur {} Begriffe; für ein 5×5-Bingo sind mindestens {BINGO_MIN_BEGRIFFE} nötig", out.len()));
     }
     out
 }
@@ -528,9 +567,11 @@ pub fn load(root: &Path, now: &Zoned, diag: &Diagnostics) -> Site {
     };
 
     let redirects = load_redirects(root, diag);
+    let bingo = load_bingo(root, diag);
 
     Site {
         start,
+        bingo,
         redirects,
         posts: all_posts,
         scheduled,
@@ -593,6 +634,11 @@ mod tests {
         let start = root.join("content/start.md");
         if !start.exists() {
             fs::write(start, "Hallo!\n").unwrap();
+        }
+        let bingo = root.join("content/bingo.yaml");
+        if !bingo.exists() {
+            let list: String = (1..=25).map(|i| format!("- Begriff {i}\n")).collect();
+            fs::write(bingo, list).unwrap();
         }
     }
 
@@ -706,6 +752,44 @@ mod tests {
         let diag = Diagnostics::default();
         load(root.path(), &now(), &diag);
         assert!(diag.has_errors());
+    }
+
+    #[test]
+    fn bingo_list_warns_but_never_fails() {
+        let root = tempfile::tempdir().unwrap();
+        write_post(root.path(), "a", "title: A\ndate: 2020-01-01\n");
+        let bingo = root.path().join("content/bingo.yaml");
+        let lang = "x".repeat(200);
+        fs::write(&bingo, format!("- Eins\n- Eins\n- \"  \"\n- Zwei   mit  Lücken\n- {lang}\n")).unwrap();
+        let diag = Diagnostics::default();
+        let site = load(root.path(), &now(), &diag);
+        assert!(!diag.has_errors(), "{:?}", messages(&diag));
+        assert_eq!(site.bingo.len(), 3);
+        assert_eq!(site.bingo[1], "Zwei mit Lücken");
+        assert_eq!(site.bingo[2].chars().count(), 150);
+        let m = messages(&diag).join("\n");
+        for needle in ["doppelt", "leerer Eintrag", "länger als 150", "mindestens 25"] {
+            assert!(m.contains(needle), "{needle} fehlt in {m}");
+        }
+        // Datei fehlt oder kaputt: Warnung, keine Begriffe, kein Fehler
+        fs::remove_file(&bingo).unwrap();
+        let diag = Diagnostics::default();
+        assert!(load(root.path(), &now(), &diag).bingo.is_empty());
+        assert!(!diag.has_errors() && messages(&diag).join("\n").contains("bingo.yaml: Datei fehlt"));
+        fs::write(&bingo, "kein: gültig\n").unwrap();
+        let diag = Diagnostics::default();
+        assert!(load(root.path(), &now(), &diag).bingo.is_empty());
+        assert!(!diag.has_errors());
+    }
+
+    #[test]
+    fn bingo_path_is_reserved() {
+        let root = tempfile::tempdir().unwrap();
+        write_post(root.path(), "a", "title: A\ndate: 2020-01-01\npermalink: /bingo/mein/\n");
+        let diag = Diagnostics::default();
+        let site = load(root.path(), &now(), &diag);
+        assert!(site.posts.is_empty());
+        assert!(messages(&diag).join("\n").contains("reserviert"));
     }
 
     fn write_vocab(root: &Path) {

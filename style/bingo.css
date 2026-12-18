@@ -1,0 +1,265 @@
+/* Bingo-Seite (/bingo/): Editor, Listen und Raster. Gesteuert von assets/js/bingo.js. */
+.bingo-page {
+  & .bingo-feld {
+    display: grid;
+    gap: 1.2em;
+    max-width: 100%;
+  }
+
+  & [hidden] {
+    display: none !important;
+  }
+
+  & .bingo-kopf,
+  & .bingo-quelle {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+    padding: 1em 1.2em;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  & .bingo-kopf {
+    display: grid;
+    gap: 0.9em;
+  }
+
+  & .bingo-zeile {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6em;
+  }
+
+  & .bingo-zeile label {
+    font-weight: bold;
+  }
+
+  & input[type="text"],
+  & textarea {
+    font: inherit;
+    color: var(--acolor);
+    background: var(--bgcolor);
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    padding: 0.45em 0.6em;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  & .bingo-zeile input[type="text"] {
+    flex: 1 1 14em;
+  }
+
+  & textarea {
+    width: 100%;
+    margin-top: 0.8em;
+    display: block;
+  }
+
+  & input:focus-visible,
+  & textarea:focus-visible,
+  & button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  & fieldset.bingo-gruppe {
+    border: 1px solid var(--bordercolor);
+    border-radius: 10px;
+    margin: 0;
+    padding: 0.4em 0.9em 0.6em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em 1.4em;
+    min-width: 0;
+  }
+
+  & .bingo-radio {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    min-height: 44px;
+    cursor: pointer;
+  }
+
+  & .bingo-ueberschrift {
+    font-size: 1.15em;
+    margin: 0 0 0.3em;
+  }
+
+  & .bingo-hilfe {
+    color: var(--muted);
+    margin: 0 0 0.8em;
+  }
+
+  & .bingo-liste {
+    list-style: none;
+    margin: 0 0 0.8em;
+    padding: 0;
+    display: grid;
+    gap: 0.5em;
+  }
+
+  & .bingo-liste li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.5em;
+  }
+
+  & .bingo-fest {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    min-height: 44px;
+  }
+
+  & .bingo-zaehler {
+    color: var(--muted);
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+
+  & .bingo-auswahl {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16em, 1fr));
+    gap: 0.2em 1em;
+  }
+
+  & .bingo-auswahl label {
+    display: flex;
+    gap: 0.4em;
+    align-items: flex-start;
+    min-height: 44px;
+    padding: 0.3em 0;
+    cursor: pointer;
+  }
+
+  & .bingo-aktionen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6em;
+  }
+
+  & .bingo-knopf {
+    font: inherit;
+    color: var(--acolor);
+    background: var(--accent-soft);
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    padding: 0.5em 1em;
+    min-height: 44px;
+    cursor: pointer;
+  }
+
+  & .bingo-knopf.klein {
+    min-height: 40px;
+    padding: 0.35em 0.8em;
+  }
+
+  & .bingo-knopf.primaer {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+    font-weight: bold;
+  }
+
+  & .bingo-knopf:hover:not(:disabled) {
+    background: var(--accent-hover);
+    color: var(--accent-ink);
+  }
+
+  & .bingo-knopf:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  & .bingo-meldung {
+    margin: 0;
+    color: var(--muted);
+    min-height: 1.4em;
+  }
+
+  & .bingo-treffer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6em;
+    margin: 0;
+    padding: 0.6em 1em;
+    border-radius: 14px;
+    background: var(--accent-soft);
+    border: 2px solid var(--accent);
+    font-family: "Lobster", cursive;
+    font-size: 2em;
+    color: var(--accent);
+  }
+
+  & .bingo-raster {
+    display: grid;
+    grid-template-columns: repeat(var(--bingo-n, 5), minmax(0, 1fr));
+    gap: 4px;
+    width: 100%;
+    max-width: 44em;
+    margin: 0 auto;
+  }
+
+  & .bingo-zelle {
+    font: inherit;
+    color: var(--acolor);
+    background: var(--card-bg);
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    aspect-ratio: 1 / 1;
+    padding: 0.2em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    font-size: clamp(0.62rem, 2.4vw, 0.95rem);
+    line-height: 1.15;
+  }
+
+  & .bingo-zelle[aria-pressed="true"] {
+    background: var(--accent-soft);
+    border: 2px solid var(--accent);
+    color: var(--muted);
+  }
+
+  /* Haken auch ohne Farbe erkennbar: Symbol in der Ecke und durchgestrichener Text */
+  & .bingo-zelle[aria-pressed="true"]::after {
+    content: "✓";
+    position: absolute;
+    top: 2px;
+    right: 5px;
+    font-weight: bold;
+    color: var(--accent);
+    font-size: 1.3em;
+  }
+
+  & .bingo-zelle[aria-pressed="true"] .bingo-text {
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+  }
+}
+
+@media (max-width: 40em) {
+  .bingo-page .bingo-liste li {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .bingo-page .bingo-liste .bingo-fest {
+    grid-column: 1 / -1;
+  }
+}
