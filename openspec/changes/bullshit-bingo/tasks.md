@@ -10,8 +10,8 @@
 - [ ] 2.2 Modus „Selbst gemacht“: Liste (höchstens 50 Einträge) mit Hinzufügen, Bearbeiten, Löschen, mehrzeiligem Einfügen, Markierung „dabei“; Meldungen bei Obergrenze und zu wenigen Einträgen, Sperre bei zu wenigen
 - [ ] 2.3 Modus „Bullshit-Bingo“: Auswahl aus der Ermeline-Liste, Auffüllen mit Zufall aus dem Rest, Meldung bei zu viel Auswahl
 - [ ] 2.4 Gemeinsame Ziehfunktion für beide Modi (feste Begriffe zuerst, Rest zufällig), Zufällige Befüllung mit `crypto.getRandomValues`, „Neu mischen“, Größenwechsel ohne Verlust, nie ein leeres Feld
-- [ ] 2.5 Abhaken: Felder als Knöpfe mit `aria-pressed`, Haken in `abgehakt[]`, Zurücksetzen bei Mischen/Größenwechsel/Schaltfläche, Erkennung von Reihe, Spalte und Diagonalen mit Meldung „Bingo!"; Haken nicht im PDF
-- [ ] 2.6 Speichern und Laden über `localStorage` (Fehler abfangen, Meldung, veraltete Auswahlen verwerfen; Haken nach erstem Speichern sofort mitspeichern)
+- [ ] 2.5 Abhaken: Felder als Knöpfe mit `aria-pressed`, Haken in `abgehakt[]`, Zurücksetzen bei Mischen/Größenwechsel/Schaltfläche, Erkennung von Reihe, Spalte und Diagonalen mit Meldung „Bingo!" samt überraschtem Flauschi; Haken nicht im PDF
+- [ ] 2.6 Speichern und Laden über `localStorage` (Fehler abfangen, Meldung, veraltete Auswahlen verwerfen; Haken sofort mitsamt Raster speichern)
 - [ ] 2.7 PDF-Erzeugung im Browser und Download (A4, Titel, Raster, WinAnsi, Warnung vor nicht darstellbaren Zeichen)
 
 ## 3. Gestaltung

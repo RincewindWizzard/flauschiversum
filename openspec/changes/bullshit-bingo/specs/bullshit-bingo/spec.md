@@ -112,15 +112,23 @@ Die Felder des Rasters SHALL auf dem Bildschirm abgehakt werden können: Ein Kli
 - **THEN** zeigt das PDF alle Felder unabgehakt
 
 ### Requirement: Bingo erkennen
-Sind alle Felder einer Reihe, einer Spalte oder einer der beiden Diagonalen abgehakt, SHALL die Seite „Bingo!“ melden, gut sichtbar und für Hilfstechniken als Statusmeldung. Die Meldung erlischt, sobald keine Linie mehr vollständig ist. Es gibt kein freies Mittelfeld; jedes Feld muss abgehakt werden.
+Sind alle Felder einer Reihe (horizontal), einer Spalte (vertikal) oder einer der beiden Diagonalen abgehakt, SHALL die Seite „Bingo!“ melden: gut sichtbar, als Statusmeldung für Hilfstechniken und mit dem überraschten Maskottchen Flauschi (`/images/flauschi_surprised.svg`, dekorativ, `alt=""`). Die Meldung erlischt, sobald keine Linie mehr vollständig ist. Es gibt kein freies Mittelfeld; jedes Feld muss abgehakt werden.
 
 #### Scenario: Reihe voll
-- **WHEN** alle Felder der ersten Reihe abgehakt sind
-- **THEN** erscheint „Bingo!“
+- **WHEN** alle Felder einer Reihe abgehakt sind
+- **THEN** erscheint „Bingo!“ mit dem überraschten Flauschi
+
+#### Scenario: Spalte voll
+- **WHEN** alle Felder einer Spalte abgehakt sind
+- **THEN** erscheint „Bingo!“ mit dem überraschten Flauschi
 
 #### Scenario: Diagonale voll
-- **WHEN** alle Felder einer Diagonale abgehakt sind
-- **THEN** erscheint „Bingo!“
+- **WHEN** alle Felder einer der beiden Diagonalen abgehakt sind
+- **THEN** erscheint „Bingo!“ mit dem überraschten Flauschi
+
+#### Scenario: Mittelfeld zählt
+- **WHEN** bei 5×5 alle Felder einer Reihe außer dem Mittelfeld abgehakt sind
+- **THEN** erscheint keine Meldung
 
 #### Scenario: Haken zurückgenommen
 - **WHEN** nach „Bingo!“ ein Haken der vollständigen Linie zurückgenommen wird und keine andere Linie voll ist
@@ -134,19 +142,19 @@ Die Einträge, Markierungen und die Auswahl beider Modi SHALL unabhängig vonein
 - **THEN** stehen die eigenen Einträge unverändert in der Liste
 
 ### Requirement: Speichern nur im Browser
-Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server und nie in einem Link. „Speichern“ sichert den gesamten Stand und stellt ihn beim nächsten Öffnen im selben Browser wieder her. Nach dem ersten Speichern werden auch Haken sofort mitgespeichert. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
+Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server und nie in einem Link. „Speichern“ sichert den gesamten Stand und stellt ihn beim nächsten Öffnen im selben Browser wieder her. Abgehakte Felder SHALL sofort gespeichert werden, ohne weiteren Klick; dabei wird das aktuelle Raster mitgesichert, damit die Haken zum selben Raster gehören. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
 
 #### Scenario: Wiederherstellen
 - **WHEN** ein Bingo gespeichert und die Seite neu geladen wird
 - **THEN** stehen Titel, Modus, Größe, Einträge, Auswahl und Raster wie gespeichert da
 
-#### Scenario: Haken nach dem ersten Speichern
-- **WHEN** ein Bingo mindestens einmal gespeichert wurde und danach Felder abgehakt werden
-- **THEN** bleiben die Haken ohne weiteren Klick auf „Speichern“ erhalten, wenn die Seite neu geladen wird
+#### Scenario: Haken sofort gespeichert
+- **WHEN** Felder abgehakt werden, ohne „Speichern“ zu wählen, und die Seite neu geladen wird
+- **THEN** stehen dasselbe Raster und dieselben Haken wieder da
 
 #### Scenario: Ohne Speichern
 - **WHEN** Einträge eingegeben werden, ohne zu speichern, und die Seite neu geladen wird
-- **THEN** ist der Editor leer
+- **THEN** ist der Editor leer (solange nichts abgehakt wurde)
 
 #### Scenario: Speicher gesperrt
 - **WHEN** der Browser den Zugriff auf `localStorage` verweigert
