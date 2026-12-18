@@ -1134,7 +1134,8 @@ pub mod tests {
             assert!(g.outputs.contains(url), "Live-URL fehlt: {url}");
             count += 1;
         }
-        assert_eq!(count, 194);
+        // 193: der Beitrag „Wolle zum Spinnen und Filzen“ hat bewusst einen neuen Permalink (ohne Weiterleitung von /2013/07/de-wullstuuv/)
+        assert_eq!(count, 193);
         for (path, html) in g.outputs.snapshot_html().iter().filter(|(_, h)| !h.contains("http-equiv=\"refresh\"")) {
             check_toc(path, html);
         }
