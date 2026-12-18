@@ -88,6 +88,44 @@ Im Modus „Bullshit-Bingo“ SHALL die Nutzerin oder der Nutzer aus einer von E
 - **WHEN** zwischen 4×4 und 5×5 gewechselt wird
 - **THEN** bleibt die Auswahl erhalten
 
+### Requirement: Felder abhaken
+Die Felder des Rasters SHALL auf dem Bildschirm abgehakt werden können: Ein Klick oder Tipp hakt ein Feld ab, ein weiterer nimmt den Haken zurück. Jedes Feld ist ein bedienbarer Knopf mit Zustand (auch per Tastatur), und abgehakte Felder sehen auch ohne Farbunterschied deutlich anders aus. „Neu mischen“, ein Größenwechsel und „Alle Haken zurücksetzen“ nehmen alle Haken zurück. Die Haken stehen nicht im PDF. Sie bleiben nur im Browser und werden nie gesendet.
+
+#### Scenario: Abhaken und zurücknehmen
+- **WHEN** ein Feld angeklickt und danach noch einmal angeklickt wird
+- **THEN** ist es nach dem ersten Klick abgehakt und nach dem zweiten wieder nicht
+
+#### Scenario: Tastatur
+- **WHEN** ein Feld per Tab fokussiert und mit Leertaste oder Eingabetaste ausgelöst wird
+- **THEN** wird es abgehakt, und der Zustand ist für Hilfstechniken erkennbar (`aria-pressed`)
+
+#### Scenario: Neu mischen
+- **WHEN** Felder abgehakt sind und „Neu mischen“ gewählt wird
+- **THEN** sind danach keine Felder abgehakt
+
+#### Scenario: Alle zurücksetzen
+- **WHEN** „Alle Haken zurücksetzen“ gewählt wird
+- **THEN** sind alle Felder unabgehakt, das Raster selbst bleibt unverändert
+
+#### Scenario: PDF ohne Haken
+- **WHEN** Felder abgehakt sind und das PDF heruntergeladen wird
+- **THEN** zeigt das PDF alle Felder unabgehakt
+
+### Requirement: Bingo erkennen
+Sind alle Felder einer Reihe, einer Spalte oder einer der beiden Diagonalen abgehakt, SHALL die Seite „Bingo!“ melden, gut sichtbar und für Hilfstechniken als Statusmeldung. Die Meldung erlischt, sobald keine Linie mehr vollständig ist. Es gibt kein freies Mittelfeld; jedes Feld muss abgehakt werden.
+
+#### Scenario: Reihe voll
+- **WHEN** alle Felder der ersten Reihe abgehakt sind
+- **THEN** erscheint „Bingo!“
+
+#### Scenario: Diagonale voll
+- **WHEN** alle Felder einer Diagonale abgehakt sind
+- **THEN** erscheint „Bingo!“
+
+#### Scenario: Haken zurückgenommen
+- **WHEN** nach „Bingo!“ ein Haken der vollständigen Linie zurückgenommen wird und keine andere Linie voll ist
+- **THEN** verschwindet die Meldung
+
 ### Requirement: Modi bleiben getrennt
 Die Einträge, Markierungen und die Auswahl beider Modi SHALL unabhängig voneinander erhalten bleiben: Ein Wechsel des Modus verwirft nichts, und jeder Modus hat sein eigenes Raster.
 
@@ -96,11 +134,15 @@ Die Einträge, Markierungen und die Auswahl beider Modi SHALL unabhängig vonein
 - **THEN** stehen die eigenen Einträge unverändert in der Liste
 
 ### Requirement: Speichern nur im Browser
-Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert Titel, Größe, Modus, eigene Einträge samt Markierungen, Auswahl und das aktuelle Raster. Beim nächsten Öffnen der Seite im selben Browser wird dieser Stand wiederhergestellt. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
+Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert den gesamten Stand (Titel, Größe, Modus, Einträge samt Markierungen, Auswahl, Raster, Haken) und stellt ihn beim nächsten Öffnen im selben Browser wieder her; nach dem ersten Speichern werden auch Haken sofort mitgespeichert. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
 
 #### Scenario: Wiederherstellen
 - **WHEN** ein Bingo gespeichert und die Seite neu geladen wird
 - **THEN** stehen Titel, Modus, Größe, Einträge, Auswahl und Raster wie gespeichert da
+
+#### Scenario: Haken nach dem ersten Speichern
+- **WHEN** ein Bingo mindestens einmal gespeichert wurde und danach Felder abgehakt werden
+- **THEN** bleiben die Haken ohne weiteren Klick auf „Speichern“ erhalten, wenn die Seite neu geladen wird
 
 #### Scenario: Ohne Speichern
 - **WHEN** Einträge eingegeben werden, ohne zu speichern, und die Seite neu geladen wird

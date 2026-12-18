@@ -11,6 +11,7 @@ Das Flauschiversum soll ein kleines Mitmach-Werkzeug bekommen: ein Bullshit-Bing
 - **Zwei Modi**, zwischen denen man wählt:
   1. **„Selbst gemacht“:** Die Nutzerin pflegt eine Liste eigener Begriffe (mindestens so viele wie Felder, höchstens 50), einzeln editierbar und löschbar. Einträge lassen sich als „dabei“ markieren und kommen dann sicher ins Bingo; der Rest wird zufällig aus der Liste gezogen. Mit 40 Einträgen entstehen so immer wieder neue Varianten.
   2. **„Bullshit-Bingo“:** Ermeline stellt eine Begriffsliste bereit (`content/bingo.yaml`); die Nutzerin wählt daraus aus, was ins Bingo soll. Fehlen Auswahlen oder wurde nichts gewählt, wird der Rest zufällig aus der übrigen Liste aufgefüllt.
+- **Abhaken am Bildschirm:** Felder lassen sich per Klick abhaken und wieder zurücknehmen; die Seite meldet „Bingo!“ bei voller Reihe, Spalte oder Diagonale. Die Haken liegen nur im Browser und stehen nicht im PDF.
 - Jedes **„Neu mischen“** ordnet neu an und zieht zufällige Felder neu; nichts ist vorbefüllt.
 - **Speichern im Browser (`localStorage`)**, pro Person und Gerät; kein Server, keine Links zum Teilen.
 - **PDF-Download** des aktuellen Spielfelds zum Ausdrucken, vollständig im Browser erzeugt (keine Bibliothek von Drittanbietern).
