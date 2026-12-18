@@ -1,7 +1,7 @@
 ## ADDED Requirements
 
 ### Requirement: Begriffe des Bullshit-Bingos
-Die Begriffe des Modus „Bullshit-Bingo“ SHALL in `content/bingo.yaml` als Liste von Texten stehen, von Ermeline gepflegt, und werden beim Build in die Seite `/bingo/` eingebettet. Leere und doppelte Einträge werden ignoriert und gemeldet, Einträge über 150 Zeichen werden gemeldet und auf 150 Zeichen gekürzt. Fehlt die Datei oder hat sie weniger als 25 Begriffe, ist das eine Warnung, kein Fehler.
+Die Begriffe des Modus „Bullshit-Bingo“ SHALL in `content/bingo.yaml` als Liste von Texten stehen, von Ermeline gepflegt, und werden beim Build in die Seite `/bingo/` eingebettet. Leere und doppelte Einträge werden ignoriert und gemeldet Die Liste hat keine Obergrenze für Länge und Anzahl der Einträge. Fehlt die Datei oder hat sie weniger als 25 Begriffe, ist das eine Warnung, kein Fehler.
 
 #### Scenario: Liste gepflegt
 - **WHEN** `content/bingo.yaml` 40 Begriffe enthält
@@ -11,9 +11,9 @@ Die Begriffe des Modus „Bullshit-Bingo“ SHALL in `content/bingo.yaml` als Li
 - **WHEN** ein Begriff in der Datei zweimal vorkommt
 - **THEN** warnt der Build mit dem Begriff, und er erscheint nur einmal
 
-#### Scenario: Zu langer Begriff
-- **WHEN** ein Begriff in der Datei länger als 150 Zeichen ist
-- **THEN** warnt der Build mit dem Begriff, und er erscheint auf 150 Zeichen gekürzt
+#### Scenario: Keine Beschränkung
+- **WHEN** die Datei 120 Begriffe enthält, einer davon mit 400 Zeichen
+- **THEN** bietet `/bingo/` alle 120 Begriffe unverändert zur Auswahl an, ohne Warnung
 
 #### Scenario: Zu wenige Begriffe
 - **WHEN** die Datei 12 Begriffe enthält

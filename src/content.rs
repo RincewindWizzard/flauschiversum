@@ -1,6 +1,6 @@
 //! Laden und Prüfen der Inhalte unter `content/`.
 
-use crate::config::{BINGO_MAX_ZEICHEN, BINGO_MIN_BEGRIFFE, MEDIA_WARN_BYTES, RESERVED_PATHS, TIME_ZONE};
+use crate::config::{BINGO_MIN_BEGRIFFE, MEDIA_WARN_BYTES, RESERVED_PATHS, TIME_ZONE};
 use crate::diag::Diagnostics;
 use crate::urls;
 use jiff::Zoned;
@@ -278,14 +278,10 @@ fn load_bingo(root: &Path, diag: &Diagnostics) -> Vec<String> {
     };
     let mut out: Vec<String> = Vec::new();
     for raw in list {
-        let mut t = raw.split_whitespace().collect::<Vec<_>>().join(" ");
+        let t = raw.split_whitespace().collect::<Vec<_>>().join(" ");
         if t.is_empty() {
             diag.warning(source, "Ein leerer Eintrag wird ignoriert");
             continue;
-        }
-        if t.chars().count() > BINGO_MAX_ZEICHEN {
-            diag.warning(source, format!("Begriff `{t}` ist länger als {BINGO_MAX_ZEICHEN} Zeichen und wird gekürzt"));
-            t = t.chars().take(BINGO_MAX_ZEICHEN).collect();
         }
         if out.contains(&t) {
             diag.warning(source, format!("Begriff `{t}` kommt doppelt vor und wird nur einmal angeboten"));
@@ -759,16 +755,16 @@ mod tests {
         let root = tempfile::tempdir().unwrap();
         write_post(root.path(), "a", "title: A\ndate: 2020-01-01\n");
         let bingo = root.path().join("content/bingo.yaml");
-        let lang = "x".repeat(200);
+        let lang = "x".repeat(400);
         fs::write(&bingo, format!("- Eins\n- Eins\n- \"  \"\n- Zwei   mit  Lücken\n- {lang}\n")).unwrap();
         let diag = Diagnostics::default();
         let site = load(root.path(), &now(), &diag);
         assert!(!diag.has_errors(), "{:?}", messages(&diag));
         assert_eq!(site.bingo.len(), 3);
         assert_eq!(site.bingo[1], "Zwei mit Lücken");
-        assert_eq!(site.bingo[2].chars().count(), 150);
+        assert_eq!(site.bingo[2].chars().count(), 400, "keine Längenbeschränkung für Ermeline");
         let m = messages(&diag).join("\n");
-        for needle in ["doppelt", "leerer Eintrag", "länger als 150", "mindestens 25"] {
+        for needle in ["doppelt", "leerer Eintrag", "mindestens 25"] {
             assert!(m.contains(needle), "{needle} fehlt in {m}");
         }
         // Datei fehlt oder kaputt: Warnung, keine Begriffe, kein Fehler

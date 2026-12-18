@@ -15,7 +15,7 @@ Das Flauschiversum soll ein kleines Mitmach-Werkzeug bekommen: ein Bullshit-Bing
 - Jedes **„Neu mischen“** ordnet neu an und zieht zufällige Felder neu; nichts ist vorbefüllt.
 - **Speichern im Browser (`localStorage`)**, pro Person und Gerät; kein Server, keine Links zum Teilen.
 - **PDF-Download** des aktuellen Spielfelds zum Ausdrucken, vollständig im Browser mit eigenem kleinem PDF-Schreiber erzeugt (keine Bibliothek von Drittanbietern), im Design der Webseite: Flauschi (normal), Titel „Flauschiversum-BINGO“ in Lobster, Farben des hellen Schemas.
-- **Länge der Einträge** höchstens 150 Zeichen.
+- **Länge der Einträge** der Nutzer höchstens 150 Zeichen; Ermelines Begriffe in `content/bingo.yaml` sind unbeschränkt (Länge und Anzahl).
 - Ohne JavaScript zeigt die Seite einen Hinweis; der Rest der Seite bleibt nutzbar.
 
 ## Capabilities

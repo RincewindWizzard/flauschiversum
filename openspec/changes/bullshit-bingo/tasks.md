@@ -2,7 +2,7 @@
 
 - [x] 1.1 `src/config.rs`: `bingo` in `RESERVED_PATHS`; `templates/bingo.html` mit `<div class="bingo-feld">` und `<noscript>`-Hinweis; Seite `/bingo/` erzeugen, Skript-URL mit Hash; prüfen: `cargo build` ohne Warnungen
 - [x] 1.2 `templates/layout.html`: „Bingo“ als letzter Punkt der Hauptnavigation (Desktop und Hamburger); prüfen: erscheint auf allen Seiten nach „Tipps und Tricks“
-- [x] 1.3 `content/bingo.yaml` (Starterliste von Ermeline/Platzhalter) und Laden in `src/content.rs`: leere/doppelte Einträge entfernen und melden, Warnung bei weniger als 25 Einträgen oder fehlender Datei (nie Fehler); Einbettung als JSON in `/bingo/`; Einträge über 150 Zeichen warnen und werden gekürzt
+- [x] 1.3 `content/bingo.yaml` (Starterliste von Ermeline/Platzhalter) und Laden in `src/content.rs`: leere/doppelte Einträge entfernen und melden, Warnung bei weniger als 25 Einträgen oder fehlender Datei (nie Fehler); Einbettung als JSON in `/bingo/`; keine Längen- oder Mengenbeschränkung für Ermelines Begriffe
 
 ## 2. Bibliothek `assets/js/bingo.js`
 

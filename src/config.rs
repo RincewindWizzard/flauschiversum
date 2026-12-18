@@ -28,8 +28,7 @@ pub const MEDIA_WARN_BYTES: u64 = 20 * 1024 * 1024;
 /// Erste Pfadsegmente, die der Generator selbst belegt (Posts und Einzelseiten dürfen sie nicht verwenden).
 pub const RESERVED_PATHS: [&str; 6] = ["themen", "suche", "beitraege", "tag", "bingo", "pagefind"];
 
-/// Höchstlänge eines Bingo-Begriffs in Zeichen und Mindestanzahl Begriffe für das größte Raster (5×5).
-pub const BINGO_MAX_ZEICHEN: usize = 150;
+/// Mindestanzahl Begriffe für das größte Raster (5×5). Für Ermelines Begriffe gibt es sonst keine Beschränkung.
 pub const BINGO_MIN_BEGRIFFE: usize = 25;
 
 /// Anzahl der neuesten Beiträge auf der Startseite und auf `/beitraege/`.

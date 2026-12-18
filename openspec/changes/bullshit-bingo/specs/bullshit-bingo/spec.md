@@ -23,7 +23,7 @@ Das Spielfeld SHALL wahlweise 4×4 (16 Felder) oder 5×5 (25 Felder) haben, Stan
 - **THEN** sind weiterhin alle Einträge vorhanden, und das Raster zeigt 25 Begriffe
 
 ### Requirement: Länge der Einträge
-Jeder Begriff SHALL höchstens 150 Zeichen lang sein, sowohl im Modus „Selbst gemacht“ als auch bei den Begriffen von Ermeline. Das Eingabefeld begrenzt die Länge und zeigt die verbleibenden Zeichen. Zu lange eingefügte Zeilen werden auf 150 Zeichen gekürzt und gemeldet. Der Titel des Bingos ist auf 60 Zeichen begrenzt.
+Jeder eigene Begriff im Modus „Selbst gemacht“ SHALL höchstens 150 Zeichen lang sein. Für die Begriffe von Ermeline gibt es keine Längen- oder Mengenbeschränkung. Das Eingabefeld begrenzt die Länge und zeigt die verbleibenden Zeichen. Zu lange eingefügte Zeilen werden auf 150 Zeichen gekürzt und gemeldet. Der Titel des Bingos ist auf 60 Zeichen begrenzt.
 
 #### Scenario: Eingabe an der Grenze
 - **WHEN** ein Begriff mit 150 Zeichen eingegeben wird und ein weiteres Zeichen folgen soll
