@@ -134,7 +134,7 @@ Die Einträge, Markierungen und die Auswahl beider Modi SHALL unabhängig vonein
 - **THEN** stehen die eigenen Einträge unverändert in der Liste
 
 ### Requirement: Speichern nur im Browser
-Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert den gesamten Stand (Titel, Größe, Modus, Einträge samt Markierungen, Auswahl, Raster, Haken) und stellt ihn beim nächsten Öffnen im selben Browser wieder her; nach dem ersten Speichern werden auch Haken sofort mitgespeichert. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
+Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server und nie in einem Link. „Speichern“ sichert den gesamten Stand und stellt ihn beim nächsten Öffnen im selben Browser wieder her. Nach dem ersten Speichern werden auch Haken sofort mitgespeichert. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
 
 #### Scenario: Wiederherstellen
 - **WHEN** ein Bingo gespeichert und die Seite neu geladen wird
