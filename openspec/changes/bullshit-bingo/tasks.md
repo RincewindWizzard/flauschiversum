@@ -7,9 +7,9 @@
 ## 2. Bibliothek `assets/js/bingo.js`
 
 - [ ] 2.1 Initialisierung aller `.bingo-feld`-Elemente; Titel, Größe 4×4/5×5, Moduswahl, Zustand je Modus getrennt
-- [ ] 2.2 Modus „Selbst gemacht“: Liste mit Hinzufügen, Bearbeiten, Löschen, mehrzeiligem Einfügen; Meldung und Sperre bei zu wenigen Einträgen
+- [ ] 2.2 Modus „Selbst gemacht“: Liste (höchstens 50 Einträge) mit Hinzufügen, Bearbeiten, Löschen, mehrzeiligem Einfügen, Markierung „dabei“; Meldungen bei Obergrenze und zu wenigen Einträgen, Sperre bei zu wenigen
 - [ ] 2.3 Modus „Bullshit-Bingo“: Auswahl aus der Ermeline-Liste, Auffüllen mit Zufall aus dem Rest, Meldung bei zu viel Auswahl
-- [ ] 2.4 Zufällige Befüllung mit `crypto.getRandomValues`, „Neu mischen“, Größenwechsel ohne Verlust, nie ein leeres Feld
+- [ ] 2.4 Gemeinsame Ziehfunktion für beide Modi (feste Begriffe zuerst, Rest zufällig), Zufällige Befüllung mit `crypto.getRandomValues`, „Neu mischen“, Größenwechsel ohne Verlust, nie ein leeres Feld
 - [ ] 2.5 Speichern und Laden über `localStorage` (Fehler abfangen, Meldung, veraltete Auswahlen verwerfen)
 - [ ] 2.6 PDF-Erzeugung im Browser und Download (A4, Titel, Raster, WinAnsi, Warnung vor nicht darstellbaren Zeichen)
 

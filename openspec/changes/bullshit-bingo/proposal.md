@@ -9,7 +9,7 @@ Das Flauschiversum soll ein kleines Mitmach-Werkzeug bekommen: ein Bullshit-Bing
 - **JavaScript-Bibliothek `assets/js/bingo.js`**, im Seitenkopf eingebunden: Sie findet jedes `<div class="bingo-feld">` und baut darin dynamisch, ohne Neuladen vom Server, den Editor und das Spielfeld auf.
 - **Wählbare Feldgröße 4×4 oder 5×5.** Ein Wechsel verwirft keine Einträge oder Auswahlen. Kein Feld bleibt frei.
 - **Zwei Modi**, zwischen denen man wählt:
-  1. **„Selbst gemacht“:** Die Nutzerin trägt eine Liste eigener Begriffe ein (mindestens so viele wie Felder), einzeln editierbar und löschbar; das Raster wird daraus zufällig befüllt.
+  1. **„Selbst gemacht“:** Die Nutzerin pflegt eine Liste eigener Begriffe (mindestens so viele wie Felder, höchstens 50), einzeln editierbar und löschbar. Einträge lassen sich als „dabei“ markieren und kommen dann sicher ins Bingo; der Rest wird zufällig aus der Liste gezogen. Mit 40 Einträgen entstehen so immer wieder neue Varianten.
   2. **„Bullshit-Bingo“:** Ermeline stellt eine Begriffsliste bereit (`content/bingo.yaml`); die Nutzerin wählt daraus aus, was ins Bingo soll. Fehlen Auswahlen oder wurde nichts gewählt, wird der Rest zufällig aus der übrigen Liste aufgefüllt.
 - Jedes **„Neu mischen“** ordnet neu an und zieht zufällige Felder neu; nichts ist vorbefüllt.
 - **Speichern im Browser (`localStorage`)**, pro Person und Gerät; kein Server, keine Links zum Teilen.

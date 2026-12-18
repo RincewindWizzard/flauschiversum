@@ -23,11 +23,27 @@ Das Spielfeld SHALL wahlweise 4×4 (16 Felder) oder 5×5 (25 Felder) haben, Stan
 - **THEN** sind weiterhin alle Einträge vorhanden, und das Raster zeigt 25 Begriffe
 
 ### Requirement: Modus „Selbst gemacht“
-Im Modus „Selbst gemacht“ SHALL die Nutzerin oder der Nutzer eine anfangs leere Liste eigener Begriffe anlegen, mit mindestens so vielen Einträgen wie das Raster Felder hat. Einträge lassen sich einzeln hinzufügen, bearbeiten und löschen. Das Raster wird daraus zufällig befüllt, jeder Eintrag höchstens einmal.
+Im Modus „Selbst gemacht“ SHALL die Nutzerin oder der Nutzer eine anfangs leere Liste eigener Begriffe mit höchstens 50 Einträgen pflegen, mindestens aber so viele, wie das Raster Felder hat. Einträge lassen sich einzeln hinzufügen, bearbeiten und löschen. Jeder Eintrag lässt sich als „auf jeden Fall dabei“ markieren; die markierten Einträge kommen sicher ins Raster, die übrigen Felder werden zufällig aus den nicht markierten Einträgen gezogen, jeder Eintrag höchstens einmal.
 
-#### Scenario: Weniger Felder als Einträge
-- **WHEN** mehr Einträge als Felder in der Liste stehen
-- **THEN** zeigt das Raster eine Zufallsauswahl daraus
+#### Scenario: Mehr Einträge als Felder
+- **WHEN** 40 Einträge in der Liste stehen, keiner markiert ist und 5×5 gilt
+- **THEN** zeigt das Raster 25 zufällig gezogene Einträge, und ein neues Mischen ergibt eine andere Auswahl
+
+#### Scenario: Markierte Einträge sind sicher dabei
+- **WHEN** 40 Einträge in der Liste stehen, 8 davon markiert sind und 5×5 gilt
+- **THEN** enthält das Raster diese 8 und 17 zufällige weitere, ohne Doppelte, und bei jedem Mischen stehen die 8 wieder darin
+
+#### Scenario: Obergrenze
+- **WHEN** 50 Einträge in der Liste stehen und ein weiterer hinzugefügt oder eingefügt werden soll
+- **THEN** wird er nicht übernommen, und eine Meldung nennt die Grenze von 50 Einträgen
+
+#### Scenario: Einfügen über die Grenze
+- **WHEN** 45 Einträge vorhanden sind und 10 Zeilen auf einmal eingefügt werden
+- **THEN** werden 5 übernommen, und eine Meldung sagt, dass 5 Zeilen nicht mehr Platz hatten
+
+#### Scenario: Zu viele markiert
+- **WHEN** 30 Einträge markiert sind und 5×5 gilt
+- **THEN** enthält das Raster 25 davon, und eine Meldung sagt, dass nur 25 Platz haben
 
 #### Scenario: Eintrag bearbeiten
 - **WHEN** ein Eintrag der Liste geändert wird
@@ -73,14 +89,14 @@ Im Modus „Bullshit-Bingo“ SHALL die Nutzerin oder der Nutzer aus einer von E
 - **THEN** bleibt die Auswahl erhalten
 
 ### Requirement: Modi bleiben getrennt
-Die Einträge und die Auswahl beider Modi SHALL unabhängig voneinander erhalten bleiben: Ein Wechsel des Modus verwirft nichts, und jeder Modus hat sein eigenes Raster.
+Die Einträge, Markierungen und die Auswahl beider Modi SHALL unabhängig voneinander erhalten bleiben: Ein Wechsel des Modus verwirft nichts, und jeder Modus hat sein eigenes Raster.
 
 #### Scenario: Modus wechseln
 - **WHEN** im Modus „Selbst gemacht“ Einträge stehen und zu „Bullshit-Bingo“ und zurück gewechselt wird
 - **THEN** stehen die eigenen Einträge unverändert in der Liste
 
 ### Requirement: Speichern nur im Browser
-Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert Titel, Größe, Modus, eigene Einträge, Auswahl und das aktuelle Raster. Beim nächsten Öffnen der Seite im selben Browser wird dieser Stand wiederhergestellt. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
+Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert Titel, Größe, Modus, eigene Einträge samt Markierungen, Auswahl und das aktuelle Raster. Beim nächsten Öffnen der Seite im selben Browser wird dieser Stand wiederhergestellt. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
 
 #### Scenario: Wiederherstellen
 - **WHEN** ein Bingo gespeichert und die Seite neu geladen wird
