@@ -1,23 +1,26 @@
-## 1. Seite, Menü, Pfad
+## 1. Seite, Menü, Pfad, Begriffsliste
 
-- [ ] 1.1 `src/config.rs`: `bingo` in `RESERVED_PATHS`; `templates/bingo.html` mit `<div class="bingo-feld">` und `<noscript>`-Hinweis; Seite `/bingo/` in `src/render.rs`/`src/site.rs` erzeugen, Skript-URL mit Hash; prüfen: `cargo build` ohne Warnungen
-- [ ] 1.2 `templates/layout.html`: „Bingo“ als erster Punkt der Hauptnavigation; prüfen: erscheint auf allen Seiten vor „Beiträge“
+- [ ] 1.1 `src/config.rs`: `bingo` in `RESERVED_PATHS`; `templates/bingo.html` mit `<div class="bingo-feld">` und `<noscript>`-Hinweis; Seite `/bingo/` erzeugen, Skript-URL mit Hash; prüfen: `cargo build` ohne Warnungen
+- [ ] 1.2 `templates/layout.html`: „Bingo“ als letzter Punkt der Hauptnavigation (Desktop und Hamburger); prüfen: erscheint auf allen Seiten nach „Tipps und Tricks“
+- [ ] 1.3 `content/bingo.yaml` (Starterliste von Ermeline/Platzhalter) und Laden in `src/content.rs`: leere/doppelte Einträge entfernen und melden, Warnung bei weniger als 25 Einträgen oder fehlender Datei (nie Fehler); Einbettung als JSON in `/bingo/`
 
 ## 2. Bibliothek `assets/js/bingo.js`
 
-- [ ] 2.1 Initialisierung aller `.bingo-feld`-Elemente; Titel, Rastergröße, Begriffsliste (hinzufügen, entfernen, mehrzeilig einfügen)
-- [ ] 2.2 Zufällige Befüllung mit `crypto.getRandomValues`, „Neu mischen“, Sperre und Meldung bei zu wenigen Begriffen
-- [ ] 2.3 Speichern und Laden über `localStorage` (Fehler abfangen, Meldung)
-- [ ] 2.4 PDF-Erzeugung im Browser und Download (A4, Titel, Raster, WinAnsi, Warnung vor nicht darstellbaren Zeichen)
+- [ ] 2.1 Initialisierung aller `.bingo-feld`-Elemente; Titel, Größe 4×4/5×5, Moduswahl, Zustand je Modus getrennt
+- [ ] 2.2 Modus „Selbst gemacht“: Liste mit Hinzufügen, Bearbeiten, Löschen, mehrzeiligem Einfügen; Meldung und Sperre bei zu wenigen Einträgen
+- [ ] 2.3 Modus „Bullshit-Bingo“: Auswahl aus der Ermeline-Liste, Auffüllen mit Zufall aus dem Rest, Meldung bei zu viel Auswahl
+- [ ] 2.4 Zufällige Befüllung mit `crypto.getRandomValues`, „Neu mischen“, Größenwechsel ohne Verlust, nie ein leeres Feld
+- [ ] 2.5 Speichern und Laden über `localStorage` (Fehler abfangen, Meldung, veraltete Auswahlen verwerfen)
+- [ ] 2.6 PDF-Erzeugung im Browser und Download (A4, Titel, Raster, WinAnsi, Warnung vor nicht darstellbaren Zeichen)
 
 ## 3. Gestaltung
 
-- [ ] 3.1 Stylesheet: Raster, Liste, Schaltflächen, Hell/Dunkel, 360 px ohne waagerechtes Scrollen
+- [ ] 3.1 Stylesheet: Raster, Listen, Schaltflächen, Hell/Dunkel, 360 px ohne waagerechtes Scrollen
 
 ## 4. Tests und Spec
 
-- [ ] 4.1 Rust-Tests und Snapshot (Seite, Menü, Skript nur auf `/bingo/`, reservierter Pfad); prüfen: `cargo test --release -- --include-ignored` grün
-- [ ] 4.2 Browser-Tests in `tests/browser/` (Befüllen, Mischen, Speichern/Laden, PDF-Kopf, schmales Display); prüfen: alle grün
+- [ ] 4.1 Rust-Tests und Snapshot (Seite, Menüreihenfolge, Skript nur auf `/bingo/`, reservierter Pfad, `bingo.yaml`); prüfen: `cargo test --release -- --include-ignored` grün
+- [ ] 4.2 Browser-Tests in `tests/browser/` (beide Modi, Größenwechsel, Bearbeiten/Löschen, Speichern/Laden, PDF-Kopf, schmales Display); prüfen: alle grün
 - [ ] 4.3 Delta-Specs gegen die Umsetzung prüfen
 
 ## Workflow follow-up

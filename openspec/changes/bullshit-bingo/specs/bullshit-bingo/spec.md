@@ -1,47 +1,93 @@
 ## ADDED Requirements
 
 ### Requirement: Seite Bingo
-Unter `/bingo/` SHALL eine vom Generator erzeugte Seite im gemeinsamen Rahmen stehen, die ein `<div class="bingo-feld">` enthält. Die Bibliothek `bingo.js` baut in jedem solchen Element den Bingo-Editor dynamisch im Browser auf, ohne Neuladen und ohne Anfrage an einen Server.
+Unter `/bingo/` SHALL eine vom Generator erzeugte Seite im gemeinsamen Rahmen stehen, die ein `<div class="bingo-feld">` enthält. Die Bibliothek `bingo.js` baut in jedem solchen Element den Bingo-Editor dynamisch im Browser auf, ohne Neuladen und ohne Anfrage an einen Server. Im Menü steht der Punkt „Bingo“ als letzter, nach „Tipps und Tricks“ (am Handy im Hamburger-Menü ganz unten).
 
 #### Scenario: Seite öffnen
 - **WHEN** `/bingo/` geöffnet wird
-- **THEN** zeigt die Seite den Editor mit Titelfeld, Rastergröße, leerer Begriffsliste und Schaltflächen „Neu mischen“, „Speichern“ und „Als PDF herunterladen“
+- **THEN** zeigt die Seite den Editor mit Titelfeld, Wahl der Feldgröße (4×4 oder 5×5), Wahl des Modus („Selbst gemacht“ oder „Bullshit-Bingo“) und den Schaltflächen „Neu mischen“, „Speichern“ und „Als PDF herunterladen“
 
 #### Scenario: Ohne JavaScript
 - **WHEN** `/bingo/` bei deaktiviertem JavaScript geöffnet wird
 - **THEN** erscheint ein Hinweis, dass das Bingo JavaScript braucht, mit Links zu den Beiträgen und Themen
 
-### Requirement: Begriffe als Liste
-Das Bingo SHALL über eine Liste von Begriffen angelegt werden, nicht Feld für Feld. Begriffe lassen sich einzeln hinzufügen und entfernen, mehrere Zeilen lassen sich auf einmal einfügen. Die Liste ist anfangs leer.
+### Requirement: Feldgröße wählbar
+Das Spielfeld SHALL wahlweise 4×4 (16 Felder) oder 5×5 (25 Felder) haben, Standard 5×5. Ein Wechsel der Größe SHALL keine bereits getätigten Einträge oder Auswahlen verwerfen. Das Raster ist nie teilweise gefüllt: Kein Feld bleibt frei.
+
+#### Scenario: Größe wechseln
+- **WHEN** 30 Einträge in der Liste stehen, 5×5 gewählt ist und auf 4×4 gewechselt wird
+- **THEN** bleiben alle 30 Einträge in der Liste erhalten, und das Raster zeigt 16 Begriffe daraus
+
+#### Scenario: Zurückwechseln
+- **WHEN** von 4×4 wieder auf 5×5 gewechselt wird
+- **THEN** sind weiterhin alle Einträge vorhanden, und das Raster zeigt 25 Begriffe
+
+### Requirement: Modus „Selbst gemacht“
+Im Modus „Selbst gemacht“ SHALL die Nutzerin oder der Nutzer eine anfangs leere Liste eigener Begriffe anlegen, mit mindestens so vielen Einträgen wie das Raster Felder hat. Einträge lassen sich einzeln hinzufügen, bearbeiten und löschen. Das Raster wird daraus zufällig befüllt, jeder Eintrag höchstens einmal.
+
+#### Scenario: Weniger Felder als Einträge
+- **WHEN** mehr Einträge als Felder in der Liste stehen
+- **THEN** zeigt das Raster eine Zufallsauswahl daraus
+
+#### Scenario: Eintrag bearbeiten
+- **WHEN** ein Eintrag der Liste geändert wird
+- **THEN** zeigt das Raster nach dem nächsten Mischen den geänderten Text, und die übrigen Einträge bleiben unverändert
+
+#### Scenario: Eintrag löschen
+- **WHEN** ein Eintrag aus der Liste gelöscht wird
+- **THEN** ist er in der Liste und nach dem nächsten Mischen im Raster nicht mehr enthalten
 
 #### Scenario: Mehrere Zeilen einfügen
 - **WHEN** drei Zeilen auf einmal in die Liste eingefügt werden
-- **THEN** entstehen drei Begriffe
+- **THEN** entstehen drei Einträge
 
-#### Scenario: Begriff entfernen
-- **WHEN** ein Begriff aus der Liste entfernt wird
-- **THEN** ist er in der Liste und nach dem nächsten Mischen im Raster nicht mehr enthalten
-
-### Requirement: Zufällige Befüllung
-Das Raster (3×3, 4×4 oder 5×5, Standard 5×5) SHALL zufällig aus den Begriffen der Liste befüllt werden, jeder Begriff höchstens einmal. Bei jedem neuen Mischen entsteht eine neue Anordnung. Gibt es mehr Begriffe als Felder, erscheint eine Zufallsauswahl. Gibt es weniger Begriffe als Felder, sind Mischen und PDF gesperrt, und eine Meldung nennt die fehlende Anzahl.
+#### Scenario: Zu wenige Einträge
+- **WHEN** bei 5×5 nur 20 Einträge in der Liste stehen
+- **THEN** zeigt die Seite die Meldung „5 Einträge fehlen“, und „Neu mischen“ und „Als PDF herunterladen“ sind gesperrt
 
 #### Scenario: Neu mischen
-- **WHEN** 30 Begriffe in der Liste stehen und zweimal „Neu mischen“ gewählt wird
-- **THEN** zeigt das Raster jedes Mal 25 verschiedene Begriffe aus der Liste, und die Anordnungen unterscheiden sich
+- **WHEN** 30 Einträge in der Liste stehen und zweimal „Neu mischen“ gewählt wird
+- **THEN** zeigt das Raster jedes Mal 25 verschiedene Einträge aus der Liste, und die Anordnungen unterscheiden sich
 
-#### Scenario: Zu wenige Begriffe
-- **WHEN** bei 5×5 nur 20 Begriffe in der Liste stehen
-- **THEN** zeigt die Seite eine Meldung „5 Begriffe fehlen“, und „Neu mischen“ und „Als PDF herunterladen“ sind gesperrt
+### Requirement: Modus „Bullshit-Bingo“
+Im Modus „Bullshit-Bingo“ SHALL die Nutzerin oder der Nutzer aus einer von Ermeline gepflegten Begriffsliste (`content-format`) die gewünschten Begriffe auswählen. Das Raster enthält diese Begriffe; fehlende Felder werden zufällig aus den übrigen Begriffen aufgefüllt, jeder Begriff höchstens einmal.
+
+#### Scenario: Auswahl
+- **WHEN** im Modus „Bullshit-Bingo“ 10 Begriffe ausgewählt sind und 5×5 gilt
+- **THEN** enthält das Raster diese 10 Begriffe und 15 zufällige weitere aus der Liste, ohne Doppelte
+
+#### Scenario: Jedes Mischen neu
+- **WHEN** „Neu mischen“ gewählt wird
+- **THEN** werden die Begriffe neu angeordnet und die zufällig aufgefüllten Felder neu gezogen
+
+#### Scenario: Keine Auswahl
+- **WHEN** nichts ausgewählt ist
+- **THEN** wird das Raster vollständig zufällig aus der Liste befüllt
+
+#### Scenario: Zu viel ausgewählt
+- **WHEN** 30 Begriffe ausgewählt sind und 5×5 gilt
+- **THEN** enthält das Raster 25 davon, und eine Meldung sagt, dass nur 25 Platz haben
+
+#### Scenario: Auswahl bleibt beim Wechsel
+- **WHEN** zwischen 4×4 und 5×5 gewechselt wird
+- **THEN** bleibt die Auswahl erhalten
+
+### Requirement: Modi bleiben getrennt
+Die Einträge und die Auswahl beider Modi SHALL unabhängig voneinander erhalten bleiben: Ein Wechsel des Modus verwirft nichts, und jeder Modus hat sein eigenes Raster.
+
+#### Scenario: Modus wechseln
+- **WHEN** im Modus „Selbst gemacht“ Einträge stehen und zu „Bullshit-Bingo“ und zurück gewechselt wird
+- **THEN** stehen die eigenen Einträge unverändert in der Liste
 
 ### Requirement: Speichern nur im Browser
-Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert Titel, Rastergröße, Begriffsliste und das aktuelle Raster. Beim nächsten Öffnen der Seite im selben Browser wird dieser Stand wiederhergestellt. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
+Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf dem Server. „Speichern“ sichert Titel, Größe, Modus, eigene Einträge, Auswahl und das aktuelle Raster. Beim nächsten Öffnen der Seite im selben Browser wird dieser Stand wiederhergestellt. Es gibt keinen Link, der ein Bingo transportiert, und die Seite sendet keine Daten. Ist der Speicher nicht nutzbar, bleibt das Bingo bedienbar, und eine Meldung weist darauf hin.
 
 #### Scenario: Wiederherstellen
-- **WHEN** ein Bingo gespeichert, die Seite neu geladen wird
-- **THEN** stehen Titel, Begriffsliste und Raster wie gespeichert da
+- **WHEN** ein Bingo gespeichert und die Seite neu geladen wird
+- **THEN** stehen Titel, Modus, Größe, Einträge, Auswahl und Raster wie gespeichert da
 
 #### Scenario: Ohne Speichern
-- **WHEN** Begriffe eingegeben werden, ohne zu speichern, und die Seite neu geladen wird
+- **WHEN** Einträge eingegeben werden, ohne zu speichern, und die Seite neu geladen wird
 - **THEN** ist der Editor leer
 
 #### Scenario: Speicher gesperrt

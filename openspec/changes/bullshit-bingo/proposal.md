@@ -5,9 +5,13 @@ Das Flauschiversum soll ein kleines Mitmach-Werkzeug bekommen: ein Bullshit-Bing
 ## What Changes
 
 - **Neue Seite `/bingo/`** (vom Generator erzeugt, kein Beitrag): ein Bingo-Editor im Browser.
-- **Neuer Menüpunkt „Bingo“** als erster Punkt der Topbar-Navigation, vor „Beiträge“ („Nur Bingo“, nicht „Bullshit-Bingo“).
+- **Neuer Menüpunkt „Bingo“** als **letzter** Punkt der Navigation, nach „Tipps und Tricks“ (am Handy ganz unten im Hamburger-Menü). Der Text lautet nur „Bingo“.
 - **JavaScript-Bibliothek `assets/js/bingo.js`**, im Seitenkopf eingebunden: Sie findet jedes `<div class="bingo-feld">` und baut darin dynamisch, ohne Neuladen vom Server, den Editor und das Spielfeld auf.
-- **Eingabe als Liste, nicht als Feld-für-Feld:** Nutzerinnen und Nutzer tragen mehrere Begriffe in eine Liste ein. Das Spielfeld wird daraus **zufällig befüllt**; jedes neue Spielfeld mischt neu (Schaltfläche „Neu mischen“).
+- **Wählbare Feldgröße 4×4 oder 5×5.** Ein Wechsel verwirft keine Einträge oder Auswahlen. Kein Feld bleibt frei.
+- **Zwei Modi**, zwischen denen man wählt:
+  1. **„Selbst gemacht“:** Die Nutzerin trägt eine Liste eigener Begriffe ein (mindestens so viele wie Felder), einzeln editierbar und löschbar; das Raster wird daraus zufällig befüllt.
+  2. **„Bullshit-Bingo“:** Ermeline stellt eine Begriffsliste bereit (`content/bingo.yaml`); die Nutzerin wählt daraus aus, was ins Bingo soll. Fehlen Auswahlen oder wurde nichts gewählt, wird der Rest zufällig aus der übrigen Liste aufgefüllt.
+- Jedes **„Neu mischen“** ordnet neu an und zieht zufällige Felder neu; nichts ist vorbefüllt.
 - **Speichern im Browser (`localStorage`)**, pro Person und Gerät; kein Server, keine Links zum Teilen.
 - **PDF-Download** des aktuellen Spielfelds zum Ausdrucken, vollständig im Browser erzeugt (keine Bibliothek von Drittanbietern).
 - Ohne JavaScript zeigt die Seite einen Hinweis; der Rest der Seite bleibt nutzbar.
@@ -16,15 +20,16 @@ Das Flauschiversum soll ein kleines Mitmach-Werkzeug bekommen: ein Bullshit-Bing
 
 ### New Capabilities
 
-- `bullshit-bingo`: Seite `/bingo/`, JavaScript-Bibliothek, Listeneingabe, zufällige Befüllung, lokale Speicherung, PDF-Export.
+- `bullshit-bingo`: Seite `/bingo/`, JavaScript-Bibliothek, Größen, zwei Modi, zufällige Befüllung, lokale Speicherung, PDF-Export.
 
 ### Modified Capabilities
 
-- `topbar`: Der Link „Bingo“ steht als erster in der Navigation.
+- `content-format`: neue Anforderung „Begriffe des Bullshit-Bingos“ (`content/bingo.yaml`).
+- `topbar`: Der Link „Bingo“ steht als letzter in der Navigation (Desktop und Hamburger-Menü).
 - `url-scheme`: `/bingo/` ist ein reservierter Pfad.
 - `site-layout`: Ausnahme von „Inhalte ohne JavaScript nutzbar“ für die Bingo-Funktion.
 
 ## Impact
 
-- `assets/js/bingo.js` (neu), Stylesheet (`style/…`, neue Regeln für Raster und Druck), `templates/bingo.html` (neu), `templates/layout.html` (Menüpunkt), `src/config.rs` (`RESERVED_PATHS`), `src/render.rs`/`src/site.rs` (Seite erzeugen, Skript-URL mit Hash), Tests (Rust-Snapshots, Browser-Tests mit Playwright für Mischen, Speichern, PDF).
+- `content/bingo.yaml` (neu, von Ermeline gepflegt, Laden in `src/content.rs`), `assets/js/bingo.js` (neu), Stylesheet (`style/…`, neue Regeln für Raster und Druck), `templates/bingo.html` (neu), `templates/layout.html` (Menüpunkt), `src/config.rs` (`RESERVED_PATHS`), `src/render.rs`/`src/site.rs` (Seite erzeugen, Skript-URL mit Hash), Tests (Rust-Snapshots, Browser-Tests mit Playwright für Mischen, Speichern, PDF).
 - Keine neuen Abhängigkeiten, keine Serveränderung, keine Persistenz auf dem Server.
