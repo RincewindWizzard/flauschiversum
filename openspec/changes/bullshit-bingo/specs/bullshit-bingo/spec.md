@@ -22,6 +22,17 @@ Das Spielfeld SHALL wahlweise 4×4 (16 Felder) oder 5×5 (25 Felder) haben, Stan
 - **WHEN** von 4×4 wieder auf 5×5 gewechselt wird
 - **THEN** sind weiterhin alle Einträge vorhanden, und das Raster zeigt 25 Begriffe
 
+### Requirement: Länge der Einträge
+Jeder Begriff SHALL höchstens 150 Zeichen lang sein, sowohl im Modus „Selbst gemacht“ als auch bei den Begriffen von Ermeline. Das Eingabefeld begrenzt die Länge und zeigt die verbleibenden Zeichen. Zu lange eingefügte Zeilen werden auf 150 Zeichen gekürzt und gemeldet. Der Titel des Bingos ist auf 60 Zeichen begrenzt.
+
+#### Scenario: Eingabe an der Grenze
+- **WHEN** ein Begriff mit 150 Zeichen eingegeben wird und ein weiteres Zeichen folgen soll
+- **THEN** wird das Zeichen nicht übernommen, und die Anzeige zeigt 0 verbleibende Zeichen
+
+#### Scenario: Zu lange Zeile eingefügt
+- **WHEN** eine Zeile mit 200 Zeichen eingefügt wird
+- **THEN** wird der Eintrag auf 150 Zeichen gekürzt, und eine Meldung nennt den gekürzten Eintrag
+
 ### Requirement: Modus „Selbst gemacht“
 Im Modus „Selbst gemacht“ SHALL die Nutzerin oder der Nutzer eine anfangs leere Liste eigener Begriffe mit höchstens 50 Einträgen pflegen, mindestens aber so viele, wie das Raster Felder hat. Einträge lassen sich einzeln hinzufügen, bearbeiten und löschen. Jeder Eintrag lässt sich als „auf jeden Fall dabei“ markieren; die markierten Einträge kommen sicher ins Raster, die übrigen Felder werden zufällig aus den nicht markierten Einträgen gezogen, jeder Eintrag höchstens einmal.
 
@@ -161,15 +172,26 @@ Das Bingo SHALL nur im `localStorage` des Browsers gespeichert werden, nie auf d
 - **THEN** funktionieren Mischen und PDF weiter, und eine Meldung sagt, dass nichts gespeichert werden kann
 
 ### Requirement: PDF-Download
-„Als PDF herunterladen“ SHALL im Browser eine PDF-Datei im Format A4 erzeugen und zum Download anbieten. Sie enthält den Titel und das Raster mit allen Begriffen, gut lesbar und für den Druck geeignet (Rahmen um jedes Feld, Begriffe zentriert und umgebrochen). Es werden keine Bibliotheken oder Dienste von Drittanbietern verwendet. Umlaute und ß sind darstellbar; ein Zeichen, das das PDF nicht darstellen kann, wird vor dem Download gemeldet.
+„Als PDF herunterladen“ SHALL im Browser eine PDF-Datei `bingo.pdf` im Format A4 hoch erzeugen und zum Download anbieten, ohne Bibliotheken oder Dienste von Drittanbietern. Abgehakte Felder erscheinen im PDF unabgehakt. Umlaute und ß sind darstellbar; ein Zeichen, das das PDF nicht darstellen kann, wird vor dem Download gemeldet.
 
 #### Scenario: Download
 - **WHEN** ein gültiges Raster vorliegt und „Als PDF herunterladen“ gewählt wird
-- **THEN** lädt der Browser eine Datei `bingo.pdf` herunter, die mit `%PDF-` beginnt und Titel und alle Begriffe des Rasters enthält
+- **THEN** lädt der Browser eine Datei `bingo.pdf` herunter, die mit `%PDF-` beginnt und alle Begriffe des Rasters enthält
 
 #### Scenario: Nicht darstellbares Zeichen
 - **WHEN** ein Begriff ein Zeichen enthält, das das PDF nicht darstellt
 - **THEN** warnt die Seite vor dem Download mit dem Begriff
+
+### Requirement: PDF im Design der Webseite
+Das PDF SHALL dem Design der Webseite im hellen Farbschema folgen: oben das Maskottchen Flauschi (`flauschi_normal.svg`) und der Titel „Flauschiversum-BINGO“ in der Lobster-Schrift der Seite, darunter, wenn angegeben, der Titel des Bingos, dann das quadratische Raster mit Rahmen um jedes Feld. Die Begriffe stehen zentriert, umgebrochen und gut lesbar.
+
+#### Scenario: Kopf im Seitendesign
+- **WHEN** das PDF geöffnet wird
+- **THEN** stehen oben Flauschi (normal) und der Titel „Flauschiversum-BINGO“ in Lobster, in den Farben der Seite, und darunter das Raster auf einer A4-Seite
+
+#### Scenario: Lange Begriffe
+- **WHEN** ein Begriff mit 150 Zeichen im Raster steht
+- **THEN** ist er im Feld vollständig lesbar, indem er umgebrochen und bei Bedarf in kleinerer Schrift gesetzt wird
 
 ### Requirement: Bedienung auf allen Bildschirmen
 Der Editor und das Raster SHALL bei jeder Breite ab 360 px ohne waagerechtes Scrollen nutzbar sein und in Hell und Dunkel gut lesbar bleiben.

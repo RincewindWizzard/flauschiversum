@@ -14,7 +14,8 @@ Das Flauschiversum soll ein kleines Mitmach-Werkzeug bekommen: ein Bullshit-Bing
 - **Abhaken am Bildschirm:** Felder lassen sich per Klick abhaken und wieder zurücknehmen; die Seite meldet „Bingo!“ (mit dem überraschten Flauschi) bei voller Reihe, Spalte oder Diagonale; Haken werden sofort gespeichert. Sie liegen nur im Browser und stehen nicht im PDF.
 - Jedes **„Neu mischen“** ordnet neu an und zieht zufällige Felder neu; nichts ist vorbefüllt.
 - **Speichern im Browser (`localStorage`)**, pro Person und Gerät; kein Server, keine Links zum Teilen.
-- **PDF-Download** des aktuellen Spielfelds zum Ausdrucken, vollständig im Browser erzeugt (keine Bibliothek von Drittanbietern).
+- **PDF-Download** des aktuellen Spielfelds zum Ausdrucken, vollständig im Browser mit eigenem kleinem PDF-Schreiber erzeugt (keine Bibliothek von Drittanbietern), im Design der Webseite: Flauschi (normal), Titel „Flauschiversum-BINGO“ in Lobster, Farben des hellen Schemas.
+- **Länge der Einträge** höchstens 150 Zeichen.
 - Ohne JavaScript zeigt die Seite einen Hinweis; der Rest der Seite bleibt nutzbar.
 
 ## Capabilities

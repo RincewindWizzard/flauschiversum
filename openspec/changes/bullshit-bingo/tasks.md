@@ -2,7 +2,7 @@
 
 - [ ] 1.1 `src/config.rs`: `bingo` in `RESERVED_PATHS`; `templates/bingo.html` mit `<div class="bingo-feld">` und `<noscript>`-Hinweis; Seite `/bingo/` erzeugen, Skript-URL mit Hash; prüfen: `cargo build` ohne Warnungen
 - [ ] 1.2 `templates/layout.html`: „Bingo“ als letzter Punkt der Hauptnavigation (Desktop und Hamburger); prüfen: erscheint auf allen Seiten nach „Tipps und Tricks“
-- [ ] 1.3 `content/bingo.yaml` (Starterliste von Ermeline/Platzhalter) und Laden in `src/content.rs`: leere/doppelte Einträge entfernen und melden, Warnung bei weniger als 25 Einträgen oder fehlender Datei (nie Fehler); Einbettung als JSON in `/bingo/`
+- [ ] 1.3 `content/bingo.yaml` (Starterliste von Ermeline/Platzhalter) und Laden in `src/content.rs`: leere/doppelte Einträge entfernen und melden, Warnung bei weniger als 25 Einträgen oder fehlender Datei (nie Fehler); Einbettung als JSON in `/bingo/`; Einträge über 150 Zeichen warnen und werden gekürzt
 
 ## 2. Bibliothek `assets/js/bingo.js`
 
@@ -12,7 +12,8 @@
 - [ ] 2.4 Gemeinsame Ziehfunktion für beide Modi (feste Begriffe zuerst, Rest zufällig), Zufällige Befüllung mit `crypto.getRandomValues`, „Neu mischen“, Größenwechsel ohne Verlust, nie ein leeres Feld
 - [ ] 2.5 Abhaken: Felder als Knöpfe mit `aria-pressed`, Haken in `abgehakt[]`, Zurücksetzen bei Mischen/Größenwechsel/Schaltfläche, Erkennung von Reihe, Spalte und Diagonalen mit Meldung „Bingo!" samt überraschtem Flauschi; Haken nicht im PDF
 - [ ] 2.6 Speichern und Laden über `localStorage` (Fehler abfangen, Meldung, veraltete Auswahlen verwerfen; Haken sofort mitsamt Raster speichern)
-- [ ] 2.7 PDF-Erzeugung im Browser und Download (A4, Titel, Raster, WinAnsi, Warnung vor nicht darstellbaren Zeichen)
+- [ ] 2.7 PDF-Erzeugung im Browser und Download: A4, Kopf im Seitendesign (Titel „Flauschiversum-BINGO“ in Lobster und Flauschi normal als Canvas-JPEG), Raster mit Times-Roman und Umbruch/Schrumpfen, Farben des hellen Schemas, Warnung vor nicht darstellbaren Zeichen
+- [ ] 2.8 Länge: höchstens 150 Zeichen je Begriff (Eingabe begrenzen, Zähler, Kürzen beim Einfügen mit Meldung), Titel höchstens 60
 
 ## 3. Gestaltung
 
