@@ -181,3 +181,8 @@ Viel Spaß eure Ermeline, ich freue mich über Drachenbabyfotos.
 Eines habe ich von Svenja bekommen, sie hat gerade erst mit dem Häkeln begonnen, ist der Drache nicht richtig toll geworden?
 ![Drache vorne](Svenjas_Drache.jpg)
 ![Drache Seite](Svenjas_Drache_2.jpg)
+
+## Update 12 Jahre später
+
+Der Urdrache lebt tatsächlich immernoch in seinem Liegestuhl auf der Festerbank meines Vaters. Mit ihm hat meine Häkelei begonnen, er war das erste Häkelprojekt und aus ihm ist diese Anleitung erwachsen. Seit dem ist einiges passiert, schön, dass es ihm all die Jahre gut ging.  
+![der erste Drache](IMG-20260830-WA0000.jpg)
